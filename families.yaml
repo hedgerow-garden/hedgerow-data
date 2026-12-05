@@ -74,6 +74,9 @@
 - id: tropaeolaceae
   name: Tropaeolaceae
   commonName: Nasturtium family (nasturtium)
+- id: verbenaceae
+  name: Verbenaceae
+  commonName: Verbena family (lemon verbena)
 - id: viburnaceae
   name: Viburnaceae
   commonName: Viburnum family (elderberry)

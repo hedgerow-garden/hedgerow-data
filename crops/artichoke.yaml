@@ -1,0 +1,26 @@
+id: artichoke
+names:
+  en: Globe artichoke
+scientificName: Cynara cardunculus var. scolymus
+wikidataId: Q23043615
+family: asteraceae
+habit: herbaceous
+use: vegetable
+lifeCycle: perennial
+frostTolerance: half-hardy
+hardinessZones: { min: 6, max: 10 }
+sun: full
+water: high
+feeding: heavy
+spacingCm:
+  inRow: 60
+  betweenRows: 80
+soilPh: { min: 6.5, max: 8.0 }
+windows:
+  indoorStart: { frost: last, weeksEarliest: -12, weeksLatest: -8 }
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: 0 }
+notes: Grown for its flower buds; cut them full-size, before the bracts open. Plants need about ten days below 10 °C to send up flower stalks, so set them out while spring is still cool. A perennial from zone 6 if cut back and mulched deeply over winter; in colder places store the roots indoors or grow it as an annual. Shallow roots, so keep the soil moist. Values from Cornell, Utah State, and Arizona extension guides; Cornell gives zone 6 as the cold limit.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation

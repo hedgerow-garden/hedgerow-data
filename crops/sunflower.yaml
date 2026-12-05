@@ -1,0 +1,31 @@
+id: sunflower
+names:
+  en: Sunflower
+scientificName: Helianthus annuus
+wikidataId: Q171497
+family: asteraceae
+habit: herbaceous
+use: flower
+lifeCycle: annual
+frostTolerance: tender
+sun: full
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 30
+  betweenRows: 75
+sowingDepthCm: 2.5
+germinationDays: { min: 7, max: 10 }
+minSoilTemperatureC: 16
+soilPh: { min: 6.0, max: 6.8 }
+cropCoefficients:
+  initial: 0.35
+  mid: 1.0
+  end: 0.35
+windows:
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 3 }
+notes: Grown for cut flowers, edible seed, and to feed birds and pollinators. Give dwarf kinds about 15 cm and giants about 60 cm; sow every two weeks or so for flowers all summer. It takes some drought, but water it around flowering. Birds take ripening seed, so protect heads you mean to harvest. Values from Minnesota and Georgia extension guides. Crop coefficients from FAO-56 Table 12.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation

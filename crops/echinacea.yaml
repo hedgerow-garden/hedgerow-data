@@ -1,0 +1,27 @@
+id: echinacea
+names:
+  en: Purple coneflower
+scientificName: Echinacea purpurea
+wikidataId: Q272661
+family: asteraceae
+habit: herbaceous
+use: flower
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 3, max: 9 }
+sun: full
+water: low
+feeding: light
+spacingCm:
+  inRow: 50
+  betweenRows: 60
+sowingDepthCm: 0.3
+germinationDays: { min: 10, max: 20 }
+windows:
+  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+notes: A native prairie flower for pollinators; leave the seed heads standing over winter for goldfinches. It grows in full sun or part shade and takes drought once established, but space it well so air moves between plants, which keeps mildew down. Barely cover the seed. Germination improves after a month or two cold and moist, so chill seed in the refrigerator first or sow it outdoors in fall; plants from seed take two years or more to fill out. Values from Clemson and Penn State extension guides.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation

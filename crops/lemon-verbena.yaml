@@ -1,0 +1,24 @@
+id: lemon-verbena
+names:
+  en: Lemon verbena
+scientificName: Aloysia citrodora
+wikidataId: Q206532
+family: verbenaceae
+habit: shrub
+use: herb
+lifeCycle: perennial
+frostTolerance: half-hardy
+hardinessZones: { min: 8, max: 11 }
+sun: full
+water: moderate
+feeding: heavy
+spacingCm:
+  inRow: 40
+  betweenRows: 40
+windows:
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+notes: A lemon-scented shrub, 2 m or more in the ground in zone 8 and warmer, about 1 m in a pot. It takes only light frost, so in colder places grow it in a pot and bring it indoors before frost, where it drops its leaves. A heavy feeder; feed every two weeks while it grows, and harvest often to keep it bushy. Grow it from cuttings; seed is unreliable. Values from Illinois and NC State extension guides; spacing from a garden-supplier guide (Bonnie Plants), as extension guides give none.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation

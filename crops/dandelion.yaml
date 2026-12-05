@@ -1,0 +1,28 @@
+id: dandelion
+names:
+  en: Dandelion
+scientificName: Taraxacum officinale
+wikidataId: Q131219
+family: asteraceae
+habit: herbaceous
+use: vegetable
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 3, max: 10 }
+sun: full
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 12
+  betweenRows: 38
+sowingDepthCm: 0.3
+germinationDays: { min: 7, max: 21 }
+soilPh: { min: 6.0, max: 6.4 }
+windows:
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 4 }
+  fallSow: { frost: first, weeksEarliest: -6, weeksLatest: -6 }
+notes: Cultivated kinds grown for greens, picked young before the plant flowers; covering plants for a week first makes leaves paler and less bitter. Seed needs light, so barely cover it. Sow every week or two for a steady supply, and cut flowers before they seed. Values from SARE's Northeast crop production manual (soil pH from Cornell's nutrient guidelines); sowing times, spacing, and zones from a seed-company guide (Johnny's Seeds).
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation
