@@ -8,7 +8,7 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 8 }
+hardinessZones: { min: 3, max: 8 }
 sun: full
 water: moderate
 feeding: light
@@ -71,24 +71,48 @@ windows:
 varieties:
   - id: pear-bartlett
     name: Bartlett
-    notes: Recommended by Cornell; prone to fire blight, and D'Anjou pollinates it (Oklahoma).
+    notes: Recommended by Cornell; prone to fire blight, and D'Anjou pollinates it (Oklahoma). Not hardy enough for most Minnesota gardens (Minnesota).
   - id: pear-gorham
     name: Gorham
     notes: Recommended by Cornell; ripens after Bartlett.
   - id: pear-bosc
     name: Bosc
-    notes: Recommended by Cornell, the latest of its picks; partly self-fruitful (Oklahoma).
+    notes: Recommended by Cornell, the latest of its picks; partly self-fruitful (Oklahoma). Not hardy enough for most Minnesota gardens (Minnesota).
   - id: pear-seckel
     name: Seckel
     notes: The one pear Cornell does not call very prone to fire blight; sets fruit alone but crops better with a partner (Oklahoma).
-notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty. Starts fruiting in 3 to 10 years. All but Seckel are very prone to fire blight, so avoid wet, very acid, or overfed soil. The dwarf and semi-dwarf spacing is scaled from the standard tree's. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
+  - id: pear-summercrisp
+    name: Summercrisp
+    notes: Crisp and mild, like an Asian pear. Pick it in mid August while still green with a red blush, and eat it without ripening. Resists fire blight; Juicy Jewel can pollinate it (Minnesota).
+  - id: pear-juicy-jewel
+    name: Juicy Jewel
+    notes: An Asian-type pear, eaten crisp from the tree once its background turns yellow-green; ripens mid August. Very good in zone 4, not for zone 3. It and Summercrisp pollinate each other (Minnesota).
+  - id: pear-parker
+    name: Parker
+    notes: Like Bartlett in size and taste; ripens mid August and may set some fruit alone. Prone to fire blight, and may fail in winters north of Minneapolis and Saint Paul (Minnesota).
+  - id: pear-ure
+    name: Ure
+    notes: Small, well-flavored Bartlett-type fruit on a smaller tree, to about 4.5 m; ripens mid August. Hardy where other pears fail, with Golden Spice for pollen; prone to fire blight (Minnesota).
+  - id: pear-golden-spice
+    name: Golden Spice
+    notes: Small fruit, good for canning, on a tree to about 6 m; ripens late August. Very hardy and very resistant to fire blight. The pollen partner for Ure where other pears cannot grow; in zone 4, a better-tasting pear is the better choice (Minnesota).
+  - id: pear-patten
+    name: Patten
+    notes: Large, Bartlett-like fruit, very good fresh; ripens mid to late September. A little hardier than Parker and may set some fruit alone; prone to fire blight (Minnesota).
+  - id: pear-gourmet
+    name: Gourmet
+    notes: Sweet, juicy, crisp fruit; ripens mid to late September and tolerates fire blight. Its pollen sets no fruit on another pear (Minnesota).
+  - id: pear-luscious
+    name: Luscious
+    notes: Small to medium fruit with Bartlett's flavor, firm but melting; ripens mid to late September and tolerates fire blight. Its pollen sets no fruit on another pear; Parker pollinates it (Minnesota).
+notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty. Starts fruiting in 3 to 10 years. Cornell's picks but Seckel are very prone to fire blight; avoid wet, very acid, or overfed soil. In zone 3, grow Ure with Golden Spice (Minnesota). The dwarf and semi-dwarf spacing is scaled from the standard tree's. Varieties from Cornell and Minnesota. Crop coefficients from López-Urrea et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
   - id: ncsu-pear
     fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun]
   - id: umn-pear
-    fields: [sun, water, feeding, rootstocks, soilPh, notes]
+    fields: [hardinessZones, sun, water, feeding, rootstocks, soilPh, varieties, notes]
   - id: cornell-fruit-guide
     fields: [spacingCm, rootstocks, windows, varieties, notes]
   - id: uky-ho82
