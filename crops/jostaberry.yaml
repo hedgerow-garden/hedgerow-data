@@ -1,0 +1,40 @@
+id: jostaberry
+names:
+  en: Jostaberry
+scientificName: Ribes ×nidigrolaria
+wikidataId: Q1079241
+family: grossulariaceae
+habit: shrub
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 3, max: 8 }
+sun: part
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 120
+  betweenRows: 210
+soilPh: { min: 6.0, max: 7.0 }
+cropCoefficients:
+  initial: 0.3
+  mid: 1.05
+  end: 0.5
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+notes: A thornless cross of black currant and gooseberry, with large, nearly black berries that look like gooseberries and taste mildly of black currant; pick them soft and fully colored. Resists powdery mildew and white pine blister rust; excellent to very good in zones 3 to 5 (Minnesota). Fruit sets best with both black and red forms (Colorado State). Some areas restrict all currants. Crop coefficients from FAO-56 (berries, bushes).
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: umn-currants-gooseberries
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, windows, notes]
+  - id: umn-edible-fruits-nuts
+    fields: [hardinessZones]
+  - id: csu-currants
+    fields: [water, feeding, spacingCm, soilPh, notes]
+  - id: wisc-uncommon-jostaberry
+    fields: [notes]
+  - id: cornell-fruit-guide
+    fields: [notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

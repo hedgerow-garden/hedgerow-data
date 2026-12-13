@@ -1,0 +1,92 @@
+id: lingonberry
+names:
+  en: Lingonberry
+scientificName: Vaccinium vitis-idaea
+wikidataId: Q93235
+family: ericaceae
+habit: shrub
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 2, max: 7 }
+sun: full
+water: moderate
+feeding: light
+spacingCm:
+  inRow: 30
+  betweenRows: 90
+soilPh: { min: 4.3, max: 5.5 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: lingonberry-erntesegen
+    name: Erntesegen
+    notes: Vigorous and upright, 30 to 38 cm; the highest yields and the sweetest, largest berries in Oregon's trial. From Germany.
+  - id: lingonberry-ida
+    name: Ida
+    notes: Low, 13 to 18 cm, flowering heavily after two years; high yields of the largest, dark red berries, overripe by mid November. From Sweden.
+  - id: lingonberry-erntekrone
+    name: Erntekrone
+    notes: Upright and vigorous, 20 to 30 cm, with rounded leaves; good summer and fall crops of medium to large berries. From Germany.
+  - id: lingonberry-erntedank
+    name: Erntedank
+    notes: 36 to 41 cm and spreading from year 3; good summer and fall crops of small to medium, bright red berries. From Germany.
+  - id: lingonberry-ammerland
+    name: Ammerland
+    notes: Vigorous, 30 to 36 cm, with high yields of medium to large berries; one of the oldest cultivars. From the Netherlands.
+  - id: lingonberry-masovia
+    name: Masovia
+    notes: High-yielding and fast-spreading, 20 to 30 cm, with medium, bright red berries. From Poland.
+  - id: lingonberry-koralle
+    name: Koralle
+    notes: Bushy and upright, 30 to 36 cm, easy to pick, but slow to spread; tangy, pale to medium red berries. Prone to root rot in heavy, wet soil and sensitive to heavy feeding. From the Netherlands.
+  - id: lingonberry-koralle-german
+    name: Koralle (German)
+    notes: A German form of Koralle, 30 to 38 cm, with moderate summer and fall crops of large, evenly bright red berries borne high on the bush.
+  - id: lingonberry-sanna
+    name: Sanna
+    notes: Compact and upright, 15 to 23 cm, slow to spread; crops well in summer but poorly in fall, with dark red berries that ripen evenly. From Sweden.
+  - id: lingonberry-linnea
+    name: Linnea
+    notes: Low, 13 to 23 cm, with medium, very dark red berries, very ripe by November; too new for yield figures. From Sweden.
+  - id: lingonberry-splendor
+    name: Splendor
+    notes: 15 to 25 cm; bears early and heavily from year 3, with flowers somewhat tolerant of frost and small berries high in anthocyanins. From the U.S.
+  - id: lingonberry-european-red
+    name: European Red
+    notes: Low, 13 to 20 cm, and fast-spreading, with modest yields of small, light red berries; a good ornamental. From the U.S.
+  - id: lingonberry-scarlet
+    name: Scarlet
+    notes: Vigorous, 10 to 20 cm, with moderate yields and plenty of pollen; often planted as an ornamental. From Norway.
+  - id: lingonberry-regal
+    name: Regal
+    notes: Very low, 5 to 10 cm, with dark leaves, some frost resistance, and few small, dull red berries; mainly ornamental. From the U.S.
+  - id: lingonberry-red-pearl
+    name: Red Pearl
+    notes: A pollinizer, 33 to 38 cm and upright; low yields of small to medium berries, and sensitive to heavy feeding. From the Netherlands.
+  - id: lingonberry-sussi
+    name: Sussi
+    notes: A pollinizer, 18 to 25 cm and spreading, with a moderate mid-October crop; some resistance to root rot. From Sweden.
+notes: An evergreen ground cover 15 to 45 cm tall that spreads by rhizomes to fill a bed in 4 or 5 years. Needs acid, well-drained soil rich in organic matter; very sensitive to salt, so feed lightly with chloride-free fertilizer. Flowers twice on last year's growth, for crops in late summer and mid fall. A pollinizer variety gives bigger berries. Without snow, cover plants below about -12 °C. First fruit in 2 or 3 years.
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: osu-pnw583
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        water,
+        feeding,
+        spacingCm,
+        soilPh,
+        varieties,
+        notes,
+      ]
+  - id: umass-lingonberry
+    fields: [sun, spacingCm, windows, notes]
+  - id: umn-edible-fruits-nuts
+    fields: [hardinessZones]

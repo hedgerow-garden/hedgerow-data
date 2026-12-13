@@ -36,6 +36,7 @@ Only the SVG files were taken, unchanged except where the table below says recol
 | `garlic-chives.svg`    | `garlic-chive`         |
 | `hot-pepper.svg`       | `cayenne-pepper`       |
 | `kale.svg`             | `curly-kale`           |
+| `lingonberry.svg`      | `blueberry`, recolored |
 | `lettuce.svg`          | `loose-leaf-lettuce`   |
 | `marjoram.svg`         | `majoram`              |
 | `melon.svg`            | `generic-melon`        |
@@ -58,4 +59,6 @@ Only the SVG files were taken, unchanged except where the table below says recol
 
 Drawn for this repository to match the style guide in [README.md](README.md),
 and dedicated to the public domain (CC0) with the rest of it:
-aronia, calendula, comfrey, elderberry, fig, gooseberry, grape, hardy-kiwi, haskap, hazelnut, horseradish (in `library/`, until horseradish is a crop), marigold, mulberry, nasturtium, pawpaw, persimmon, quince, red-currant, rhubarb, serviceberry, sour-cherry, sweet-alyssum, tansy.
+aronia, black-currant, calendula, comfrey, elderberry, fig, goji, gooseberry, grape, hardy-kiwi, haskap, hazelnut, horseradish (in `library/`, until horseradish is a crop), jostaberry, marigold, mulberry, nasturtium, pawpaw, persimmon, quince, red-currant, rhubarb, serviceberry, sour-cherry, sweet-alyssum, tansy.
+The black-currant and jostaberry icons are the red-currant and gooseberry
+drawings recolored.

@@ -1,0 +1,89 @@
+id: black-currant
+names:
+  en: Black currant
+scientificName: Ribes nigrum
+wikidataId: Q146604
+family: grossulariaceae
+habit: shrub
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 3, max: 8 }
+sun: part
+water: moderate
+feeding: heavy
+spacingCm:
+  inRow: 135
+  betweenRows: 240
+soilPh: { min: 5.5, max: 6.5 }
+cropCoefficients:
+  initial: 0.3
+  mid: 1.05
+  end: 0.5
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: black-currant-titania
+    name: Titania
+    notes: Vigorous, to about 2 m, with large, good berries; bears within three years and is self-fertile. Immune to blister rust and resists powdery mildew (Minnesota). Branches can snap under snow or a heavy crop (Wisconsin).
+  - id: black-currant-ben-sarek
+    name: Ben Sarek
+    notes: Compact, under 1 m, with heavy crops of large berries for its size; copes with some frost in bloom and highly resists blister rust, but is prone to powdery mildew (Minnesota). A little milder than most, and berries drop when fully ripe (Wisconsin).
+  - id: black-currant-crandall
+    name: Crandall
+    notes: Milder than other black currants and very resistant to blister rust; clove-scented spring flowers and bright fall color. Weak canes can bend to the ground under a full crop, so it may need support (Minnesota).
+  - id: black-currant-crusader
+    name: Crusader
+    notes: Immune to blister rust, with large berries of only fair quality on a vigorous bush. Not self-fertile, so plant another black currant with it (Minnesota).
+  - id: black-currant-ben-lomond
+    name: Ben Lomond
+    notes: Upright, about 1.3 m tall, with high yields of large, firm, intensely flavored berries that ripen together. Prone to blister rust and leaf spot (Wisconsin).
+  - id: black-currant-swedish-black
+    name: Swedish Black
+    notes: Sold as sweeter than most, but in Wisconsin's trial it caught leaf disease, made few new canes, and gave small, sparse, plain fruit (Wisconsin).
+  - id: black-currant-blackcomb
+    name: Blackcomb
+    notes: Resists blister rust; one of the top yielders in a Midwest trial, about 1.2 m tall, ripening in mid July (Savanna Institute).
+  - id: black-currant-cheakamus
+    name: Cheakamus
+    notes: Resists blister rust; one of the top yielders in a Midwest trial, about 1.2 m tall and spreading, with some cane dieback (Savanna Institute).
+  - id: black-currant-tiben
+    name: Tiben
+    notes: Moderately prone to blister rust; one of the top yielders in a Midwest trial, about 1.1 m tall, ripening in mid July (Savanna Institute).
+  - id: black-currant-nicola
+    name: Nicola
+    notes: Resists blister rust; good yields and the first to ripen in a Midwest trial, around July 1, about 1.3 m tall, with some cane dieback (Savanna Institute).
+  - id: black-currant-stikine
+    name: Stikine
+    notes: Resists blister rust while keeping good fruit, but prone to cane dieback in a Midwest trial (Savanna Institute).
+  - id: black-currant-tahsis
+    name: Tahsis
+    notes: Resists blister rust; a spreading bush about 1.1 m tall with modest yields and some cane dieback (Savanna Institute).
+  - id: black-currant-whistler
+    name: Whistler
+    notes: Resists blister rust; about 1 m tall with fair yields and some cane dieback (Savanna Institute).
+  - id: black-currant-tofino
+    name: Tofino
+    notes: Resists blister rust; the last to leaf out, bloom, and ripen in a Midwest trial, in late July, with low yields (Savanna Institute).
+  - id: black-currant-consort
+    name: Consort
+    notes: An early rust-resistant hybrid (Cornell), with poor fruit and low yields in a Midwest trial (Savanna Institute).
+  - id: black-currant-coronet
+    name: Coronet
+    notes: An early rust-resistant hybrid with poor fruit and modest yields in a Midwest trial (Savanna Institute).
+notes: A bush 1.2 to 1.8 m tall, wider-spaced than red currant. Most varieties set fruit alone, but a second variety raises yield and berry size. Bears in year 3, fully by year 5, mostly on 1- and 2-year-old wood. Plain Ribes nigrum is very prone to white pine blister rust, and some states, New York among them, still ban black currants; choose resistant varieties and check local rules. Crop coefficients from FAO-56 (berries, bushes).
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: umn-currants-gooseberries
+    fields: [names, habit, use, lifeCycle, frostTolerance, spacingCm, windows, varieties, notes]
+  - id: savanna-black-currant
+    fields: [hardinessZones, sun, soilPh, varieties, notes]
+  - id: cornell-fruit-guide
+    fields: [sun, water, feeding, varieties, notes]
+  - id: csu-currants
+    fields: [spacingCm]
+  - id: wisc-uncommon-black-currant
+    fields: [varieties]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
