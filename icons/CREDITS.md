@@ -9,49 +9,50 @@ by OpenFarm and its contributors, taken at commit
 them without restriction." It also asks for "a credit somewhere to help other
 people find them", which this file is. Thank you to everyone who drew them.
 
-Only the SVG files were taken, unchanged:
+Only the SVG files were taken, unchanged except where the table below says recolored:
 
 - `generic-plant.svg` and `generic-flower.svg`.
 - Every drawing in `library/`, named as in open-crop-icons.
 - These crop icons, under the same name: almond, apricot, arugula, asian-pear, asparagus, basil, beet, black-salsify, blackberry, blueberry, bok-choy, borage, broccoli, carrot, cauliflower, celery, cilantro, cucumber, dandelion, dill, echinacea, eggplant, garlic, ginger, kohlrabi, lavender, leek, lemon-balm, lemon-verbena, lemongrass, lima-bean, lovage, mint, napa-cabbage, okra, oregano, parsley, parsnip, peach, peanut, plum, pumpkin, radicchio, raspberry, rosemary, rutabaga, sage, salsify, shallot, spinach, stevia, strawberry, sunflower, sweet-potato, swiss-chard, thyme, tomatillo, tomato, turmeric, turnip, watercress, watermelon.
 - These crop icons, renamed to the crop's id:
 
-| Here                   | In open-crop-icons    |
-| ---------------------- | --------------------- |
-| `apple.svg`            | `generic-apple`       |
-| `artichoke.svg`        | `atrichoke`           |
-| `brussels-sprouts.svg` | `brussel-sprout`      |
-| `bunching-onion.svg`   | `green-onion`         |
-| `bush-bean.svg`        | `blue-lake-bean`      |
-| `cabbage.svg`          | `green-cabbage`       |
-| `celeriac.svg`         | `celeriac-root`       |
-| `chamomile.svg`        | `german-chamomile`    |
-| `chives.svg`           | `onion-chive`         |
-| `collards.svg`         | `collard-greens`      |
-| `edamame.svg`          | `soy-bean`            |
-| `endive.svg`           | `curly-endive`        |
-| `fava-bean.svg`        | `broad-bean`          |
-| `florence-fennel.svg`  | `fennel`              |
-| `garlic-chives.svg`    | `garlic-chive`        |
-| `hot-pepper.svg`       | `cayenne-pepper`      |
-| `kale.svg`             | `curly-kale`          |
-| `lettuce.svg`          | `loose-leaf-lettuce`  |
-| `marjoram.svg`         | `majoram`             |
-| `melon.svg`            | `generic-melon`       |
-| `miners-lettuce.svg`   | `claytonia`           |
-| `mustard-greens.svg`   | `red-giant-mustard`   |
-| `nectarine.svg`        | `nectratine`          |
-| `onion.svg`            | `yellow-onion`        |
-| `pea.svg`              | `snap-pea`            |
-| `pear.svg`             | `green-bartlett-pear` |
-| `pole-bean.svg`        | `runner-bean`         |
-| `potato.svg`           | `russet-potato`       |
-| `radish.svg`           | `cherry-bell-radish`  |
-| `summer-squash.svg`    | `zucchini`            |
-| `sweet-cherry.svg`     | `bing-cherry`         |
-| `sweet-corn.svg`       | `corn`                |
-| `sweet-pepper.svg`     | `green-bell-pepper`   |
-| `winter-squash.svg`    | `butternut-squash`    |
+| Here                   | In open-crop-icons     |
+| ---------------------- | ---------------------- |
+| `apple.svg`            | `generic-apple`        |
+| `artichoke.svg`        | `atrichoke`            |
+| `black-raspberry.svg`  | `raspberry`, recolored |
+| `brussels-sprouts.svg` | `brussel-sprout`       |
+| `bunching-onion.svg`   | `green-onion`          |
+| `bush-bean.svg`        | `blue-lake-bean`       |
+| `cabbage.svg`          | `green-cabbage`        |
+| `celeriac.svg`         | `celeriac-root`        |
+| `chamomile.svg`        | `german-chamomile`     |
+| `chives.svg`           | `onion-chive`          |
+| `collards.svg`         | `collard-greens`       |
+| `edamame.svg`          | `soy-bean`             |
+| `endive.svg`           | `curly-endive`         |
+| `fava-bean.svg`        | `broad-bean`           |
+| `florence-fennel.svg`  | `fennel`               |
+| `garlic-chives.svg`    | `garlic-chive`         |
+| `hot-pepper.svg`       | `cayenne-pepper`       |
+| `kale.svg`             | `curly-kale`           |
+| `lettuce.svg`          | `loose-leaf-lettuce`   |
+| `marjoram.svg`         | `majoram`              |
+| `melon.svg`            | `generic-melon`        |
+| `miners-lettuce.svg`   | `claytonia`            |
+| `mustard-greens.svg`   | `red-giant-mustard`    |
+| `nectarine.svg`        | `nectratine`           |
+| `onion.svg`            | `yellow-onion`         |
+| `pea.svg`              | `snap-pea`             |
+| `pear.svg`             | `green-bartlett-pear`  |
+| `pole-bean.svg`        | `runner-bean`          |
+| `potato.svg`           | `russet-potato`        |
+| `radish.svg`           | `cherry-bell-radish`   |
+| `summer-squash.svg`    | `zucchini`             |
+| `sweet-cherry.svg`     | `bing-cherry`          |
+| `sweet-corn.svg`       | `corn`                 |
+| `sweet-pepper.svg`     | `green-bell-pepper`    |
+| `winter-squash.svg`    | `butternut-squash`     |
 
 ## Drawn for hedgerow-data
 

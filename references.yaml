@@ -1379,6 +1379,17 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/malus-domestica/
+- id: ncsu-black-raspberry
+  title: Rubus occidentalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/rubus-occidentalis/
+- id: osu-ec1303
+  title: Growing blackberries in your home garden (EC 1303)
+  publisher: Oregon State University Extension Service
+  authors: B. Strik, E. Dixon, A. J. Detweiler, N. Sanchez
+  kind: extension
+  url: https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC1303.pdf
 - id: ncsu-pear
   title: Pyrus communis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
