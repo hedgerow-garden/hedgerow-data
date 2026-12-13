@@ -1,0 +1,52 @@
+id: goji
+names:
+  en: Goji
+scientificName: Lycium barbarum
+wikidataId: Q196332
+family: solanaceae
+habit: shrub
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 4, max: 7 }
+sun: full
+water: moderate
+feeding: light
+spacingCm:
+  inRow: 90
+  betweenRows: 210
+soilPh: { min: 7.0, max: 8.0 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: goji-crimson-star
+    name: Crimson Star
+    notes: Also sold as Ningxia No. 1; bears 1 to 2 years after planting, fully in 3 to 5 (Utah State).
+  - id: goji-phoenix-tears
+    name: Phoenix Tears
+    notes: Bears 1 to 2 years after planting, fully in 3 to 5 (Utah State).
+  - id: goji-wolfberry-agrodevco
+    name: Wolfberry Agrodevco
+    notes: Hard to find (Utah State).
+notes: Kept 1 to 2 m tall by pruning, up to 3.5 m if not; most plants are spiny. Self-fertile. Fruit grows on this year's wood, so prune each winter and pinch shoot tips in early summer. After about 3 years it suckers, and it can spread by seed, so dig out suckers. Avoid acid or waterlogged soil; uneven watering brings blossom end rot. Bears from year 2, fully in 3 to 5, with berries from mid summer to fall, picked by hand. Watch for goji gall mite.
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: usu-goji
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]

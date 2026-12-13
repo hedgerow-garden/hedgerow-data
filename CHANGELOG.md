@@ -21,6 +21,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- Four fruit bushes: black currant (16 varieties, with which resist white pine blister rust and where it is still banned), jostaberry, lingonberry (16 varieties), and goji (#92).
 - Black raspberry, with Cornell's and Minnesota's black and purple varieties: it grows in a hill, set 120 cm apart, and is pruned to side branches (#136). Blackberry gains Oregon State's cultivars and their zones, boysenberry and loganberry among them.
 - Apples and pears for cold winters: 41 apple and 8 pear varieties from the University of Minnesota and Utah State University guides, with each one's hardiness zones, ripening time, keeping, fire blight, and pollination notes, and the same facts added to ten apples and two pears already listed. Pear's coldest zone is now 3, for Ure grown with Golden Spice (#130).
 

@@ -1636,6 +1636,52 @@
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-currants-and-gooseberries-in-the-home-garden
+- id: umn-edible-fruits-nuts
+  title: Growing edible fruits and nuts
+  publisher: University of Minnesota Extension
+  authors: G. Wyatt
+  year: 2021
+  kind: extension
+  url: https://extension.umn.edu/agriculture/farm-operations-and-systems/agroforestry/growing-edible-fruits-and-nuts
+- id: savanna-black-currant
+  title: Black currant grower's guide for the Midwestern US
+  publisher: Savanna Institute, published by University of Wisconsin-Madison Division of Extension
+  year: 2023
+  kind: extension
+  url: https://cropsandsoils.extension.wisc.edu/files/2023/07/2023-SI-BlackCurrant-GrowersGuide_ENGLISH_web.pdf
+- id: wisc-uncommon-black-currant
+  title: European black currant (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/european-black-currant/
+- id: wisc-uncommon-jostaberry
+  title: Jostaberry (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/jostaberry/
+- id: csu-currants
+  title: Currants, gooseberries, and jostaberries
+  publisher: Colorado State University Extension
+  kind: extension
+  url: https://extension.colostate.edu/resource/currants-gooseberries-and-jostaberries/
+- id: osu-pnw583
+  title: Lingonberry production guide for the Pacific Northwest (PNW 583)
+  publisher: Oregon State University Extension Service
+  authors: R. Penhallegon
+  kind: extension
+  url: https://extension.oregonstate.edu/sites/default/files/catalog/auto/PNW583.pdf
+- id: umass-lingonberry
+  title: 'Lingonberry: an attractive landscape plant and a unique small fruit'
+  publisher: UMass Amherst Center for Agriculture, Food, and the Environment
+  year: 2012
+  kind: extension
+  url: https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/lingonberry-attractive-landscape-plant-unique-small-fruit
+- id: usu-goji
+  title: Goji in the garden
+  publisher: Utah State University Extension
+  year: 2015
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/goji-in-the-garden
 - id: wisc-uncommon-red-currant
   title: The red currant group (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
