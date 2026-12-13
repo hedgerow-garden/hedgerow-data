@@ -47,9 +47,15 @@
 - id: fabaceae
   name: Fabaceae
   commonName: Legume family (bean, pea)
+- id: fagaceae
+  name: Fagaceae
+  commonName: Beech family (chestnut)
 - id: grossulariaceae
   name: Grossulariaceae
   commonName: Currant family (currant, gooseberry)
+- id: juglandaceae
+  name: Juglandaceae
+  commonName: Walnut family (walnut, pecan)
 - id: lamiaceae
   name: Lamiaceae
   commonName: Mint family (basil, mint, oregano)

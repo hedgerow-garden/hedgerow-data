@@ -1,0 +1,116 @@
+id: pecan
+names:
+  en: Pecan
+scientificName: Carya illinoinensis
+wikidataId: Q333877
+family: juglandaceae
+habit: tree
+use: nut
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 5, max: 9 }
+sun: full
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 2740
+  betweenRows: 2740
+rootstocks:
+  standard:
+    spacingCm: { inRow: 2740, betweenRows: 2740 }
+    yearsToFruit: { min: 5, max: 7 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: pecan-burkett
+    name: Burkett
+    notes: Type II. Prized in home plantings for well-flavored, large, round nuts, but slow to bear, modest crops, and late to ripen, so it needs a long, hot season (New Mexico State).
+  - id: pecan-creek
+    name: Creek
+    notes: Type I. Bears very young and heavily, with large, thick-shelled nuts (New Mexico State).
+  - id: pecan-cheyenne
+    name: Cheyenne
+    notes: Type I. Bears young and heavily, with tasty, light-colored kernels, but crops are often heavy one year and light the next, and aphids favor it (New Mexico State).
+  - id: pecan-harper
+    name: Harper
+    notes: Type II. Leafs out a little after Western, so late frosts hurt it less; larger nuts, ten days earlier, and steadier crops (New Mexico State).
+  - id: pecan-ideal
+    name: Ideal
+    notes: Type II, also sold as Bradley. Small, well-filled nuts of superb flavor, ripening 10 to 14 days before Western; young trees suffer in hard freezes (New Mexico State).
+  - id: pecan-kanza
+    name: Kanza
+    notes: Type II. Small, thick-shelled, well-filled nuts that ripen early; good where winters are cold and seasons short, and a pollinizer for Pawnee (New Mexico State). Resists scab; a home-planting pick (Alabama).
+  - id: pecan-lakota
+    name: Lakota
+    notes: Type II. Medium, very high-quality nuts with light kernels, two weeks after Pawnee; suits cooler, shorter seasons. Overbearing weakens its winter hardiness (New Mexico State). Resists scab (Alabama).
+  - id: pecan-lipan
+    name: Lipan
+    notes: Type I. Large nuts on young trees, ripening about two weeks after Pawnee; still little tested (New Mexico State).
+  - id: pecan-nacono
+    name: Nacono
+    notes: Type II. Very large, very high-quality nuts with light kernels, but late to ripen, so best where seasons are long; aphids favor it (New Mexico State).
+  - id: pecan-navaho
+    name: Navaho
+    notes: Type I. Bears very young and heavily, with good nuts (New Mexico State).
+  - id: pecan-pawnee
+    name: Pawnee
+    notes: Type I. Large, attractive, flavorful nuts that ripen weeks before Western and Wichita, so it suits shorter seasons; lighter crops, and more prone to zinc shortage (New Mexico State).
+  - id: pecan-rincon
+    name: Rincon
+    notes: Type II. Hardy and vigorous; slow to start bearing but steady once it does, with large nuts (New Mexico State).
+  - id: pecan-salopek
+    name: Salopek
+    notes: Type II. Large, thin-shelled nuts of excellent flavor, ripening with Wichita; less prone to zinc shortage than Wichita (New Mexico State).
+  - id: pecan-san-saba-improved
+    name: San Saba Improved
+    notes: Type I. Small, well-filled nuts of excellent flavor, two to three weeks before Western, but slow to bear and light crops (New Mexico State).
+  - id: pecan-sullivan
+    name: Sullivan
+    notes: Type II. Elongated, thin-shelled nuts that ripen earlier than other New Mexico cultivars, so it may suit shorter seasons (New Mexico State).
+  - id: pecan-waco
+    name: Waco
+    notes: Type I. A handsome, dense shade tree with large, high-quality nuts and good crops so far (New Mexico State).
+  - id: pecan-western
+    name: Western
+    notes: Type I, also sold as Western Schley. Reliable heavy crops of medium nuts from year 6 or 7, but late to ripen; less prone to zinc shortage. Pair it with a Type II such as Wichita or Ideal (New Mexico State).
+  - id: pecan-wichita
+    name: Wichita
+    notes: Type II. Bears from year 5 or 6 and very heavily, with larger nuts than Western, but weak branches, a high zinc need, and several nut disorders (New Mexico State).
+  - id: pecan-amling
+    name: Amling
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-adams-5
+    name: Adams 5
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-miss-l
+    name: Miss L
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-prilop
+    name: Prilop
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-headquarters
+    name: Headquarters
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-mcmillan
+    name: McMillan
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-elliott
+    name: Elliott
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-avalon
+    name: Avalon
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+  - id: pecan-gafford
+    name: Gafford
+    notes: Resists scab; one of Alabama's picks for home planting, where trees cannot be sprayed (Alabama).
+notes: A very large tree; give it 24 to 30 m. Wind carries the pollen and most cultivars cannot pollinate themselves, so plant a Type I (sheds pollen first) near a Type II (receptive first). Bears in year 5 to 7, often heavily one year and lightly the next. Needs a long, hot season; where it is short, pick early cultivars. Needs much zinc, scarce in alkaline soil. Where scab is common and spraying is impractical, choose a scab-resistant cultivar. Water in late summer.
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ncsu-pecan
+    fields: [hardinessZones]
+  - id: aces-pecan
+    fields:
+      [names, habit, use, lifeCycle, sun, water, feeding, spacingCm, windows, varieties, notes]
+  - id: nmsu-h659
+    fields: [frostTolerance, rootstocks, varieties, notes]

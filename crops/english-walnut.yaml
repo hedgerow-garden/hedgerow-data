@@ -1,0 +1,83 @@
+id: english-walnut
+names:
+  en: English walnut
+scientificName: Juglans regia
+wikidataId: Q46871
+family: juglandaceae
+habit: tree
+use: nut
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 3, max: 7 }
+sun: full
+water: moderate
+feeding: light
+spacingCm:
+  inRow: 1220
+  betweenRows: 1220
+rootstocks:
+  standard:
+    spacingCm: { inRow: 1220, betweenRows: 1220 }
+    yearsToFruit: { min: 7, max: 8 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: english-walnut-ambassador
+    name: Ambassador
+    notes: Carpathian; large kernels and medium to high, reliable yields; sets nuts alone; mid-season (Utah State).
+  - id: english-walnut-bedco-1
+    name: 'Bedco #1'
+    notes: Carpathian; large kernels, medium yields, good cold hardiness; needs a pollinizer; mid-season (Utah State).
+  - id: english-walnut-champion
+    name: Champion
+    notes: Carpathian; large, very flavorful kernels, low to medium yields; needs a pollinizer; early (Utah State).
+  - id: english-walnut-colby
+    name: Colby
+    notes: Carpathian; medium kernels and steady yearly crops, but not for the coldest areas; sets nuts alone; early (Utah State).
+  - id: english-walnut-hansen
+    name: Hansen
+    notes: Carpathian; small kernels on a smaller tree, 9 to 12 m; sets nuts alone; early (Utah State).
+  - id: english-walnut-idaho
+    name: Idaho
+    notes: Carpathian; medium kernels and high, reliable yields; sets nuts alone; mid-season (Utah State).
+  - id: english-walnut-kaiser
+    name: Kaiser
+    notes: Carpathian; very large kernels, medium yields; needs a pollinizer; ripens late, so not for cold areas (Utah State).
+  - id: english-walnut-lake
+    name: Lake
+    notes: Carpathian; large kernels, somewhat frost-resistant, and a fine pollinizer for many others; needs one itself; mid-season (Utah State).
+  - id: english-walnut-mesa
+    name: Mesa
+    notes: Carpathian; large kernels; takes winter cold and summer heat, best in warmer spots; sets nuts alone; mid to late season (Utah State).
+  - id: english-walnut-northern-prize
+    name: Northern Prize
+    notes: Carpathian; hardier than most, on a smaller tree, 9 to 12 m; medium kernels; needs a pollinizer; early to mid-season (Utah State).
+  - id: english-walnut-somers
+    name: Somers
+    notes: Carpathian; medium kernels and high, steady yearly crops; needs a pollinizer; early (Utah State).
+  - id: english-walnut-utah-giant
+    name: Utah Giant
+    notes: Carpathian; large kernels that come out easily, and better cold hardiness than most; needs a pollinizer; mid-season (Utah State).
+notes: Also called Persian walnut; a tree about 15 m tall and wide. Carpathian types take about -23 to -29 °C; grow others only in warm places. Late spring and early fall frosts can cost the crop, so pick late-blooming, early-ripening cultivars. Plant two cultivars together. Bears at 7 or 8 years, fully by about 15. Prune in late summer or fall to avoid bleeding. Fallen leaves hold chemicals that harm nearby plants; compost them fully. Watch for walnut husk fly.
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ncsu-english-walnut
+    fields: [hardinessZones]
+  - id: usu-walnut
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        rootstocks,
+        windows,
+        varieties,
+        notes,
+      ]

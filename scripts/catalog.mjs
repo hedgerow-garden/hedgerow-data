@@ -58,7 +58,8 @@ const SPACING_CM_BY_HABIT = {
   vine: [2, 300],
   cane: [20, 200],
   shrub: [15, 400],
-  tree: [150, 1200],
+  // Pecans want 24 to 30 m apart (#92).
+  tree: [150, 3100],
 };
 
 /** Read every data file under `dir`. */

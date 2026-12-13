@@ -1390,6 +1390,51 @@
   authors: B. Strik, E. Dixon, A. J. Detweiler, N. Sanchez
   kind: extension
   url: https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC1303.pdf
+- id: ncsu-chinese-chestnut
+  title: Castanea mollissima (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/castanea-mollissima/
+- id: ncsu-english-walnut
+  title: Juglans regia (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/juglans-regia/
+- id: ncsu-black-walnut
+  title: Juglans nigra (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/juglans-nigra/
+- id: ncsu-pecan
+  title: Carya illinoinensis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/carya-illinoinensis/
+- id: mu-af1007
+  title: Growing and marketing Chinese chestnuts (AF1007)
+  publisher: University of Missouri Center for Agroforestry
+  authors: R. Revord, M. Gold, N. Meier, J. B. Webber, K. Hunt, M. Warmund
+  year: 2022
+  kind: extension
+  url: https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agroforestry/af1007.pdf
+- id: usu-walnut
+  title: Walnuts in the home orchard
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/walnuts-in-the-home-orchard
+- id: aces-pecan
+  title: Pecan management
+  publisher: Alabama Cooperative Extension System
+  authors: C. East
+  year: 2024
+  kind: extension
+  url: https://www.aces.edu/blog/topics/crop-production/pecan-management/
+- id: nmsu-h659
+  title: Pecan cultivars for New Mexico (Guide H-659)
+  publisher: New Mexico State University Cooperative Extension Service
+  authors: R. Heerema
+  kind: extension
+  url: https://pubs.nmsu.edu/_h/H659.pdf
 - id: ncsu-pear
   title: Pyrus communis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
