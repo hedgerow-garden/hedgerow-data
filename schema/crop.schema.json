@@ -330,7 +330,7 @@
     "cm": {
       "type": "number",
       "exclusiveMinimum": 0,
-      "maximum": 2000
+      "maximum": 3100
     },
     "celsius": {
       "type": "number",

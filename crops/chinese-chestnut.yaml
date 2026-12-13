@@ -1,0 +1,67 @@
+id: chinese-chestnut
+names:
+  en: Chinese chestnut
+scientificName: Castanea mollissima
+wikidataId: Q699584
+family: fagaceae
+habit: tree
+use: nut
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 4, max: 8 }
+sun: full
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 1370
+  betweenRows: 1370
+rootstocks:
+  standard:
+    spacingCm: { inRow: 1370, betweenRows: 1370 }
+    yearsToFruit: { min: 2, max: 3 }
+soilPh: { min: 5.5, max: 6.5 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: chinese-chestnut-gideon
+    name: Gideon
+    notes: Spreading; hardier than most Chinese chestnuts, with steady, high yields of even, easy-peeling nuts of excellent flavor. Nuts fall in early October (Missouri).
+  - id: chinese-chestnut-sleeping-giant
+    name: Sleeping Giant
+    notes: A larger, upright hybrid with Japanese and American chestnut in it; proven blight resistance and excellent nuts over a short season, late September (Missouri).
+  - id: chinese-chestnut-qing
+    name: Qing
+    notes: Spreading, with a compact crown and good branch angles; heavy crops of sweet, shiny mahogany nuts that keep well, sometimes too many. Nuts fall in early October (Missouri).
+  - id: chinese-chestnut-mossbarger
+    name: Mossbarger
+    notes: Spreading; steady, moderate crops of large, dark nuts that fall free of the bur early, from late September, and peel and keep well (Missouri).
+  - id: chinese-chestnut-peach
+    name: Peach
+    notes: Large nuts every year, but no real crop until about year 15 (Missouri).
+  - id: chinese-chestnut-eaton
+    name: Eaton
+    notes: Excellent nuts, but no longer recommended, as many grafts fail 7 or 8 years after grafting (Missouri).
+notes: A spreading tree 10 to 12 m tall. Not self-fruitful; plant at least three trees, of different cultivars if grafted, within about 60 m, as the wind carries the pollen. Grafted trees bear in 2 or 3 years; seedlings take longer and give smaller nuts. Wet or heavy soil brings root rot, and frost pockets kill opening buds. Keep children and pets clear of the spiny burs. Chestnut weevils may find a planting after 10 to 15 years, so pick up nuts promptly.
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ncsu-chinese-chestnut
+    fields: [hardinessZones]
+  - id: mu-af1007
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        rootstocks,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]

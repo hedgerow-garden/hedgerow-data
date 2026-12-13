@@ -1,0 +1,59 @@
+id: black-walnut
+names:
+  en: Black walnut
+scientificName: Juglans nigra
+wikidataId: Q852572
+family: juglandaceae
+habit: tree
+use: nut
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 4, max: 9 }
+sun: full
+water: moderate
+feeding: light
+spacingCm:
+  inRow: 1220
+  betweenRows: 1220
+rootstocks:
+  standard:
+    spacingCm: { inRow: 1220, betweenRows: 1220 }
+    yearsToFruit: { min: 7, max: 8 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: black-walnut-kwik-krop
+    name: Kwik Krop
+    notes: Grown for its nuts, but hard to buy (Utah State).
+  - id: black-walnut-snyder
+    name: Snyder
+    notes: Grown for its nuts, but hard to buy (Utah State).
+  - id: black-walnut-sparrow
+    name: Sparrow
+    notes: Grown for its nuts, but hard to buy (Utah State).
+  - id: black-walnut-thomas
+    name: Thomas
+    notes: Easy to buy, but does not ripen nuts every year where seasons are short (Utah State).
+notes: A tree about 15 m tall and wide, with very hard shells and stronger-flavored kernels than English walnut. Plant two cultivars together. Bears at 7 or 8 years, fully by about 15. Its roots, leaves, and husks give off chemicals that harm many nearby plants; compost fallen leaves fully before using them. Thousand cankers disease, spread by a twig beetle, kills black walnuts within a few years; remove infected trees. Watch for walnut husk fly.
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ncsu-black-walnut
+    fields: [hardinessZones]
+  - id: usu-walnut
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        rootstocks,
+        windows,
+        varieties,
+        notes,
+      ]
