@@ -21,6 +21,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- Apples and pears for cold winters: 41 apple and 8 pear varieties from the University of Minnesota and Utah State University guides, with each one's hardiness zones, ripening time, keeping, fire blight, and pollination notes, and the same facts added to ten apples and two pears already listed. Pear's coldest zone is now 3, for Ure grown with Golden Spice (#130).
+
 ### Improvements
 
 ### Bug fixes

@@ -131,40 +131,163 @@ windows:
 varieties:
   - id: apple-honeycrisp
     name: Honeycrisp
-    notes: Extremely crisp and juicy, slow to brown, and keeps seven months or more; very cold hardy, but less suited to hot summers.
+    notes: Extremely crisp and juicy, slow to brown, and keeps seven months or more; very cold hardy, but less suited to hot summers. Zones 3 to 6; ripens mid September to early October; moderately resists fire blight (Utah State).
   - id: apple-williams-pride
     name: Williams Pride
-    notes: Resists apple scab; the earliest to ripen of Cornell's picks.
+    notes: Resists apple scab and fire blight; the earliest to ripen of Cornell's picks, in mid August, and keeps less long than most (Minnesota).
   - id: apple-sansa
     name: Sansa
-    notes: Resists apple scab; easy to prune and sets fruit most years.
+    notes: Resists apple scab; easy to prune and sets fruit most years. Zones 5 to 7; ripens mid to late August and keeps 6 to 8 weeks; prone to fire blight (Utah State).
   - id: apple-gala
     name: Gala
-    notes: Especially prone to fire blight.
+    notes: Especially prone to fire blight. Zones 4 to 8; ripens September (Utah State).
   - id: apple-jonamac
     name: Jonamac
-    notes: Easy to prune and sets fruit most years.
+    notes: Easy to prune and sets fruit most years. Tarter than McIntosh; zones 4 to 8; ripens late September to October (Utah State).
   - id: apple-freedom
     name: Freedom
-    notes: Resists apple scab, so it needs less spraying than McIntosh.
+    notes: Immune to apple scab, so it needs less spraying than McIntosh, and moderately resists fire blight. Ripens in September; fair to good in zones 3 and 4 (Minnesota).
   - id: apple-priscilla
     name: Priscilla
     notes: Resists apple scab.
   - id: apple-liberty
     name: Liberty
-    notes: Resists apple scab and is very resistant to cedar-apple rust; Cornell suggests it in place of McIntosh.
+    notes: Immune to apple scab and very resistant to cedar-apple rust; Cornell suggests it in place of McIntosh. Ripens early October and resists fire blight; fair to good in zones 3 and 4 (Minnesota).
   - id: apple-empire
     name: Empire
-    notes: Easy to prune and sets fruit most years.
+    notes: Easy to prune and sets fruit most years. Zones 4 to 8; ripens late September and keeps 3 to 4 months; moderately resists fire blight (Utah State).
   - id: apple-golden-delicious
     name: Golden Delicious
-    notes: Easy to prune and sets fruit most years, but prone to cedar-apple rust.
+    notes: Easy to prune and sets fruit most years, but prone to cedar-apple rust. Partly self-fruitful; zones 4 to 8; ripens late September to October (Utah State).
   - id: apple-keepsake
     name: Keepsake
     notes: Late ripening.
   - id: apple-goldrush
     name: GoldRush
-    notes: Resists apple scab; the latest to ripen of Cornell's picks, and sets fruit most years.
+    notes: Resists apple scab; the latest to ripen of Cornell's picks, and sets fruit most years. Zones 4 to 8; keeps several months and moderately resists fire blight (Utah State).
+  - id: apple-yellow-transparent
+    name: Yellow Transparent
+    notes: An early summer apple, sweet and good for sauce, that does not keep. Zones 3 to 8, so it suits cold valleys; ripens late July to early August; prone to fire blight (Utah State).
+  - id: apple-lodi
+    name: Lodi
+    notes: A summer apple for eating fresh, pies, sauce, or cider; it does not keep. Zones 4 to 7, sometimes 3; ripens August to early September; very prone to fire blight (Utah State).
+  - id: apple-zestar
+    name: Zestar!
+    notes: Large, crunchy, sweet-tart fruit, crisper than other summer apples; fresh or cooked; keeps 6 to 8 weeks. Ripens late August to early September. Zones 3 to 6 (Utah State). Prone to apple scab (Minnesota); its fire blight resistance is rated some (Minnesota) to very high (Utah State).
+  - id: apple-ginger-gold
+    name: Ginger Gold
+    notes: Like Golden Delicious, sweet with some tartness and slow to brown, but it does not keep. Zones 4 to 8; ripens late August to September; very prone to fire blight (Utah State).
+  - id: apple-earligold
+    name: Earligold
+    notes: A summer apple that tastes better and keeps longer than older ones; it may need picking more than once. Zones 4 to 7; ripens late August to early September; very prone to fire blight (Utah State).
+  - id: apple-chestnut
+    name: Chestnut
+    notes: A large crab apple with russeted skin and a rich, nutty taste, for eating fresh or sauce; keeps about a month. Ripens early to mid September. Very hardy in zones 3 and 4; moderately resists apple scab and fire blight (Minnesota).
+  - id: apple-wealthy
+    name: Wealthy
+    notes: Slightly tart fruit for eating fresh or cooking; ripens early September and keeps less long than most. Fair to good in zones 3 and 4; resists apple scab and fire blight (Minnesota).
+  - id: apple-akane
+    name: Akane
+    notes: Tart, for cooking, with a taste like Jonathan; it does not keep. Zones 4 to 8; ripens September; moderately resists fire blight (Utah State).
+  - id: apple-paula-red
+    name: Paula Red
+    notes: An early apple with a balanced flavor for eating fresh, cooking, or processing; it does not keep. Zones 4 to 8; ripens September; very prone to fire blight (Utah State).
+  - id: apple-cortland
+    name: Cortland
+    notes: Sweet-tart like McIntosh and slow to brown when cut; fresh, cooked, or in salads. Ripens late September. Fair to good in zones 3 and 4 (Minnesota), zones 4 to 7 (Utah State); prone to apple scab and fire blight.
+  - id: apple-prima
+    name: Prima
+    notes: An early apple that resists fire blight, so worth trying where it keeps coming back; it does not keep. Zones 4 to 7; blooms late and ripens mid September (Utah State).
+  - id: apple-crimson-crisp
+    name: Crimson Crisp
+    notes: Moderately tart, keeps well, and makes good juice; resists disease, though prone to fire blight. Zones 4 to 7; ripens mid September (Utah State).
+  - id: apple-autumn-crisp
+    name: Autumn Crisp
+    notes: Crisp like Honeycrisp, slow to brown, and less inclined to drop. Zones 4 to 7; ripens mid September; its fire blight resistance is not known (Utah State).
+  - id: apple-sweet-sixteen
+    name: Sweet Sixteen
+    notes: Very sweet, crisp, and spicy, with a cherry-candy taste, for eating fresh; keeps 5 to 8 weeks. Ripens mid to late September. Good to very good in zones 3 and 4; some resistance to apple scab and fire blight (Minnesota). Zones 3 to 7 (Utah State).
+  - id: apple-triumph
+    name: Triumph
+    notes: Tart, balanced fruit, best fresh, that keeps well. Ripens late September. Very good in zone 4 but not for zone 3; tolerates apple scab very well (Minnesota).
+  - id: apple-frostbite
+    name: Frostbite
+    notes: Small, very sweet, firm fruit for eating fresh or cider; keeps 3 to 4 months. One of the hardiest apples, for places too cold for others. Ripens late September to mid October; some resistance to apple scab and fire blight (Minnesota).
+  - id: apple-haralson
+    name: Haralson
+    notes: Striped red, tart fruit, a classic for pie and good fresh; keeps 4 to 5 months. Hardy into zone 3; some resistance to apple scab and fire blight. Ripens late September to early October, late enough that an early freeze can catch it (Minnesota).
+  - id: apple-honeygold
+    name: Honeygold
+    notes: Golden, crisp, sweet fruit, best fresh; keeps 2 to 3 months. Ripens early October; the yellowing-background test for ripeness does not apply to it. Fair to good in zones 3 and 4; prone to apple scab and fire blight (Minnesota).
+  - id: apple-jonathan
+    name: Jonathan
+    notes: Sweet-tart and juicy, for eating fresh, baking, or freezing; keeps up to 3 months. Zones 4 to 8; ripens mid September to mid October; among the most prone to fire blight (Utah State).
+  - id: apple-acey-mac
+    name: Acey Mac
+    notes: Tastes like McIntosh, but firmer, better colored, and keeps longer. Zones 4 to 8; ripens late September to mid October; moderately prone to fire blight (Utah State).
+  - id: apple-golden-supreme
+    name: Golden Supreme
+    notes: Like Golden Delicious but a few weeks earlier, less given to cropping every other year, and free of russet. Zones 4 to 8; ripens late September to early October (Utah State).
+  - id: apple-jonagold
+    name: Jonagold
+    notes: For eating fresh, salads, pies, or baking. Its pollen sets no fruit on other apples, and Golden Delicious cannot pollinate it. Zones 4 to 8; ripens late September to mid October; very prone to fire blight (Utah State).
+  - id: apple-topaz
+    name: Topaz
+    notes: Tart and distinctive, and keeps very well; a choice where Granny Smith will not ripen. Zones 4 to 8; ripens late September to mid October; moderately resists fire blight (Utah State).
+  - id: apple-idared
+    name: Idared
+    notes: Tastes like Jonathan; for sauce and processing; keeps 2 to 3 months. Zones 4 to 6; ripens early October; very prone to fire blight (Utah State).
+  - id: apple-regent
+    name: Regent
+    notes: Red-striped, crisp, juicy, and balanced; fresh or cooked; keeps 4 to 5 months. Ripens early to mid October. Fair to good in zones 3 and 4; prone to apple scab and fire blight (Minnesota).
+  - id: apple-snowsweet
+    name: SnowSweet
+    notes: Large, sweet, low-acid fruit with a bronze-red blush, slow to brown; fresh, cooked, or in salads; keeps up to 2 months. Ripens mid October, late enough that an early freeze can catch it. Bred for cold winters; zones 4 to 6 (Utah State). Moderately prone to apple scab (Minnesota).
+  - id: apple-mcintosh
+    name: McIntosh
+    notes: Best soon after picking, though it keeps; too watery for pies but good for sauce. Zones 5 to 8; ripens October; prone to fire blight (Utah State).
+  - id: apple-northern-spy
+    name: Northern Spy
+    notes: An heirloom for baking and desserts that keeps well but bruises easily. Zones 5 to 8, sometimes 4; blooms late and ripens October (Utah State).
+  - id: apple-red-delicious
+    name: Red Delicious
+    notes: Modern all-red strains lost flavor; look for older strains striped with green. Zones 4 to 8; ripens October; resists fire blight (Utah State).
+  - id: apple-rome-beauty
+    name: Rome Beauty
+    notes: Slightly tart, mainly for baking; a choice where Granny Smith will not ripen. Zones 5 to 8; blooms late and ripens October; very prone to fire blight (Utah State).
+  - id: apple-winesap
+    name: Winesap
+    notes: Tart, with a wine-like taste; for cider and salads. Its pollen sets no fruit on other apples. Zones 5 to 8; blooms late and ripens October; moderately resists fire blight (Utah State).
+  - id: apple-fortune
+    name: Fortune
+    notes: A spicy pie apple, slow to brown, and also good for sauce. Zones 5 to 8; ripens mid to late October; moderately prone to fire blight (Utah State).
+  - id: apple-suncrisp
+    name: Suncrisp
+    notes: Like Golden Delicious with more spice. Zones 4 to 7; ripens mid to late October; prone to fire blight (Utah State).
+  - id: apple-arkansas-black
+    name: Arkansas Black
+    notes: Very crisp and tart at harvest, and better after a few months in storage. Zones 5 to 8, sometimes 4; ripens mid to late October; moderately resists fire blight (Utah State).
+  - id: apple-candy-crisp
+    name: Candy Crisp
+    notes: Mild but flavorful; plant where cold air drains away. Ripens late October, so it may need a warm spot. Zones 5 to 8; moderately resists fire blight (Utah State).
+  - id: apple-fuji
+    name: Fuji
+    notes: Keeps up to 6 months. Ripens October into early November, so choose an early strain in cold areas and give it a warm spot. Zones 5 to 8, sometimes 4; very prone to fire blight (Utah State).
+  - id: apple-braeburn
+    name: Braeburn
+    notes: Sweet and complex; keeps several months. Fruit may drop early in hot summers, which thinning helps. Ripens late October and needs a warm spot. Zones 5 to 8 (Utah State).
+  - id: apple-snapp-stayman
+    name: Snapp Stayman
+    notes: Very tart and flavorful; keeps up to 7 months. Its pollen sets no fruit on other apples. Ripens late October and needs a warm spot. Zones 5 to 8 (Utah State).
+  - id: apple-cameo
+    name: Cameo
+    notes: Keeps a long time; good in desserts. Ripens late October and needs a warm spot. Zones 5 to 8; moderately prone to fire blight (Utah State).
+  - id: apple-granny-smith
+    name: Granny Smith
+    notes: Tart and excellent for cooking. Ripens late even in warm valleys, so it is not for cold mountain valleys. Zones 5 to 8; very prone to fire blight (Utah State).
+  - id: apple-mutsu
+    name: Mutsu (Crispin)
+    notes: Very sweet, crisp, and juicy; fresh, baked, or in sauce. Its pollen sets no fruit on other apples. Ripens late October to early November and needs a warm spot. Zones 5 to 9 (Utah State).
 notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety within about 30 m that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Dwarf trees bear in 2 or 3 years, standard ones in up to 8. Thin marble-size fruit to one per cluster, 10 to 15 cm apart, or the tree crops only every other year. Crop coefficients from López-Urrea et al. (2024).
 references:
   - id: wikidata
