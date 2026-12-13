@@ -25,7 +25,7 @@ windows:
 varieties:
   - id: blackberry-triple-crown
     name: Triple Crown
-    notes: Thornless and semi-erect; canes are hurt at about -23 to -26 °C, but it yields well enough to crop after some damage (Cornell). The highest yields in Utah State's trial, with large berries mid-season; a taste-test favorite.
+    notes: Thornless and semi-erect; canes are hurt at about -23 to -26 °C, but it yields well enough to crop after some damage (Cornell). The highest yields in Utah State's trial, with large berries mid-season; a taste-test favorite. Zones 5 or 6 to 9; excellent flavor (Oregon State).
   - id: blackberry-chester
     name: Chester
     notes: Thornless and semi-erect; canes are hurt at about -23 to -26 °C (Cornell). Exceptional winter survival in Utah, but its berries were among the smallest; ripens late and can be picked for 6 weeks (Illinois).
@@ -49,16 +49,16 @@ varieties:
     notes: Thornless and erect; among the hardier types in Utah and the highest-yielding erect one; a taste-test favorite.
   - id: blackberry-navaho
     name: Navaho
-    notes: Thornless and erect; wintered very well in Utah, but small berries and low yields.
+    notes: Thornless and erect; wintered very well in Utah, but small berries and low yields. Zones 5 or 6 to 9; excellent flavor (Oregon State).
   - id: blackberry-ouachita
     name: Ouachita
-    notes: Thornless; large, late berries that keep well, but it scored low in Utah's taste tests.
+    notes: Thornless; large, late berries that keep well, but it scored low in Utah's taste tests. Zones 5 or 6 to 9 (Oregon State).
   - id: blackberry-doyles-thornless
     name: Doyle's Thornless
     notes: Thornless; heavy crops of small berries mid-season (Utah). Hardier than Triple Crown in Wisconsin.
   - id: blackberry-kiowa
     name: Kiowa
-    notes: Thorny; very large berries, but the least hardy in Utah State's trial.
+    notes: Thorny; very large berries, but the least hardy in Utah State's trial. Zones 6 to 9 (Oregon State).
   - id: blackberry-prime-jim
     name: Prime Jim
     notes: Thorny; fruits on first-year canes, so winter cane damage does not matter; larger berries and more of them than Prime Jan (Utah).
@@ -68,6 +68,42 @@ varieties:
   - id: blackberry-fort-kent-king
     name: Fort Kent King
     notes: A selection from Maine with small but very tasty berries (Wisconsin).
+  - id: blackberry-marion
+    name: Marion
+    notes: Trailing and thorny; excellent flavor. Zones 6 to 9 (Oregon State).
+  - id: blackberry-columbia-star
+    name: Columbia Star
+    notes: Trailing and thornless; very good flavor. Zones 5 or 6 to 9 (Oregon State).
+  - id: blackberry-halls-beauty
+    name: Hall's Beauty
+    notes: Trailing and thornless, with maroon berries of good flavor. Zones 6 to 9 (Oregon State).
+  - id: blackberry-columbia-giant
+    name: Columbia Giant
+    notes: Trailing and thornless; mild flavor. Zones 6 to 9 (Oregon State).
+  - id: blackberry-boysen
+    name: Boysen (boysenberry)
+    notes: A trailing raspberry and blackberry hybrid with maroon berries of excellent flavor. Thornless plants can turn thorny again over the years. Zones 6 to 9, and less hardy than erect or semi-erect types (Oregon State).
+  - id: blackberry-logan
+    name: Logan (loganberry)
+    notes: A trailing raspberry and blackberry hybrid with dark red berries; some plants are thornless. Prone to cane disease. Zones 6 to 9, and less hardy than erect or semi-erect types (Oregon State).
+  - id: blackberry-caddo
+    name: Caddo
+    notes: Erect and thornless; good flavor. Zones 5 to 9 (Oregon State).
+  - id: blackberry-prime-ark-freedom
+    name: Prime-Ark Freedom
+    notes: Erect and thornless; fruits on first-year canes as well, so it can give two crops a year; fair to good flavor. Zones 5 to 9 (Oregon State).
+  - id: blackberry-black-gem
+    name: Black Gem
+    notes: Erect and thornless; fruits on first-year canes as well, for two crops a year. Zones 5 to 8 (Oregon State).
+  - id: blackberry-galaxy
+    name: Galaxy
+    notes: Semi-erect and thornless; good flavor. Zones 5 to 9 (Oregon State).
+  - id: blackberry-eclipse
+    name: Eclipse
+    notes: Semi-erect and thornless; good flavor. Zones 5 to 9 (Oregon State).
+  - id: blackberry-twilight
+    name: Twilight
+    notes: Semi-erect and thornless; excellent flavor. Zones 5 to 9 (Oregon State).
 notes: Canes fruit in their second year, then die; cut them out after harvest. Primocane types such as Prime Jim also fruit on first-year canes. Thornless types are only marginally hardy in the Northeast, so plant them in a sheltered spot. Erect types can stand alone; semi-erect and trailing ones need a trellis. Expect a real crop in the second year. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it. Crop coefficients from López-Urrea et al. (2024).
 references:
   - id: wikidata
@@ -76,6 +112,8 @@ references:
     fields: [names, habit, use, lifeCycle, frostTolerance, sun, water, feeding, varieties, notes]
   - id: illinois-blackberry
     fields: [spacingCm, windows, varieties, notes]
+  - id: osu-ec1303
+    fields: [varieties]
   - id: umd-blackberry
     fields: [soilPh, windows, notes]
   - id: wisc-uncommon-blackberry

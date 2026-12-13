@@ -1,0 +1,75 @@
+id: black-raspberry
+names:
+  en: Black raspberry
+scientificName: Rubus occidentalis
+wikidataId: Q7376217
+family: rosaceae
+habit: cane
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 4, max: 8 }
+sun: full
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 120
+  betweenRows: 275
+soilPh: { min: 5.5, max: 6.5 }
+cropCoefficients:
+  initial: 0.3
+  mid: 1.05
+  end: 0.5
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: black-raspberry-allen
+    name: Allen
+    notes: Black, early; very productive, with large, firm berries of fair quality; moderately hardy (Cornell).
+  - id: black-raspberry-bristol
+    name: Bristol
+    notes: Black, early; the least hardy of Cornell's blacks, with firm berries of the best quality (Cornell). Vigorous, upright canes and big clusters; fair to poor in zones 3 and 4 (Minnesota).
+  - id: black-raspberry-alleghany
+    name: Alleghany
+    notes: Black, early; moderately hardy, with firm berries, but low yields and poor quality (Cornell).
+  - id: black-raspberry-jewel
+    name: Jewel
+    notes: Black, early; moderately hardy and productive, with firm berries of fair quality (Cornell).
+  - id: black-raspberry-huron
+    name: Huron
+    notes: Black, a little later than the others; moderately hardy, with firm berries, but low yields and poor quality (Cornell).
+  - id: black-raspberry-black-hawk
+    name: Black Hawk
+    notes: Black; vigorous and productive, with rich, sweet, firm berries; resists disease and tolerates heat. Fair to poor in zones 3 and 4 (Minnesota).
+  - id: black-raspberry-brandywine
+    name: Brandywine
+    notes: Purple, a red and black hybrid; midseason; hardy, but the berries are of poor quality (Cornell).
+  - id: black-raspberry-royalty
+    name: Royalty
+    notes: Purple, a red and black hybrid; midseason; productive, with large berries of good quality, and immune to the aphid that spreads mosaic virus (Cornell). Pick it red for a bright taste or purple for a sweeter one (Minnesota).
+notes: New canes grow only from the crown, so plants stay in a hill rather than suckering, but cane tips that touch soil take root; keep canes tied up. Pinch new canes at about 60 cm; in early spring cut side branches to 30 to 45 cm and keep 4 or 5 canes. Cut out fruited canes after harvest. Very prone to mosaic virus, so keep away from red raspberries not known to be virus-free. Purple raspberries grow the same way. Crop coefficients from FAO-56 (berry bushes).
+references:
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ncsu-black-raspberry
+    fields: [names, hardinessZones]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: umn-raspberry
+    fields: [spacingCm, windows, varieties, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
