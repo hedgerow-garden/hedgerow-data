@@ -21,6 +21,24 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+### Improvements
+
+### Bug fixes
+
+### Documentation
+
+### Security
+
+### Known issues
+
+### Deprecated features
+
+## v0.6.0 (2026-12-14)
+
+### Summary
+
+### New features
+
 - Four nut trees: Chinese chestnut, English walnut (12 Carpathian cultivars), black walnut, and pecan (27 cultivars: 18 with their pollination type, and 9 scab-resistant picks for home planting), with the two new families Fagaceae and Juglandaceae (#92).
 - Four fruit bushes: black currant (16 varieties, with which resist white pine blister rust and where it is still banned), jostaberry, lingonberry (16 varieties), and goji (#92).
 - Black raspberry, with Cornell's and Minnesota's black and purple varieties: it grows in a hill, set 120 cm apart, and is pruned to side branches (#136). Blackberry gains Oregon State's cultivars and their zones, boysenberry and loganberry among them.
