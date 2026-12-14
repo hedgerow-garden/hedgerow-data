@@ -37,6 +37,14 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Summary
 
+Nine more crops, for 127 in all: four nut trees (Chinese chestnut, English
+and black walnut, and pecan), four fruit bushes (black currant, jostaberry,
+lingonberry, and goji), and black raspberry. Apple and pear gain 49 varieties
+for cold winters from Minnesota's and Utah State's guides, and blackberry
+gains Oregon State's cultivars, boysenberry and loganberry among them. A
+spacing may now be up to 3100 cm, so a pecan gets the room its guides call
+for.
+
 ### New features
 
 - Four nut trees: Chinese chestnut, English walnut (12 Carpathian cultivars), black walnut, and pecan (27 cultivars: 18 with their pollination type, and 9 scab-resistant picks for home planting), with the two new families Fagaceae and Juglandaceae (#92).
