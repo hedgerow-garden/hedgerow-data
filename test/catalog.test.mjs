@@ -294,7 +294,28 @@ test('the Wikidata check reports unknown names and family differences', () => {
     'b: family is solanaceae, Wikidata says rosaceae',
     'c: Wikidata has no taxon named "Not there"',
   ]);
-  assert.match(buildQuery(['A b']), /VALUES \?name \{ "A b" \}/);
+  assert.match(buildQuery(['A b']), /VALUES \(\?name \?genusName\) \{ \("A b" "A"\) \}/);
+});
+
+test('the Wikidata check falls back to the genus when the taxon reaches no family', () => {
+  const crop = { id: 'a', scientificName: 'Brassica rapa', family: 'brassicaceae' };
+  const row = (genusFamily) => ({
+    name: { value: 'Brassica rapa' },
+    genusFamilyName: { value: genusFamily },
+  });
+  const notes = [];
+  assert.deepEqual(compare([crop], [row('Brassicaceae')], notes), []);
+  assert.deepEqual(notes, [
+    'a: "Brassica rapa" reaches no family on Wikidata; checked by its genus',
+  ]);
+  assert.deepEqual(compare([crop], [row('Rosaceae')]), [
+    'a: family is brassicaceae, Wikidata says rosaceae',
+  ]);
+  // The taxon's own family wins: its genus cannot hide a difference.
+  assert.deepEqual(
+    compare([crop], [{ ...row('Brassicaceae'), familyName: { value: 'Rosaceae' } }]),
+    ['a: family is brassicaceae, Wikidata says rosaceae'],
+  );
 });
 
 test('the Wikidata check reports an item that is not the named taxon', () => {

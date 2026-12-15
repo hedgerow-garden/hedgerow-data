@@ -10,29 +10,53 @@ import { load } from './catalog.mjs';
 const ENDPOINT = 'https://query.wikidata.org/sparql';
 const USER_AGENT = 'hedgerow-data-verify/0.1 (https://github.com/hedgerow-garden/hedgerow-data)';
 
+/**
+ * Each name's item and family, by its parent-taxon chain and, in case an edit
+ * has broken that chain, by its genus (the name's first word) too.
+ */
 export function buildQuery(names) {
-  const values = names.map((n) => JSON.stringify(n)).join(' ');
-  return `SELECT ?name ?item ?familyName WHERE {
-  VALUES ?name { ${values} }
+  const values = names
+    .map((n) => `(${JSON.stringify(n)} ${JSON.stringify(n.split(' ')[0])})`)
+    .join(' ');
+  return `SELECT ?name ?item ?familyName ?genusFamilyName WHERE {
+  VALUES (?name ?genusName) { ${values} }
   ?item wdt:P225 ?name .
   OPTIONAL { ?item wdt:P171* ?fam . ?fam wdt:P105 wd:Q35409 . ?fam wdt:P225 ?familyName }
+  OPTIONAL {
+    ?genus wdt:P225 ?genusName ; wdt:P105 wd:Q34740 ; wdt:P171* ?gfam .
+    ?gfam wdt:P105 wd:Q35409 ; wdt:P225 ?genusFamilyName
+  }
 }`;
 }
 
-/** Problems found, given Wikidata's rows for the crops' names. */
-export function compare(crops, bindings) {
+/**
+ * Problems found, given Wikidata's rows for the crops' names.
+ *
+ * @param notes - Receives the crops checked by their genus's family, because
+ *   Wikidata's chain from the taxon itself reaches no family.
+ */
+export function compare(crops, bindings, notes = []) {
   const families = new Map();
+  const genusFamilies = new Map();
   const items = new Map();
   for (const row of bindings) {
     const name = row.name.value;
     if (!families.has(name)) families.set(name, new Set());
+    if (!genusFamilies.has(name)) genusFamilies.set(name, new Set());
     if (!items.has(name)) items.set(name, new Set());
     if (row.familyName) families.get(name).add(row.familyName.value.toLowerCase());
+    if (row.genusFamilyName) genusFamilies.get(name).add(row.genusFamilyName.value.toLowerCase());
     if (row.item) items.get(name).add(row.item.value.split('/').pop());
   }
   const problems = [];
   for (const crop of crops) {
-    const found = families.get(crop.scientificName);
+    let found = families.get(crop.scientificName);
+    if (found?.size === 0 && genusFamilies.get(crop.scientificName).size > 0) {
+      found = genusFamilies.get(crop.scientificName);
+      notes.push(
+        `${crop.id}: "${crop.scientificName}" reaches no family on Wikidata; checked by its genus`,
+      );
+    }
     if (!found) problems.push(`${crop.id}: Wikidata has no taxon named "${crop.scientificName}"`);
     else if (!found.has(crop.family)) {
       problems.push(
@@ -82,7 +106,9 @@ if (process.argv[1]?.endsWith('verify-wikidata.mjs')) {
       await new Promise((resolve) => setTimeout(resolve, wait));
     }
   }
-  const problems = compare(crops, bindings);
+  const notes = [];
+  const problems = compare(crops, bindings, notes);
+  if (notes.length) console.log(notes.join('\n'));
   if (problems.length) {
     console.error(problems.join('\n'));
     console.error(`\n${problems.length} of ${crops.length} crop(s) do not match Wikidata.`);
