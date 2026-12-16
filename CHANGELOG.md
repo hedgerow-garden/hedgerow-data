@@ -25,6 +25,10 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Bug fixes
 
+- The Chinese chestnut's University of Missouri guide (AF1007) links to its
+  publication page, as the old PDF address now returns "not found", and
+  takes the guide's current title.
+
 ### Documentation
 
 ### Security

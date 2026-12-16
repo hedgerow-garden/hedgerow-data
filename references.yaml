@@ -1411,12 +1411,12 @@
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/carya-illinoinensis/
 - id: mu-af1007
-  title: Growing and marketing Chinese chestnuts (AF1007)
+  title: Growing Chinese chestnuts in Missouri (AF1007)
   publisher: University of Missouri Center for Agroforestry
   authors: R. Revord, M. Gold, N. Meier, J. B. Webber, K. Hunt, M. Warmund
   year: 2022
   kind: extension
-  url: https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agroforestry/af1007.pdf
+  url: https://extension.missouri.edu/publications/af1007
 - id: usu-walnut
   title: Walnuts in the home orchard
   publisher: Utah State University Extension
