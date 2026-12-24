@@ -848,3 +848,36 @@ test('on a pull request the wording check takes only values added or changed, or
     ['crops/b', 'crops/c', 'crops/d'],
   );
 });
+
+test('the wording check reads a few pages at once, but one at a time per publisher', async () => {
+  const { inTurns } = await import('../scripts/wording.mjs');
+  // 12 pages from 6 publishers: a.org has four, the others two or one.
+  const pages = ['a', 'a', 'a', 'a', 'b', 'b', 'c', 'c', 'd', 'e', 'f', 'f'].map((host, i) => ({
+    host,
+    i,
+  }));
+  const open = new Map();
+  let most = 0;
+  const done = [];
+  await inTurns(
+    pages,
+    (p) => p.host,
+    async (p) => {
+      assert.equal(open.get(p.host) ?? 0, 0, `two pages from ${p.host} at once`);
+      open.set(p.host, 1);
+      most = Math.max(
+        most,
+        [...open.values()].reduce((sum, n) => sum + n, 0),
+      );
+      await new Promise((resolve) => setImmediate(resolve));
+      open.set(p.host, 0);
+      done.push(p.i);
+    },
+    3,
+  );
+  assert.equal(most, 3);
+  assert.deepEqual(
+    done.sort((x, y) => x - y),
+    pages.map((p) => p.i),
+  );
+});

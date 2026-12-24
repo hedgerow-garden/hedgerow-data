@@ -164,6 +164,28 @@ function loadAt(ref) {
   return load(read, cropFiles);
 }
 
+/**
+ * Runs `work` on every item, up to `limit` at a time, but only one at a time
+ * for items in the same `group` (a publisher's host), so no site is asked for
+ * two pages at once. A slow publisher holds up only its own pages.
+ */
+export async function inTurns(items, group, work, limit = 8) {
+  const queues = new Map();
+  for (const item of items) {
+    const key = group(item);
+    if (!queues.has(key)) queues.set(key, []);
+    queues.get(key).push(item);
+  }
+  const waiting = [...queues.values()];
+  // Each worker takes a whole publisher's queue and works through it in turn.
+  const worker = async () => {
+    for (let queue = waiting.shift(); queue; queue = waiting.shift()) {
+      for (const item of queue) await work(item);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(limit, waiting.length) }, worker));
+}
+
 async function fetchPage(url) {
   const res = await fetch(url, {
     headers: { 'user-agent': 'hedgerow-data wording check' },
@@ -192,15 +214,22 @@ async function main() {
 
   const pages = new Map();
   const unread = [];
-  for (const id of new Set(values.flatMap((v) => v.refs))) {
-    const url = references.get(id)?.url;
-    if (!url) continue;
-    try {
-      pages.set(id, await fetchPage(url));
-    } catch (err) {
-      unread.push({ id, url, error: String(err.message ?? err) });
-    }
-  }
+  const cited = [...new Set(values.flatMap((v) => v.refs))]
+    .map((id) => ({ id, url: references.get(id)?.url }))
+    .filter((r) => r.url);
+  await inTurns(
+    cited,
+    (r) => new URL(r.url).host,
+    async ({ id, url }) => {
+      try {
+        pages.set(id, await fetchPage(url));
+      } catch (err) {
+        unread.push({ id, url, error: String(err.message ?? err) });
+      }
+    },
+  );
+  // Pages finish in any order; the report lists them the same way every time.
+  unread.sort((a, b) => a.id.localeCompare(b.id));
 
   const found = [];
   for (const value of values) {
