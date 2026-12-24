@@ -167,9 +167,11 @@ function loadAt(ref) {
 /**
  * Runs `work` on every item, up to `limit` at a time, but only one at a time
  * for items in the same `group` (a publisher's host), so no site is asked for
- * two pages at once. A slow publisher holds up only its own pages.
+ * two pages at once. A slow publisher holds up only its own pages. Within a
+ * group each item starts at least `gapMs` after the one before, by `wait(ms)`.
  */
-export async function inTurns(items, group, work, limit = 8) {
+export async function inTurns(items, group, work, options = {}) {
+  const { limit = 8, gapMs = 0, wait = sleep } = options;
   const queues = new Map();
   for (const item of items) {
     const key = group(item);
@@ -180,7 +182,13 @@ export async function inTurns(items, group, work, limit = 8) {
   // Each worker takes a whole publisher's queue and works through it in turn.
   const worker = async () => {
     for (let queue = waiting.shift(); queue; queue = waiting.shift()) {
-      for (const item of queue) await work(item);
+      let last = -Infinity;
+      for (const item of queue) {
+        const due = last + gapMs - Date.now();
+        if (due > 0) await wait(due);
+        last = Date.now();
+        await work(item);
+      }
     }
   };
   await Promise.all(Array.from({ length: Math.min(limit, waiting.length) }, worker));
@@ -214,6 +222,15 @@ export async function pdfText(bytes) {
     await task.destroy();
   }
 }
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/**
+ * The least time between two requests to one publisher. Minnesota Extension
+ * (behind Cloudflare) answers 429 after about 20 requests a minute and stays
+ * blocked for about 90 s; 3 s apart, 40 in a row were all read (#171).
+ */
+export const PUBLISHER_GAP_MS = 3_000;
 
 async function fetchPage(url) {
   const res = await fetch(url, {
@@ -257,6 +274,7 @@ async function main() {
         unread.push({ id, url, error: String(err.message ?? err) });
       }
     },
+    { gapMs: PUBLISHER_GAP_MS },
   );
   // Pages finish in any order; the report lists them the same way every time.
   unread.sort((a, b) => a.id.localeCompare(b.id));
