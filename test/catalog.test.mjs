@@ -402,8 +402,28 @@ test('release notes list what was added, removed, and changed', () => {
   const line = retiredNotes.match(/\*\*Deprecated \(2\):\*\* (.*)/)?.[1] ?? '';
   assert.deepEqual(line.split(', ').sort(), ['okra', tomato.varieties[0].id].sort());
   assert.doesNotMatch(retiredNotes, /Crops removed/);
-  assert.match(releaseNotes(after, after), /No crop or variety changed\./);
+  assert.match(releaseNotes(after, after), /Nothing changed\./);
   assert.match(releaseNotes(null, after), /since nothing \(first release\)/);
+});
+
+test('release notes list pests and companion pairs added, removed, and changed', () => {
+  const before = build(load(), '0.1.0');
+  const after = structuredClone(before);
+  const [gone, edited] = after.pests;
+  after.pests = after.pests.filter((p) => p !== gone);
+  edited.names.en = 'Renamed';
+  after.pests.push({ ...structuredClone(edited), id: 'new-pest' });
+  const [pair] = after.companions;
+  after.companions.push({ ...structuredClone(pair), crops: ['zz-b', 'zz-a'], kind: 'hinders' });
+  pair.reason = 'Changed.';
+  const notes = releaseNotes(before, after);
+  assert.match(notes, /\*\*Pests added \(1\):\*\* new-pest/);
+  assert.match(notes, new RegExp(`\\*\\*Pests removed \\(1\\):\\*\\* ${gone.id}\\n`));
+  assert.match(notes, new RegExp(`\\*\\*Pests changed \\(1\\):\\*\\* ${edited.id}\\n`));
+  assert.match(notes, /\*\*Companion pairs added \(1\):\*\* zz-a \+ zz-b \(hinders\)/);
+  const key = `${[...pair.crops].sort().join(' + ')} (${pair.kind})`;
+  assert.ok(notes.includes(`**Companion pairs changed (1):** ${key}\n`), notes);
+  assert.doesNotMatch(notes, /No crop|Nothing changed/);
 });
 
 test('release notes group a field changed in every crop', () => {

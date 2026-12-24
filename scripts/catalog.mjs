@@ -404,7 +404,8 @@ export function build(data, version) {
 
 /**
  * Release notes in Markdown: crops and varieties added and removed between
- * two release files, and each changed field with the crops it changed in.
+ * two release files, each changed field with the crops it changed in, and
+ * the pests and companion pairs added, removed, and changed.
  */
 export function releaseNotes(previous, current) {
   const byId = (list) => new Map((list ?? []).map((item) => [item.id, item]));
@@ -449,6 +450,8 @@ export function releaseNotes(previous, current) {
         ? `- \`${f}\`: every crop (${ids.length})`
         : `- \`${f}\` (${ids.length}): ${ids.join(', ')}`,
     );
+  // Pairs have no id: two crops and what they do name one.
+  const pairKey = (pair) => `${[...pair.crops].sort().join(' + ')} (${pair.kind})`;
   const from = previous ? `v${previous.version}` : 'nothing (first release)';
   const lines = [
     `## Changes in the data since ${from}`,
@@ -459,9 +462,25 @@ export function releaseNotes(previous, current) {
     ...list(`Varieties added (${varietiesAdded.length})`, varietiesAdded),
     ...list(`Varieties removed (${varietiesRemoved.length})`, varietiesRemoved),
     ...list(`Deprecated (${deprecated.length})`, deprecated),
+    ...listChanges('Pests', previous?.pests, current.pests, (pest) => pest.id),
+    ...listChanges('Companion pairs', previous?.companions, current.companions, pairKey),
   ];
-  if (lines.length === 2) lines.push('No crop or variety changed.', '');
+  if (lines.length === 2) lines.push('Nothing changed.', '');
   return lines.join('\n');
+}
+
+/** Release notes lines for the items of one list added, removed, and changed, by key. */
+function listChanges(title, previous, current, key) {
+  const before = new Map((previous ?? []).map((item) => [key(item), item]));
+  const after = new Map((current ?? []).map((item) => [key(item), item]));
+  const groups = { added: [], removed: [], changed: [] };
+  for (const [k, item] of after)
+    if (!before.has(k)) groups.added.push(k);
+    else if (JSON.stringify(before.get(k)) !== JSON.stringify(item)) groups.changed.push(k);
+  for (const k of before.keys()) if (!after.has(k)) groups.removed.push(k);
+  return Object.entries(groups).flatMap(([what, keys]) =>
+    keys.length ? [`**${title} ${what} (${keys.length}):** ${keys.join(', ')}`, ''] : [],
+  );
 }
 
 /** Release notes sections, in order (The Good Docs Project's template). */
