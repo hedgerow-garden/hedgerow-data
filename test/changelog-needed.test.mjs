@@ -17,6 +17,7 @@ test('changes only contributors see need no line', () => {
   assert.deepEqual(needs(['.github/workflows/validate.yml', '.github/ISSUE_TEMPLATE/x.yml']), []);
   assert.deepEqual(needs(['scripts/catalog.mjs', 'test/catalog.test.mjs']), []);
   assert.deepEqual(needs(['CONTRIBUTING.md', 'AGENTS.md', 'REUSE.toml']), []);
+  assert.deepEqual(needs(['.npmrc', '.nvmrc']), []);
   assert.deepEqual(needs(['icons/library/okra.svg']), []);
   assert.deepEqual(needs(['package.json'], base, scriptOnly), []);
   assert.deepEqual(needs(['package.json', 'package-lock.json'], base, devOnly), []);

@@ -27,6 +27,7 @@ const CONTRIBUTOR_EXACT = new Set([
   '.prettierignore',
   '.gitignore',
   '.nvmrc',
+  '.npmrc',
 ]);
 const CONTRIBUTOR_PREFIXES = ['.github/', 'scripts/', 'test/', 'icons/library/'];
 
