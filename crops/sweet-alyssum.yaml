@@ -13,6 +13,7 @@ water: moderate
 feeding: light
 spacingCm:
   inRow: 15
+germinationDays: { min: 8, max: 10 }
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.7
@@ -42,3 +43,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: uconn-plant-ph
     fields: [soilPh]
+  - id: johnnys-alyssum-growing
+    fields: [germinationDays]

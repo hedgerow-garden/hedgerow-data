@@ -29,7 +29,8 @@ daysToMaturity: { min: 90, max: 120 }
 varieties:
   - id: potato-yukon-gold
     name: Yukon Gold
-    notes: An early-midseason, all-purpose potato, between waxy and floury.
+    daysToMaturity: { min: 95, max: 95 }
+    notes: An early-midseason, all-purpose potato, between waxy and floury. In University of Florida trials it took about 95 days from planting to harvest.
 notes: Grown from seed potatoes (tubers or pieces with eyes), not seed. Mound soil over the stems as they grow so tubers stay covered and green-free. Plants stand a light frost but not a hard freeze.
 references:
   - id: wikidata
@@ -62,4 +63,6 @@ references:
   - id: fao-56
     fields: [cropCoefficients]
   - id: johnnys-potato-yukon-gold
+    fields: [varieties]
+  - id: uf-hs1296
     fields: [varieties]

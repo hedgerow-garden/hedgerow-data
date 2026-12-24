@@ -16,6 +16,7 @@ spacingCm:
   inRow: 30
   betweenRows: 30
 germinationDays: { min: 7, max: 21 }
+soilPh: { min: 6.7, max: 7.2 }
 cropCoefficients:
   initial: 0.45
   mid: 0.95
@@ -37,3 +38,5 @@ references:
     fields: [germinationDays]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: bonnie-stevia
+    fields: [soilPh]

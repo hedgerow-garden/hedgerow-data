@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 1.3
 germinationDays: { min: 8, max: 10 }
+minSoilTemperatureC: 7
 soilPh: { min: 5.8, max: 7.5 }
 cropCoefficients:
   initial: 0.5
@@ -64,3 +65,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [varieties]
+  - id: kgs-salsify
+    fields: [minSoilTemperatureC]

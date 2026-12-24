@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 60
 sowingDepthCm: 0.6
 germinationDays: { min: 21, max: 21 }
+minSoilTemperatureC: 13
 soilPh: { min: 5.8, max: 6.5 }
 cropCoefficients:
   initial: 0.6
@@ -82,3 +83,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [varieties]
+  - id: territorial-celery-celeriac
+    fields: [minSoilTemperatureC]
