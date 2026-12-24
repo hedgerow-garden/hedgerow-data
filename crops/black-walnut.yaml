@@ -19,6 +19,7 @@ rootstocks:
   standard:
     spacingCm: { inRow: 1220, betweenRows: 1220 }
     yearsToFruit: { min: 7, max: 8 }
+soilPh: { min: 6.5, max: 7.2 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -57,3 +58,5 @@ references:
         varieties,
         notes,
       ]
+  - id: ksu-l731
+    fields: [soilPh]

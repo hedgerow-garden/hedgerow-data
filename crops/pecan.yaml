@@ -19,6 +19,7 @@ rootstocks:
   standard:
     spacingCm: { inRow: 2740, betweenRows: 2740 }
     yearsToFruit: { min: 5, max: 7 }
+soilPh: { min: 6.0, max: 7.0 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -114,3 +115,5 @@ references:
       [names, habit, use, lifeCycle, sun, water, feeding, spacingCm, windows, varieties, notes]
   - id: nmsu-h659
     fields: [frostTolerance, rootstocks, varieties, notes]
+  - id: okstate-hla6247
+    fields: [soilPh]

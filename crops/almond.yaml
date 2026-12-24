@@ -19,6 +19,7 @@ rootstocks:
   standard:
     spacingCm: { inRow: 610, betweenRows: 610 }
     yearsToFruit: { min: 4, max: 6 }
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.45
   mid: 0.85
@@ -69,3 +70,5 @@ references:
     fields: [hardinessZones, notes]
   - id: lopez-urrea-2024
     fields: [cropCoefficients, notes]
+  - id: ucce-orchard-soil-ph
+    fields: [soilPh]

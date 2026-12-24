@@ -2944,3 +2944,36 @@
   publisher: UC Davis Foundation Plant Services
   kind: database
   url: https://fps.ucdavis.edu/treedetails.cfm?v=3301
+- id: ksu-l731
+  title: Planting black walnut in Kansas (L731)
+  publisher: Kansas State University Research and Extension
+  year: 2025
+  kind: extension
+  url: https://bookstore.ksre.ksu.edu/download/planting-black-walnut-in-kansas_L731
+- id: psu-walnut
+  title: Walnut (PlantVillage)
+  publisher: Penn State University, PlantVillage
+  kind: extension
+  url: https://plantvillage.psu.edu/topics/walnut/infos
+- id: okstate-hla6247
+  title: Establishing a pecan orchard (HLA-6247)
+  publisher: Oklahoma Cooperative Extension Service
+  kind: extension
+  url: https://pods.okstate.edu/fact-sheets/HLA-6247pod2015.pdf
+- id: ucce-orchard-soil-ph
+  title: Interpreting soil pH and saturation percentage measurements
+  publisher: University of California Cooperative Extension, Tehama, Glenn, Colusa and Shasta Counties
+  authors: A. Fulton
+  kind: extension
+  url: https://oc4h.ucanr.edu/sites/default/files/2017-05/263156.pdf
+- id: ucce-nevada-cool-season
+  title: Spring and fall cool-season vegetables
+  publisher: UCCE Nevada County Master Gardeners
+  year: 2015
+  kind: extension
+  url: https://ucanr.edu/sites/default/files/2015-08/219478.pdf
+- id: johnnys-radicchio
+  title: Radicchio key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/vegetables/radicchio-chicory/radicchio-key-growing-information.html

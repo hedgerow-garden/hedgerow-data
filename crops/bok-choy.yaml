@@ -15,6 +15,7 @@ spacingCm:
   inRow: 30
 sowingDepthCm: 1
 temperatureC: { min: 4, optimal: 18, max: 24 }
+minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.7
@@ -55,3 +56,5 @@ references:
     fields: [varieties]
   - id: mu-chinese-cabbage
     fields: [varieties]
+  - id: ucce-nevada-cool-season
+    fields: [minSoilTemperatureC]
