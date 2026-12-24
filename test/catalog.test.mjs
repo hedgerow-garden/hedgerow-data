@@ -873,7 +873,7 @@ test('the wording check reads a few pages at once, but one at a time per publish
       open.set(p.host, 0);
       done.push(p.i);
     },
-    3,
+    { limit: 3 },
   );
   assert.equal(most, 3);
   assert.deepEqual(
@@ -919,4 +919,22 @@ test('the wording check reads the text of a PDF source, every line of it', async
     'sow seed half an inch deep in rows eighteen inches apart',
   ]);
   assert.deepEqual(copiedRuns('Plant seeds shallowly, about 18 inches between rows.', page), []);
+});
+
+test('the wording check waits between two pages from one publisher, not between publishers', async () => {
+  const { inTurns } = await import('../scripts/wording.mjs');
+  const waits = [];
+  const started = [];
+  await inTurns(
+    ['a1', 'a2', 'a3', 'b1'],
+    (page) => page[0],
+    async (page) => {
+      started.push(page);
+    },
+    { limit: 1, gapMs: 3_000, wait: async (ms) => waits.push(ms) },
+  );
+  assert.deepEqual(started, ['a1', 'a2', 'a3', 'b1']);
+  // a2 and a3 each wait for nearly the whole gap after the page before; b1 does not wait.
+  assert.equal(waits.length, 2);
+  for (const ms of waits) assert.ok(ms > 2_900 && ms <= 3_000, `waited ${ms} ms`);
 });
