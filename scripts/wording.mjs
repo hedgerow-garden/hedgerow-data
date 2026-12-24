@@ -186,6 +186,35 @@ export async function inTurns(items, group, work, limit = 8) {
   await Promise.all(Array.from({ length: Math.min(limit, waiting.length) }, worker));
 }
 
+/**
+ * The text of a PDF, every page. Extension guides are often PDFs (#120). The
+ * file comes from a cited site, so PDF.js runs with eval off (CVE-2024-4367)
+ * and loads no fonts: only the text is needed. On loading it warns that it
+ * cannot draw pages without @napi-rs/canvas, which .npmrc leaves out; nothing
+ * here draws.
+ */
+export async function pdfText(bytes) {
+  const { getDocument } = await import('pdfjs-dist/legacy/build/pdf.mjs');
+  const task = getDocument({
+    data: new Uint8Array(bytes),
+    isEvalSupported: false,
+    disableFontFace: true,
+    useSystemFonts: false,
+    verbosity: 0,
+  });
+  try {
+    const doc = await task.promise;
+    const pages = [];
+    for (let n = 1; n <= doc.numPages; n++) {
+      const { items } = await (await doc.getPage(n)).getTextContent();
+      pages.push(items.map((item) => item.str ?? '').join(' '));
+    }
+    return pages.join(' ');
+  } finally {
+    await task.destroy();
+  }
+}
+
 async function fetchPage(url) {
   const res = await fetch(url, {
     headers: { 'user-agent': 'hedgerow-data wording check' },
@@ -193,6 +222,7 @@ async function fetchPage(url) {
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const type = res.headers.get('content-type') ?? '';
+  if (type.includes('pdf')) return shingles(words(await pdfText(await res.arrayBuffer())));
   if (!type.includes('html') && !type.includes('text')) throw new Error(`not a page (${type})`);
   return shingles(words(pageText(await res.text())));
 }
