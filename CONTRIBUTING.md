@@ -230,7 +230,8 @@ data.
    (`0.3.0`). The release workflow builds the catalog and packs the icons
    (`open-garden-icons-<version>.zip`), signs both, writes the
    notes (the Summary, then each section, "None" when empty,
-   then a generated list of the crops and fields that changed), and
+   then a generated list of the crops, fields, pests, and companion pairs that
+   changed), and
    publishes the GitHub Release, which creates the `v0.3.0` tag. It fails if
    the changelog has no entry for the version or the release already exists.
 

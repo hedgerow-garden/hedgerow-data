@@ -4,8 +4,8 @@ What each release changes, in plain words. Every pull request adds a line
 under **Unreleased**, in the section it belongs to (a CI check asks for it;
 see [CONTRIBUTING](CONTRIBUTING.md#changelog-and-releases)). The Release
 workflow publishes a version's entry as its release notes, in The Good Docs
-Project's layout, followed by a generated list of the crops and fields that
-changed.
+Project's layout, followed by a generated list of the crops, fields, pests, and companion
+pairs that changed.
 
 Sections, in this order (leave one empty when nothing belongs there):
 **Summary** (one or two sentences, written when the release is cut), **New
@@ -36,6 +36,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ## v0.7.0 (2026-12-24)
 
 ### Summary
+
+Eighteen crops gain values they were missing, each with a cited source: soil pH, the lowest soil temperature for sowing, germination days, growing temperatures, tansy's row spacing and crop coefficients, and Yukon Gold's days to harvest. One guide link is fixed.
 
 ### New features
 
