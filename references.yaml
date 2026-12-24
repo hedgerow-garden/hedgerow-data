@@ -2977,3 +2977,47 @@
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/vegetables/radicchio-chicory/radicchio-key-growing-information.html
+- id: uf-hs1296
+  title: "University of Florida potato variety trials spotlight: 'Yukon Gold'"
+  publisher: UF/IFAS Extension
+  authors: M. H. M. L. Andrade, R. Z. Mwatuwa, C. T. Christensen, P. Solano, L. Zotarelli
+  kind: extension
+  url: https://edis.ifas.ufl.edu/publication/HS1296/pdf
+- id: johnnys-chives-growing
+  title: Chives key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/herbs/chives/chives-key-growing-information.html
+- id: johnnys-alyssum-growing
+  title: Alyssum key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/flowers/alyssum/alyssum-key-growing-information.html
+- id: kgs-salsify
+  title: Salsify sowing instructions
+  publisher: Kitchen Garden Seeds
+  year: 2020
+  kind: catalog
+  url: https://www.kitchengardenseeds.com/blog/post/salsify
+- id: fontana-scorzonera
+  title: Everything you need to know about scorzonera (black salsify) seeds
+  publisher: Fontana Seeds
+  kind: catalog
+  url: https://www.fontanaseeds.com/pages/everything-you-need-to-know-about-schorzonera-black-salsify-seeds
+- id: territorial-celery-celeriac
+  title: Celery and celeriac growing guide
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/pages/growing-guide/celery-celeriac
+- id: ephytia-dill
+  title: 'Tropileg: dill'
+  publisher: INRAE Ephytia
+  year: 2022
+  kind: database
+  url: https://ephytia.inrae.fr/en/C/23973/Tropileg-Dill
+  terms: All rights reserved. Facts only, in our own words.
+- id: bonnie-stevia
+  title: Growing stevia
+  publisher: Bonnie Plants
+  kind: catalog
+  url: https://bonnieplants.com/how-to-grow/growing-stevia/

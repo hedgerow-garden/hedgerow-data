@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 21 }
+temperatureC: { min: 10, max: 25 }
 minSoilTemperatureC: 10
 soilPh: { min: 5.5, max: 6.5 }
 cropCoefficients:
@@ -45,3 +46,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: johnnys-dill-bouquet
     fields: [varieties]
+  - id: ephytia-dill
+    fields: [temperatureC]
