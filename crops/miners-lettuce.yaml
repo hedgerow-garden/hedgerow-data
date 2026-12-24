@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 14, max: 28 }
+soilPh: { min: 6.5, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -55,3 +56,5 @@ references:
     fields: [feeding, daysToMaturity, windows, notes]
   - id: fao-56
     fields: [cropCoefficients, notes]
+  - id: grow-organic-miners-lettuce
+    fields: [soilPh]

@@ -15,6 +15,8 @@ spacingCm:
   inRow: 30
 sowingDepthCm: 1.3
 germinationDays: { min: 7, max: 14 }
+temperatureC: { min: 15, max: 25 }
+minSoilTemperatureC: 13
 soilPh: { min: 5.5, max: 7.5 }
 cropCoefficients:
   initial: 0.7
@@ -50,3 +52,7 @@ references:
     fields: [cropCoefficients, notes]
   - id: uconn-plant-ph
     fields: [soilPh]
+  - id: hortiedu-nasturtium
+    fields: [temperatureC]
+  - id: botanical-interests-nasturtium
+    fields: [minSoilTemperatureC]
