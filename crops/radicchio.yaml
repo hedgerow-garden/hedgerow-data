@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 temperatureC: { min: 7, optimal: 18, max: 29 }
+minSoilTemperatureC: 5
 soilPh: { min: 6.0, max: 6.8 }
 cropCoefficients:
   initial: 0.7
@@ -105,3 +106,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [lifeCycle, varieties]
+  - id: johnnys-radicchio
+    fields: [minSoilTemperatureC]
