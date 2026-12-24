@@ -23,6 +23,24 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+### Bug fixes
+
+### Documentation
+
+### Security
+
+### Known issues
+
+### Deprecated features
+
+## v0.7.0 (2026-12-24)
+
+### Summary
+
+### New features
+
+### Improvements
+
 - Five crops gain a soil pH (#104): black walnut 6.5 to 7.2, English walnut 5.5 to 6.5, pecan 6.0 to 7.0, almond 6.0 to 7.5, and lemon verbena 6.5 to 7.0. Two gain a lowest soil temperature for sowing (#102): bok choy 10 °C and radicchio 5 °C.
 
 ### Bug fixes
