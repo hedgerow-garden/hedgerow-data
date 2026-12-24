@@ -3021,3 +3021,29 @@
   publisher: Bonnie Plants
   kind: catalog
   url: https://bonnieplants.com/how-to-grow/growing-stevia/
+- id: hortiedu-nasturtium
+  title: Nasturtium
+  publisher: Slovak University of Agriculture in Nitra, Faculty of Horticulture and Landscape Engineering (HortiEdu)
+  kind: database
+  url: https://hortiedu.uniag.sk/en/plant/nasturtium
+  terms: Copyright, no reuse terms stated. Facts only, in our own words.
+- id: botanical-interests-nasturtium
+  title: Jewel Blend nasturtium seeds
+  publisher: Botanical Interests
+  kind: catalog
+  url: https://botanicalinterests.com/products/Jewel-Blend-Nasturtium-Seeds
+- id: botanical-interests-alyssum
+  title: Allure Pastel Blend sweet alyssum seeds
+  publisher: Botanical Interests
+  kind: catalog
+  url: https://botanicalinterests.com/products/allure-pastel-blend-sweet-alyssum-seeds
+- id: true-leaf-tansy
+  title: Tansy flower seeds
+  publisher: True Leaf Market
+  kind: catalog
+  url: https://trueleafmarket.com/collections/tansy-seeds/products/tansy
+- id: grow-organic-miners-lettuce
+  title: Miner's lettuce seeds (organic)
+  publisher: Peaceful Valley Farm & Garden Supply (Grow Organic)
+  kind: catalog
+  url: https://www.groworganic.com/products/out-spc-rpk-pv-org-lettuce-miner-s-1oz

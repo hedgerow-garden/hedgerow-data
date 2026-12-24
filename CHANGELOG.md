@@ -25,6 +25,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 - Five crops gain a soil pH (#104): black walnut 6.5 to 7.2, English walnut 5.5 to 6.5, pecan 6.0 to 7.0, almond 6.0 to 7.5, and lemon verbena 6.5 to 7.0. Two gain a lowest soil temperature for sowing (#102): bok choy 10 °C and radicchio 5 °C.
 - Values that had no source come back with one (#125): germination days for chives (7 to 14) and sweet alyssum (8 to 10); a lowest soil temperature for sowing for salsify (7 °C), black salsify (10 °C), and celeriac (13 °C); growing temperatures for dill (10 to 25 °C); a soil pH for stevia (6.7 to 7.2); and Yukon Gold potatoes' days to harvest (about 95).
+- More values come back for #125: growing temperatures for nasturtium (15 to 25 °C); a lowest soil temperature for sowing for nasturtium (13 °C) and sweet alyssum (16 °C); a soil pH for tansy (4.8 to 7.5) and miner's lettuce (6.5 to 7.0); tansy's row spacing (60 cm) and crop coefficients (FAO-56's small-vegetable values, as no study measures tansy).
 
 ### Bug fixes
 

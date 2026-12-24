@@ -14,9 +14,15 @@ water: low
 feeding: light
 spacingCm:
   inRow: 45
+  betweenRows: 60
+soilPh: { min: 4.8, max: 7.5 }
+cropCoefficients:
+  initial: 0.7
+  mid: 1.05
+  end: 0.95
 windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 2 }
-notes: Its flowers draw lacewings, lady beetles, parasitic wasps, and tachinid flies, natural enemies of garden pests. Invasive in much of North America and a prohibited noxious weed in several states, including Colorado and Minnesota; check local rules before planting. Toxic to people and livestock. Spreads by rhizomes, root fragments, and wind-blown seed, so grow it contained and cut flowers before they set seed. Plant or divide in spring as new growth emerges.
+notes: Its flowers draw lacewings, lady beetles, parasitic wasps, and tachinid flies, natural enemies of garden pests. Invasive in much of North America and a prohibited noxious weed in several states, including Colorado and Minnesota; check local rules first. Toxic to people and livestock. Spreads by rhizomes, root pieces, and seed, so grow it contained and cut flowers before they seed. Plant or divide in spring as new growth emerges. Crop coefficients are FAO-56's small-vegetable values, a stand-in.
 references:
   - id: wikidata
     fields: [scientificName, family]
@@ -43,3 +49,7 @@ references:
     fields: [notes]
   - id: umn-dividing-perennials
     fields: [windows, notes]
+  - id: true-leaf-tansy
+    fields: [spacingCm, soilPh]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
