@@ -56,7 +56,7 @@
   kind: helps
   benefits: [deters-pests, attracts-beneficials]
   evidence: research
-  reason: Marigold reduced squash bug and cucumber beetle damage in an Iowa trial, and marigold with sweet alyssum raised the natural enemies of aphids on squash in Florida.
+  reason: Marigold reduced squash bug and cucumber beetle damage in an Iowa trial. In Florida, marigold planted beside squash drew more natural enemies to it, though aphid counts were not lower.
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
@@ -69,7 +69,7 @@
   kind: helps
   benefits: [attracts-beneficials]
   evidence: research
-  reason: Sweet alyssum with marigold raised the natural enemies of aphids on squash and slightly improved yield.
+  reason: Planted beside squash in Florida, sweet alyssum drew more natural enemies to it; aphids were fewest where it grew with released predatory mites, and yields were no different.
   shownIn:
     - where: Florida, USA
       zones: { min: 9, max: 9 }

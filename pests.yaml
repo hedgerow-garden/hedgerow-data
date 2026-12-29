@@ -1336,6 +1336,15 @@
       - Varieties with hard, tightly sealed shells are damaged less; keep trees from running short of water.
     biological:
       - Parasitic wasps, among them Goniozus legneri (sold for release) and Copidosoma, attack the larvae, Trichogramma the eggs; Phytocoris bugs eat the eggs.
+  occursIn:
+    countries:
+      - AR
+      - BR
+      - CR
+      - MX
+      - US
+    reference: Business Queensland (2026), "Navel orangeworm", Distribution (last updated 2026-11-23, accessed 2026-12-29); EPPO has no distribution for it
+    references: [qld-navel-orangeworm]
   regions:
     - where: California, USA
       country: US

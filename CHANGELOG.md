@@ -25,7 +25,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- Navel orangeworm lists the countries it occurs in (Argentina, Brazil, Costa Rica, Mexico, the United States), from Biosecurity Queensland, so pest advice can tell where it lives (#68).
+
 ### Bug fixes
+
+- Marigold and sweet alyssum with summer squash no longer say they were tested together or raised yield: the Florida trial grew each on its own, drawing more natural enemies but no more squash (#77).
 
 ### Documentation
 

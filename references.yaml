@@ -341,18 +341,25 @@
   year: 2019
   kind: extension
   url: https://ipm.ucanr.edu/agriculture/pistachio/navel-orangeworm/
+- id: qld-navel-orangeworm
+  title: Navel orangeworm (priority plant pest)
+  publisher: Queensland Government, Business Queensland
+  year: 2026
+  kind: extension
+  url: https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/priority-pest-disease/navel-orangeworm
+  terms: CC BY 4.0 unless otherwise noted (https://www.qld.gov.au/legal/copyright), © The State of Queensland. Facts only, in our own words.
 - id: ucipm-carrot-rust-fly
   title: Carrot rust fly (Home and Landscape)
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/
 - id: mu-pinero-2017
-  title: Blue Hubbard squash as a trap crop (Missouri Environment & Garden)
+  title: 'Trap cropping: A simple, effective, and affordable Integrated Pest Management strategy to control squash bugs and squash vine borers (Missouri Environment & Garden)'
   publisher: University of Missouri
   authors: J. C. Pinero
   year: 2017
   kind: extension
-  note: No address could be checked; the newsletter's site was not reachable when this was recorded.
+  url: https://ipm.missouri.edu/MEG/2017/3/Trap_cropping
 
 - id: csu-vegetable-planting-guide
   title: Vegetable planting guide (CMG GardenNotes 720)
@@ -968,12 +975,12 @@
   kind: report
   note: No address could be checked in Iowa State's digital repository when this was recorded.
 - id: lopez-liburd-2019
-  title: SARE graduate student report GS17-171
+  title: Development of an integrated pest and disease management program utilizing companion plants and inundative biological control for organic squash production (SARE graduate student project GS17-171, final report)
   publisher: Sustainable Agriculture Research and Education (SARE)
-  authors: Lopez and Liburd
+  authors: L. Lopez, O. Liburd
   year: 2019
   kind: report
-  note: No address could be checked; SARE's project site was not reachable when this was recorded.
+  url: https://projects.sare.org/project-reports/gs17-171/
 - id: doughty-2016
   title: 'Squash Bug (Hemiptera: Coreidae): Biology and Management in Cucurbitaceous Crops'
   publisher: Journal of Integrated Pest Management 7(1)
