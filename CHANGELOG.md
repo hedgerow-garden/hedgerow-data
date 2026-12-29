@@ -21,6 +21,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- Two pests of almond and stone fruit: peach twig borer (almond, peach, nectarine, apricot, plum) and navel orangeworm (almond, fig, English walnut), with signs, organic-first controls, and California timing from UC IPM (#93).
+
 ### Improvements
 
 ### Bug fixes
