@@ -303,6 +303,44 @@
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/home-and-landscape/codling-moth/
+- id: ucipm-peach-twig-borer
+  title: Peach twig borer (Home and Landscape)
+  publisher: UC Statewide IPM Program
+  kind: extension
+  url: https://ipm.ucanr.edu/home-and-landscape/peach-twig-borer/
+- id: ucipm-peach-twig-borer-almond
+  title: 'Peach twig borer (Pest Management Guidelines: Almond, UC ANR Publication 3431)'
+  publisher: UC Statewide IPM Program
+  authors: F. G. Zalom, D. R. Haviland, E. J. Symmes, K. E. Tollerup
+  year: 2017
+  kind: extension
+  url: https://ipm.ucanr.edu/agriculture/almond/peach-twig-borer/
+- id: ucipm-peach-twig-borer-peach
+  title: 'Peach twig borer (Pest Management Guidelines: Peach, UC ANR Publication 3454)'
+  publisher: UC Statewide IPM Program
+  authors: J. K. Hasey, K. R. Day, J. P. Rijal, K. E. Tollerup
+  year: 2015
+  kind: extension
+  url: https://ipm.ucanr.edu/agriculture/peach/peach-twig-borer/
+- id: ucipm-navel-orangeworm
+  title: Navel orangeworm (Home and Landscape)
+  publisher: UC Statewide IPM Program
+  kind: extension
+  url: https://ipm.ucanr.edu/home-and-landscape/navel-orangeworm/
+- id: ucipm-navel-orangeworm-almond
+  title: 'Navel orangeworm (Pest Management Guidelines: Almond, UC ANR Publication 3431)'
+  publisher: UC Statewide IPM Program
+  authors: F. G. Zalom, D. R. Haviland, E. J. Symmes, K. E. Tollerup
+  year: 2019
+  kind: extension
+  url: https://ipm.ucanr.edu/agriculture/almond/navel-orangeworm/
+- id: ucipm-navel-orangeworm-pistachio
+  title: 'Navel orangeworm (Pest Management Guidelines: Pistachio, UC ANR Publication 3461)'
+  publisher: UC Statewide IPM Program
+  authors: R. H. Beede, W. J. Bentley, K. M. Daane, D. R. Haviland, R. E. Rice
+  year: 2019
+  kind: extension
+  url: https://ipm.ucanr.edu/agriculture/pistachio/navel-orangeworm/
 - id: ucipm-carrot-rust-fly
   title: Carrot rust fly (Home and Landscape)
   publisher: UC Statewide IPM Program

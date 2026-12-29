@@ -1220,6 +1220,145 @@
       reference: UC IPM, "Codling moth" Pest Notes and Quick Tips (Home and Landscape)
       references: [ucipm-codling-moth, ecfr-7-cfr-205]
 
+- id: peach-twig-borer
+  names:
+    en: Peach twig borer
+  scientificName: Anarsia lineatella
+  kind: insect
+  crops:
+    - almond
+    - peach
+    - nectarine
+    - apricot
+    - plum
+  signs: In spring, wilted and dying new shoot tips ("shoot strikes"), each with a small caterpillar bored into it; later generations feed just under the skin of fruit and in the hulls of nuts, leaving shallow grooves. Young larvae are off-white with a black head; grown, they are about 13 mm long and chocolate brown, banded light between segments. In winter, tiny piles of frass like chimneys mark where larvae shelter in the crotches of one- to four-year-old wood. The grey moth, 8 to 10 mm long, has mottled forewings and mouthparts that point forward like a snout.
+  scout:
+    stages:
+      - flowering
+      - fruiting
+  controls:
+    cultural:
+      - Check last year's harvest for scarred fruit or nuts to decide whether this year needs treating at all.
+    biological:
+      - About 30 kinds of natural enemies attack it, among them parasitic wasps (Copidosoma, Macrocentrus, and Trichogramma on the eggs), minute pirate bugs, lacewing larvae, spiders, and field ants.
+      - Keep dust down and avoid broad-spectrum, long-lasting insecticides, which kill those enemies.
+  occursIn:
+    countries:
+      - AT
+      - BE
+      - BG
+      - CA
+      - CN
+      - CY
+      - CZ
+      - DE
+      - DK
+      - DZ
+      - EG
+      - ES
+      - FR
+      - GE
+      - GR
+      - HR
+      - HU
+      - IL
+      - IN
+      - IQ
+      - IR
+      - IT
+      - KG
+      - KZ
+      - LB
+      - LT
+      - LY
+      - MA
+      - MM
+      - MT
+      - PK
+      - PL
+      - PT
+      - RO
+      - RS
+      - RU
+      - SI
+      - SK
+      - SY
+      - TJ
+      - TN
+      - TR
+      - UA
+      - US
+      - UZ
+    reference: EPPO (2026), EPPO Global Database, Anarsia lineatella distribution, countries where present (accessed 2026-12-29)
+    references: [eppo-gd]
+  regions:
+    - where: California, USA
+      country: US
+      zones:
+        min: 5
+        max: 11
+      when: Larvae leave their winter shelters just before and during bloom. Moths of that generation fly from late March into May, and more generations follow through summer, four a year in almond. Hang pheromone traps by mid-March, look for shoot strikes from mid-April, and after the fruit colours check fruit every other week.
+      threshold: In peach, about three shoot strikes a tree.
+      controls:
+        organic:
+          - Bacillus thuringiensis at bloom, starting at the popcorn stage, twice 7 to 10 days apart and a third time in cool weather; it is safe for bees in bloom.
+          - Spinosad at petal fall, sprayed in the late afternoon or evening, as it harms bees for a few hours after spraying.
+          - Spinosad with narrow-range oil in the delayed-dormant season; oil alone does not control it.
+          - Mating disruption with pheromone dispensers supports sprays but is not reliable alone, and works less well in small orchards near other host trees.
+        conventional:
+          - Later sprays are timed by degree-days (°F) from the first moths in the traps, 300 to 400 depending on the product; broad-spectrum pyrethroids also kill natural enemies and can bring on outbreaks of other pests.
+      reference: UC IPM, "Peach twig borer" (Home and Landscape) and Pest Management Guidelines for almond (UC ANR 3431) and peach (UC ANR 3454)
+      references:
+        [
+          ucipm-peach-twig-borer,
+          ucipm-peach-twig-borer-almond,
+          ucipm-peach-twig-borer-peach,
+          ecfr-7-cfr-205,
+        ]
+
+- id: navel-orangeworm
+  names:
+    en: Navel orangeworm
+  scientificName: Amyelois transitella
+  kind: insect
+  crops:
+    - almond
+    - fig
+    - english-walnut
+  signs: Caterpillars feed inside nuts and figs, leaving webbing, frass, and silk-lined brown pupae. Young larvae are reddish orange; older ones are cream to pink, up to 19 mm long, with a reddish-brown head and a dark crescent on each side of the segment behind it. The moth, about 17 mm long, is grey with mottled forewings and a snout-like point at the front. Meal moths caught in the same traps look alike but are light brown with dark bands.
+  scout:
+    stages:
+      - fruiting
+  controls:
+    cultural:
+      - Clean up before the end of winter, the most important control. Larvae live through winter in old nuts and fruit left on the tree or the ground ("mummies"), so knock them down and destroy them.
+      - Harvest as early as the crop allows and pick up all the nuts, so later generations have less to lay eggs on.
+      - Varieties with hard, tightly sealed shells are damaged less; keep trees from running short of water.
+    biological:
+      - Parasitic wasps, among them Goniozus legneri (sold for release) and Copidosoma, attack the larvae, Trichogramma the eggs; Phytocoris bugs eat the eggs.
+  regions:
+    - where: California, USA
+      country: US
+      zones:
+        min: 5
+        max: 11
+      when: Larvae keep feeding on warm winter days. The first moths fly in March or April, and three generations follow, four in warm years in the middle and south of the San Joaquin Valley. New-crop nuts are attacked from hull split.
+      threshold: In almond, by 1 February at most two mummies a tree, or 0.2 a tree in the middle and south of the San Joaquin Valley.
+      controls:
+        organic:
+          - Home trees seldom need a spray. If damage stays too high after cleanup, Bacillus thuringiensis or spinosad at hull split, and Bt again a week later; spray spinosad early in the morning or in the evening if bees are about.
+          - Mating disruption dispensers, hung in late March before egg laying.
+        conventional:
+          - Orchards spray from hull split, starting by 1 percent split; pyrethroids are never used as a May spray, as they kill natural enemies.
+      reference: UC IPM, "Navel orangeworm" (Home and Landscape) and Pest Management Guidelines for almond (UC ANR 3431) and pistachio (UC ANR 3461)
+      references:
+        [
+          ucipm-navel-orangeworm,
+          ucipm-navel-orangeworm-almond,
+          ucipm-navel-orangeworm-pistachio,
+          ecfr-7-cfr-205,
+        ]
+
 - id: plum-curculio
   names:
     en: Plum curculio
