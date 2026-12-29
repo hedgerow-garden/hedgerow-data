@@ -4,8 +4,11 @@ name: Check references
 # moves or disappears is found before a reader follows a dead link. A pull
 # request checks only the addresses it adds, so another publisher's outage
 # cannot fail it; the weekly run checks them all. Only 404 and 410 count as
-# dead (and an address that does not answer at all): 403 and 429 are
-# publishers refusing automated requests, and 5xx is an outage, not a move.
+# dead (and an address that does not answer at all, such as a name that no
+# longer resolves): 403 and 429 are publishers refusing automated requests,
+# and 5xx is an outage, not a move. A timeout, even after retries, is a slow
+# host, not a move either: it is reported as a warning and does not fail the
+# check (#147).
 # A required check, so it runs on every pull request; with nothing added it
 # checks nothing.
 on:
@@ -48,4 +51,25 @@ jobs:
             --max-retries 3
             --accept 100..=403,405..=409,411..=599
             links-to-check.txt
-          fail: true
+          format: json
+          output: lychee.json
+          jobSummary: false
+          fail: false
+      # Lychee lists timeouts apart from other failures; only the others fail.
+      - name: Dead links
+        if: steps.urls.outputs.any == 'true'
+        run: |
+          node -e '
+          const report = JSON.parse(require("fs").readFileSync("lychee.json", "utf8"));
+          if (!report.error_map || !report.timeout_map) {
+            throw new Error("lychee.json has no error_map or timeout_map: its format changed");
+          }
+          const all = (map) => Object.values(map).flat();
+          for (const slow of all(report.timeout_map)) {
+            console.log(`::warning::${slow.url} timed out; not counted as dead`);
+          }
+          const dead = all(report.error_map);
+          for (const link of dead) console.log(`::error::${link.url}: ${link.status.text}`);
+          console.log(`${report.total} checked, ${dead.length} dead, ${report.timeouts} timed out`);
+          if (dead.length > 0) process.exit(1);
+          '
