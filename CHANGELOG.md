@@ -27,6 +27,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ### Improvements
 
 - Navel orangeworm lists the countries it occurs in (Argentina, Brazil, Costa Rica, Mexico, the United States), from Biosecurity Queensland, so pest advice can tell where it lives (#68).
+- References can carry an `archive`, a Wayback Machine snapshot of their page, so a source can still be read after its publisher moves or removes it; 453 of the 542 have one.
 
 ### Bug fixes
 
@@ -35,6 +36,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - Marigold and sweet alyssum with summer squash no longer say they were tested together or raised yield: the Florida trial grew each on its own, drawing more natural enemies but no more squash (#77).
 
 ### Documentation
+
+- CONTRIBUTING says how to give a new reference its archived copy (`node scripts/archive.mjs`) and what the weekly "Dead reference links" issue asks for.
 
 ### Security
 

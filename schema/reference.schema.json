@@ -21,6 +21,11 @@
       "pattern": "^https://\\S+$",
       "description": "The page itself; a DOI (https://doi.org/...) for a paper. A weekly link check reports any that break."
     },
+    "archive": {
+      "type": "string",
+      "pattern": "^https://web\\.archive\\.org/web/\\d{14}/\\S+$",
+      "description": "A Wayback Machine snapshot of the url, for when the page moves or disappears. scripts/archive.mjs fills it."
+    },
     "terms": { "type": "string", "description": "What the publisher says about reuse." },
     "note": {
       "type": "string",

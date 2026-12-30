@@ -1,14 +1,20 @@
 name: Check references
 
-# Check that every address in references.yaml still answers, so a guide that
-# moves or disappears is found before a reader follows a dead link. A pull
-# request checks only the addresses it adds, so another publisher's outage
-# cannot fail it; the weekly run checks them all. Only 404 and 410 count as
-# dead (and an address that does not answer at all, such as a name that no
-# longer resolves): 403 and 429 are publishers refusing automated requests,
-# and 5xx is an outage, not a move. A timeout, even after retries, is a slow
-# host, not a move either: it is reported as a warning and does not fail the
-# check (#147).
+# Check that every reference's url still answers, so a guide that moves or
+# disappears is found. A citation stands without its link, and each reference
+# keeps an archived copy (scripts/archive.mjs), so a dead link is upkeep, not
+# a broken dataset:
+# - A pull request checks only the urls it adds, and fails on a dead one, to
+#   catch a mistyped or already dead address while the source is at hand.
+#   Another publisher's outage cannot fail it.
+# - The weekly run checks them all and keeps one "Dead reference links" issue
+#   up to date, naming each reference and its archived copy; it closes the
+#   issue once every link answers. It does not go red for a dead link.
+# Only 404 and 410 count as dead (and an address that does not answer at all,
+# such as a name that no longer resolves): 403 and 429 are publishers refusing
+# automated requests, and 5xx is an outage, not a move. A timeout, even after
+# retries, is a slow host: a warning, not dead (#147). Archive addresses are
+# not checked; the Wayback Machine blocks that much scripted traffic.
 # A required check, so it runs on every pull request; with nothing added it
 # checks nothing.
 on:
@@ -38,9 +44,9 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" = pull_request ]; then
-            git diff -U0 HEAD^1 HEAD -- references.yaml | grep '^+[^+]' | grep -oE 'https?://[^ ]+' > links-to-check.txt || true
+            git diff -U0 HEAD^1 HEAD -- references.yaml | sed -n 's/^+  url: //p' > links-to-check.txt
           else
-            cp references.yaml links-to-check.txt
+            sed -n 's/^  url: //p' references.yaml > links-to-check.txt
           fi
           if [ -s links-to-check.txt ]; then echo "any=true" >> "$GITHUB_OUTPUT"; fi
       - if: steps.urls.outputs.any == 'true'
@@ -55,21 +61,48 @@ jobs:
           output: lychee.json
           jobSummary: false
           fail: false
-      # Lychee lists timeouts apart from other failures; only the others fail.
       - name: Dead links
+        id: dead
         if: steps.urls.outputs.any == 'true'
+        run: node scripts/dead-links.mjs lychee.json
+      - name: Fail on a dead link a pull request adds
+        if: github.event_name == 'pull_request' && steps.dead.outputs.dead != '0' && steps.dead.outputs.dead != ''
         run: |
-          node -e '
-          const report = JSON.parse(require("fs").readFileSync("lychee.json", "utf8"));
-          if (!report.error_map || !report.timeout_map) {
-            throw new Error("lychee.json has no error_map or timeout_map: its format changed");
-          }
-          const all = (map) => Object.values(map).flat();
-          for (const slow of all(report.timeout_map)) {
-            console.log(`::warning::${slow.url} timed out; not counted as dead`);
-          }
-          const dead = all(report.error_map);
-          for (const link of dead) console.log(`::error::${link.url}: ${link.status.text}`);
-          console.log(`${report.total} checked, ${dead.length} dead, ${report.timeouts} timed out`);
-          if (dead.length > 0) process.exit(1);
-          '
+          echo "::error::This pull request adds a reference url that does not answer; see the errors above."
+          exit 1
+    outputs:
+      dead: ${{ steps.dead.outputs.dead }}
+      body: ${{ steps.dead.outputs.body }}
+
+  # Its own job, so the token that can write issues never runs pull request
+  # code: it checks nothing out and only calls gh.
+  report:
+    name: report
+    needs: links
+    if: github.event_name != 'pull_request' && needs.links.outputs.dead != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Update the dead links issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DEAD: ${{ needs.links.outputs.dead }}
+          BODY: ${{ needs.links.outputs.body }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title='Dead reference links'
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ "$DEAD" != 0 ]; then
+            printf '%s\nFound by %s\n' "$BODY" "$RUN" > body.md
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file body.md
+            else
+              gh issue create --title "$title" --label bug --label 'needs triage' --body-file body.md
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Every reference link answers again ($RUN)."
+          fi

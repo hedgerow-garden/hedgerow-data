@@ -122,8 +122,16 @@ references:
 Every crop cites Wikidata for `scientificName` and `family`. Every other
 value field the crop has must be cited too, `notes` included: the facts in
 them come from somewhere. The validator rejects a field with no citation and
-a citation of a field the crop does not have. A weekly workflow checks every
-url and fails on one that no longer answers.
+a citation of a field the crop does not have.
+
+A citation stands without its link, so links are kept, not required to
+live. After adding a reference, run `node scripts/archive.mjs`: it gives each
+url an `archive`, the Wayback Machine's snapshot of it, and lists any page it
+has no copy of, which you save by hand at <https://web.archive.org/save> and
+run it again. A pull request fails if it adds a url that does not answer. A
+weekly workflow checks every url and keeps one "Dead reference links" issue
+up to date, naming each reference and its archived copy; fix the url where
+the publisher moved the page, and keep the reference where it is gone.
 
 A reference is not a data source. Read it, then write the facts in your own
 words; never copy its sentences.

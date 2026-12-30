@@ -19,114 +19,133 @@
   year: 2026
   kind: extension
   url: https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens
+  archive: https://web.archive.org/web/20260604015440/https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens
 - id: umn-aphids
   title: Aphids
   publisher: University of Minnesota Extension
   year: 2019
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/aphids
+  archive: https://web.archive.org/web/20260423172151/https://extension.umn.edu/yard-and-garden-insects/aphids
 - id: umn-flea-beetles
   title: Flea beetles
   publisher: University of Minnesota Extension
   year: 2022
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/flea-beetles
+  archive: https://web.archive.org/web/20260720155837/https://extension.umn.edu/yard-and-garden-insects/flea-beetles
 - id: umn-colorado-potato-beetles
   title: Colorado potato beetles
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/colorado-potato-beetles
+  archive: https://web.archive.org/web/20231128112926/https://extension.umn.edu/yard-and-garden-insects/colorado-potato-beetles
 - id: umn-squash-bugs
   title: Squash bugs
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/squash-bugs
+  archive: https://web.archive.org/web/20200804084341/https://extension.umn.edu/yard-and-garden-insects/squash-bugs
 - id: umn-squash-vine-borers
   title: Squash vine borers
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/squash-vine-borers
+  archive: https://web.archive.org/web/20260811014727/https://extension.umn.edu/yard-and-garden-insects/squash-vine-borers
 - id: umn-tomato-hornworms
   title: Tomato hornworms
   publisher: University of Minnesota Extension
   year: 2020
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms
+  archive: https://web.archive.org/web/20260519095910/https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms
 - id: umn-cucumber-beetles
   title: Cucumber beetles
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/cucumber-beetles
+  archive: https://web.archive.org/web/20260730175204/https://extension.umn.edu/yard-and-garden-insects/cucumber-beetles
 - id: umn-japanese-beetles
   title: Japanese beetles
   publisher: University of Minnesota Extension
   year: 2025
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/japanese-beetles
+  archive: https://web.archive.org/web/20260811195008/https://extension.umn.edu/yard-and-garden-insects/japanese-beetles
 - id: umn-spider-mites
   title: Twospotted spider mites
   publisher: University of Minnesota Extension
   year: 2020
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/spider-mites
+  archive: https://web.archive.org/web/20260324100831/https://extension.umn.edu/yard-and-garden-insects/spider-mites
 - id: umn-brown-marmorated-stink-bug
   title: Brown marmorated stink bug
   publisher: University of Minnesota Extension
   year: 2022
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/brown-marmorated-stink-bug
+  archive: https://web.archive.org/web/20260703173451/https://extension.umn.edu/yard-and-garden-insects/brown-marmorated-stink-bug
 - id: umn-spotted-wing-drosophila
   title: Spotted wing drosophila
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/yard-and-garden-insects/spotted-wing-drosophila
+  archive: https://web.archive.org/web/20260624083359/https://extension.umn.edu/yard-and-garden-insects/spotted-wing-drosophila
 - id: umn-early-blight
   title: Early blight in tomato and potato
   publisher: University of Minnesota Extension
   year: 2024
   kind: extension
   url: https://extension.umn.edu/disease-management/early-blight-tomato-and-potato
+  archive: https://web.archive.org/web/20260613180020/https://extension.umn.edu/disease-management/early-blight-tomato-and-potato
 - id: umn-late-blight
   title: Late blight
   publisher: University of Minnesota Extension
   year: 2021
   kind: extension
   url: https://extension.umn.edu/disease-management/late-blight
+  archive: https://web.archive.org/web/20260125131010/https://extension.umn.edu/disease-management/late-blight
 - id: umn-powdery-mildew-cucurbits
   title: Powdery mildew of cucurbits
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/disease-management/powdery-mildew-cucurbits
+  archive: https://web.archive.org/web/20260612173531/https://extension.umn.edu/disease-management/powdery-mildew-cucurbits
 - id: umn-downy-mildew-cucurbits
   title: Downy mildew of cucurbits
   publisher: University of Minnesota Extension
   year: 2022
   kind: extension
   url: https://extension.umn.edu/disease-management/downy-mildew-cucurbits
+  archive: https://web.archive.org/web/20260615102922/https://extension.umn.edu/disease-management/downy-mildew-cucurbits
 - id: umn-bacterial-wilt
   title: Bacterial wilt of cucurbits
   publisher: University of Minnesota Extension
   year: 2022
   kind: extension
   url: https://extension.umn.edu/disease-management/bacterial-wilt
+  archive: https://web.archive.org/web/20260816063926/https://extension.umn.edu/disease-management/bacterial-wilt
 - id: umn-apple-scab
   title: Apple scab
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/plant-diseases/apple-scab
+  archive: https://web.archive.org/web/20260807104908/https://extension.umn.edu/plant-diseases/apple-scab
 - id: umn-fire-blight
   title: Fire blight
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/plant-diseases/fire-blight
+  archive: https://web.archive.org/web/20260217061555/https://extension.umn.edu/plant-diseases/fire-blight
 
 - id: umn-carrots-parsnips
   title: Growing carrots and parsnips in home gardens
@@ -135,6 +154,7 @@
   year: 2022
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-carrots-and-parsnips
+  archive: https://web.archive.org/web/20260722223343/https://extension.umn.edu/vegetables/growing-carrots-and-parsnips
 - id: umn-peas
   title: Growing peas in home gardens
   publisher: University of Minnesota Extension
@@ -142,6 +162,7 @@
   year: 2024
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-peas
+  archive: https://web.archive.org/web/20260613175748/https://extension.umn.edu/vegetables/growing-peas
 - id: umn-radishes
   title: Growing radishes in home gardens
   publisher: University of Minnesota Extension
@@ -149,6 +170,7 @@
   year: 2024
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-radishes
+  archive: https://web.archive.org/web/20260814160138/https://extension.umn.edu/vegetables/growing-radishes
 - id: umn-leeks
   title: Growing leeks in home gardens
   publisher: University of Minnesota Extension
@@ -161,48 +183,56 @@
   year: 2022
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-spinach-and-swiss-chard
+  archive: https://web.archive.org/web/20260722144945/https://extension.umn.edu/vegetables/growing-spinach-and-swiss-chard
 - id: umn-asparagus
   title: Growing asparagus in home gardens
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-asparagus
+  archive: https://web.archive.org/web/20260615110752/https://extension.umn.edu/vegetables/growing-asparagus
 - id: umn-beans
   title: Growing beans in home gardens
   publisher: University of Minnesota Extension
   year: 2024
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-beans
+  archive: https://web.archive.org/web/20260812160057/https://extension.umn.edu/vegetables/growing-beans
 - id: umn-potatoes
   title: Growing potatoes in home gardens
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-potatoes
+  archive: https://web.archive.org/web/20260722222847/https://extension.umn.edu/vegetables/growing-potatoes
 - id: umn-sweet-corn
   title: Growing sweet corn in home gardens
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-sweet-corn
+  archive: https://web.archive.org/web/20260615111843/https://extension.umn.edu/vegetables/growing-sweet-corn
 - id: umn-chives
   title: Growing chives in home gardens
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-chives
+  archive: https://web.archive.org/web/20251110160212/https://extension.umn.edu/vegetables/growing-chives
 - id: umn-dill
   title: Growing dill in home gardens
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-dill
+  archive: https://web.archive.org/web/20260512221255/https://extension.umn.edu/vegetables/growing-dill
 - id: umn-herbs
   title: Growing herbs in home gardens
   publisher: University of Minnesota Extension
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-herbs
+  archive: https://web.archive.org/web/20260510105811/https://extension.umn.edu/vegetables/growing-herbs
 - id: umn-pumpkins-winter-squash
   title: Growing pumpkins and winter squash in home gardens
   publisher: University of Minnesota Extension
@@ -218,6 +248,7 @@
   year: 2025
   kind: extension
   url: https://hgic.clemson.edu/plant-partners-5-benefits-of-companion-planting/
+  archive: https://web.archive.org/web/20260604015440/https://hgic.clemson.edu/plant-partners-5-benefits-of-companion-planting/
 - id: clemson-repel-insects
   title: Can Plants Repel Problematic Insects?
   publisher: Clemson Cooperative Extension, Home & Garden Information Center
@@ -225,6 +256,7 @@
   year: 2025
   kind: extension
   url: https://hgic.clemson.edu/can-plants-repel-problematic-insects/
+  archive: https://web.archive.org/web/20260514041720/https://hgic.clemson.edu/can-plants-repel-problematic-insects/
 - id: clemson-beneficial-insects
   title: Attracting Beneficial Insects
   publisher: Clemson Cooperative Extension, Home & Garden Information Center
@@ -232,18 +264,21 @@
   year: 2020
   kind: extension
   url: https://hgic.clemson.edu/attracting-beneficial-insects/
+  archive: https://web.archive.org/web/20260611233009/https://hgic.clemson.edu/attracting-beneficial-insects/
 - id: clemson-hgic-2203
   title: Cabbage, Broccoli & Other Cole Crop Insect Pests (HGIC 2203)
   publisher: Clemson Cooperative Extension, Home & Garden Information Center
   year: 2025
   kind: extension
   url: https://hgic.clemson.edu/factsheet/cabbage-broccoli-other-cole-crop-insect-pests/
+  archive: https://web.archive.org/web/20261205082343/https://hgic.clemson.edu/factsheet/cabbage-broccoli-other-cole-crop-insect-pests/
 - id: clemson-hgic-2207
   title: Cucumber, Squash, Melon & Other Cucurbit Insect Pests (HGIC 2207)
   publisher: Clemson Cooperative Extension, Home & Garden Information Center
   year: 2025
   kind: extension
   url: https://hgic.clemson.edu/factsheet/cucumber-squash-melon-other-cucurbit-insect-pests/
+  archive: https://web.archive.org/web/20260720164536/https://hgic.clemson.edu/factsheet/cucumber-squash-melon-other-cucurbit-insect-pests/
 
 # Extension guides: other universities
 - id: umd-mexican-bean-beetle
@@ -252,18 +287,21 @@
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/mexican-bean-beetle-vegetables
+  archive: https://web.archive.org/web/20260608030743/http://extension.umd.edu/resource/mexican-bean-beetle-vegetables
 - id: umd-septoria-leaf-spot
   title: Septoria leaf spot on tomatoes
   publisher: University of Maryland Extension, Home and Garden Information Center
   year: 2024
   kind: extension
   url: https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes
+  archive: https://web.archive.org/web/20260615023827/http://extension.umd.edu/resource/septoria-leaf-spot-tomatoes
 - id: ncsu-septoria-leaf-spot
   title: Septoria leaf spot of tomato
   publisher: NC State Extension
   authors: I. Meadows and T. Clabby
   kind: extension
   url: https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato
+  archive: https://web.archive.org/web/20261206153317/https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato
 - id: usu-onion-thrips
   title: Onion thrips
   publisher: Utah State University Extension
@@ -271,22 +309,26 @@
   year: 2008
   kind: extension
   url: https://extension.usu.edu/planthealth/research/onion-thrips
+  archive: https://web.archive.org/web/20260422015402/https://extension.usu.edu/planthealth/research/onion-thrips
 - id: usu-strawberries
   title: How to Grow Strawberries in Your Garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/strawberries-in-the-garden
+  archive: https://web.archive.org/web/20261117204645/https://extension.usu.edu/yardandgarden/research/strawberries-in-the-garden
 - id: unh-plum-curculio
   title: Plum curculio fact sheet
   publisher: University of New Hampshire Extension
   authors: A. T. Eaton
   kind: extension
   url: https://extension.unh.edu/resource/plum-curculio-fact-sheet
+  archive: https://web.archive.org/web/20260819144556/https://extension.unh.edu/resource/plum-curculio-fact-sheet
 - id: psu-bramble-verticillium-wilt
   title: Bramble Disease - Verticillium Wilt
   publisher: Penn State Extension
   kind: extension
   url: https://extension.psu.edu/bramble-disease-verticillium-wilt
+  archive: https://web.archive.org/web/20260516021219/https://extension.psu.edu/bramble-disease-verticillium-wilt
 - id: illinois-raspberries
   title: Growing Raspberries
   publisher: University of Illinois Extension
@@ -298,16 +340,19 @@
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/agriculture/lettuce/lettuce-aphid/
+  archive: https://web.archive.org/web/20260813005525/https://ipm.ucanr.edu/agriculture/lettuce/lettuce-aphid/
 - id: ucipm-codling-moth
   title: Codling moth (Pest Notes and Quick Tips, Home and Landscape)
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/home-and-landscape/codling-moth/
+  archive: https://web.archive.org/web/20261220000814/https://ipm.ucanr.edu/home-and-landscape/codling-moth/
 - id: ucipm-peach-twig-borer
   title: Peach twig borer (Home and Landscape)
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/home-and-landscape/peach-twig-borer/
+  archive: https://web.archive.org/web/20260820074419/https://ipm.ucanr.edu/home-and-landscape/peach-twig-borer/
 - id: ucipm-peach-twig-borer-almond
   title: 'Peach twig borer (Pest Management Guidelines: Almond, UC ANR Publication 3431)'
   publisher: UC Statewide IPM Program
@@ -315,6 +360,7 @@
   year: 2017
   kind: extension
   url: https://ipm.ucanr.edu/agriculture/almond/peach-twig-borer/
+  archive: https://web.archive.org/web/20260817084104/https://ipm.ucanr.edu/agriculture/almond/peach-twig-borer/
 - id: ucipm-peach-twig-borer-peach
   title: 'Peach twig borer (Pest Management Guidelines: Peach, UC ANR Publication 3454)'
   publisher: UC Statewide IPM Program
@@ -322,11 +368,13 @@
   year: 2015
   kind: extension
   url: https://ipm.ucanr.edu/agriculture/peach/peach-twig-borer/
+  archive: https://web.archive.org/web/20260610091525/https://ipm.ucanr.edu/agriculture/peach/peach-twig-borer/
 - id: ucipm-navel-orangeworm
   title: Navel orangeworm (Home and Landscape)
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/home-and-landscape/navel-orangeworm/
+  archive: https://web.archive.org/web/20260421135015/https://ipm.ucanr.edu/home-and-landscape/navel-orangeworm/
 - id: ucipm-navel-orangeworm-almond
   title: 'Navel orangeworm (Pest Management Guidelines: Almond, UC ANR Publication 3431)'
   publisher: UC Statewide IPM Program
@@ -334,6 +382,7 @@
   year: 2019
   kind: extension
   url: https://ipm.ucanr.edu/agriculture/almond/navel-orangeworm/
+  archive: https://web.archive.org/web/20261208045542/https://ipm.ucanr.edu/agriculture/almond/navel-orangeworm/
 - id: ucipm-navel-orangeworm-pistachio
   title: 'Navel orangeworm (Pest Management Guidelines: Pistachio, UC ANR Publication 3461)'
   publisher: UC Statewide IPM Program
@@ -341,18 +390,21 @@
   year: 2019
   kind: extension
   url: https://ipm.ucanr.edu/agriculture/pistachio/navel-orangeworm/
+  archive: https://web.archive.org/web/20261109094321/https://ipm.ucanr.edu/agriculture/pistachio/navel-orangeworm/
 - id: qld-navel-orangeworm
   title: Navel orangeworm (priority plant pest)
   publisher: Queensland Government, Business Queensland
   year: 2026
   kind: extension
   url: https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/priority-pest-disease/navel-orangeworm
+  archive: https://web.archive.org/web/20260417175933/https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/priority-pest-disease/navel-orangeworm
   terms: CC BY 4.0 unless otherwise noted (https://www.qld.gov.au/legal/copyright), © The State of Queensland. Facts only, in our own words.
 - id: ucipm-carrot-rust-fly
   title: Carrot rust fly (Home and Landscape)
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/
+  archive: https://web.archive.org/web/20260614043935/https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/
 - id: mu-pinero-2017
   title: 'Trap cropping: A simple, effective, and affordable Integrated Pest Management strategy to control squash bugs and squash vine borers (Missouri Environment & Garden)'
   publisher: University of Missouri
@@ -360,6 +412,7 @@
   year: 2017
   kind: extension
   url: https://ipm.missouri.edu/MEG/2017/3/Trap_cropping
+  archive: https://web.archive.org/web/20260524100654/https://ipm.missouri.edu/MEG/2017/3/Trap_cropping/
 
 - id: csu-vegetable-planting-guide
   title: Vegetable planting guide (CMG GardenNotes 720)
@@ -367,6 +420,7 @@
   authors: D. Whiting, C. O'Meara, C. Wilson
   kind: extension
   url: https://extension.colostate.edu/resource/vegetable-planting-guide/
+  archive: https://web.archive.org/web/20261202100329/https://extension.colostate.edu/resource/vegetable-planting-guide/
 - id: uc-vegetable-characteristics
   title: Vegetable characteristics (31-043C)
   publisher: University of California Cooperative Extension, Placer and Nevada Counties
@@ -381,6 +435,7 @@
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-carrots-home-garden
+  archive: https://web.archive.org/web/20261011225751/https://extension.umd.edu/resource/growing-carrots-home-garden
 - id: usu-carrots
   title: How to grow carrots in your garden
   publisher: Utah State University Extension
@@ -394,6 +449,7 @@
   year: 2021
   kind: extension
   url: https://extension.oregonstate.edu/imported-publication/carrots
+  archive: https://web.archive.org/web/20260208155321/https://extension.oregonstate.edu/imported-publication/carrots
 - id: uky-nep246-carrots
   title: Carrots (NEP-246, Growing your own)
   publisher: University of Kentucky Cooperative Extension
@@ -407,6 +463,7 @@
   year: 2026
   kind: extension
   url: https://extension.umd.edu/resource/growing-radishes-home-garden
+  archive: https://web.archive.org/web/20260718185151/https://extension.umd.edu/resource/growing-radishes-home-garden
 - id: umd-peas
   title: Growing green peas in a home garden
   publisher: University of Maryland Extension
@@ -419,12 +476,14 @@
   year: 2026
   kind: extension
   url: https://extension.umd.edu/resource/growing-leeks-home-garden
+  archive: https://web.archive.org/web/20260818143131/http://extension.umd.edu/resource/growing-leeks-home-garden
 - id: umd-swiss-chard
   title: Growing Swiss chard in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-swiss-chard-home-garden
+  archive: https://web.archive.org/web/20261028173754/https://extension.umd.edu/resource/growing-swiss-chard-home-garden
 - id: usu-radishes
   title: How to grow radishes in your garden
   publisher: Utah State University Extension
@@ -458,35 +517,41 @@
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/gardening/radish
+  archive: https://web.archive.org/web/20260520042513/https://extension.illinois.edu/gardening/radish
 - id: msstate-radishes
   title: Radishes (Vegetable gardens)
   publisher: Mississippi State University Extension Service
   kind: extension
   url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/radishes
+  archive: https://web.archive.org/web/20260613025055/https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/radishes
 - id: umd-asparagus
   title: Growing asparagus in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-asparagus-home-garden
+  archive: https://web.archive.org/web/20260817043226/https://extension.umd.edu/resource/growing-asparagus-home-garden
 - id: umd-beans
   title: Growing beans in a home garden
   publisher: University of Maryland Extension
   year: 2026
   kind: extension
   url: https://extension.umd.edu/resource/growing-beans-home-garden
+  archive: https://web.archive.org/web/20260604111923/https://extension.umd.edu/resource/growing-beans-home-garden
 - id: umd-potatoes
   title: Growing potatoes in a home garden
   publisher: University of Maryland Extension
   year: 2026
   kind: extension
   url: https://extension.umd.edu/resource/growing-potatoes-home-garden
+  archive: https://web.archive.org/web/20261209145825/https://extension.umd.edu/resource/growing-potatoes-home-garden
 - id: umd-sweet-corn
   title: Growing sweet corn in a home garden
   publisher: University of Maryland Extension
   year: 2026
   kind: extension
   url: https://extension.umd.edu/resource/growing-sweet-corn-home-garden
+  archive: https://web.archive.org/web/20260815153114/https://extension.umd.edu/resource/growing-sweet-corn-home-garden
 - id: usu-asparagus
   title: How to grow asparagus in your garden
   publisher: Utah State University Extension
@@ -522,35 +587,41 @@
   year: 2025
   kind: extension
   url: https://extension.oregonstate.edu/news/growing-asparagus-takes-patience-rewards-gardeners-years
+  archive: https://web.archive.org/web/20260413180658/https://extension.oregonstate.edu/news/growing-asparagus-takes-patience-rewards-gardeners-years
 - id: ncsu-asparagus
   title: Asparagus officinalis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/asparagus-officinalis/
+  archive: https://web.archive.org/web/20261027090819/https://plants.ces.ncsu.edu/plants/asparagus-officinalis/
 - id: umd-chives
   title: Chives
   publisher: University of Maryland Extension
   year: 2024
   kind: extension
   url: https://extension.umd.edu/resource/chives
+  archive: https://web.archive.org/web/20260815122118/https://www.extension.umd.edu/resource/chives
 - id: umd-dill
   title: Dill
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/dill
+  archive: https://web.archive.org/web/20260711140208/https://extension.umd.edu/resource/dill
 - id: umd-pumpkins
   title: Growing pumpkins in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-pumpkins-home-garden
+  archive: https://web.archive.org/web/20260813161246/https://extension.umd.edu/resource/growing-pumpkins-home-garden
 - id: umd-winter-squash
   title: Growing winter squash in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-winter-squash-home-garden
+  archive: https://web.archive.org/web/20260810071313/https://extension.umd.edu/resource/growing-winter-squash-home-garden
 - id: usu-celery
   title: How to grow celery in your garden
   publisher: Utah State University Extension
@@ -591,26 +662,31 @@
   publisher: Penn State University, PlantVillage
   kind: extension
   url: https://plantvillage.psu.edu/topics/celery/infos
+  archive: https://web.archive.org/web/20250108222303/https://plantvillage.psu.edu/topics/celery/infos
 - id: uf-celery
   title: Celery (Florida Fresh plant details)
   publisher: University of Florida IFAS Extension
   kind: extension
   url: https://floridafresh.ifas.ufl.edu/PlantDetails/Details/12
+  archive: https://web.archive.org/web/20260612045037/https://floridafresh.ifas.ufl.edu/PlantDetails/Details/12
 - id: uc-gn154
   title: Soil temperature conditions for vegetable seed germination (Garden Notes 154)
   publisher: University of California Cooperative Extension, Sacramento County
   kind: extension
   url: https://ucanr.edu/sites/ucmgplacer/files/345143.pdf
+  archive: https://web.archive.org/web/20241211002251/https://ucanr.edu/sites/ucmgplacer/files/345143.pdf
 - id: ncsu-chives
   title: Allium schoenoprasum (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/
+  archive: https://web.archive.org/web/20260721105803/https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/
 - id: illinois-winter-squash
   title: Winter squash (Home vegetable gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/gardening/winter-squash
+  archive: https://web.archive.org/web/20260722013146/https://extension.illinois.edu/gardening/winter-squash
 - id: msstate-pumpkins
   title: Growing pumpkins for the home garden (Publication 2905)
   publisher: Mississippi State University Extension Service
@@ -618,6 +694,7 @@
   year: 2025
   kind: extension
   url: https://extension.msstate.edu/sites/default/files/document/2025-12/P2905_web.pdf
+  archive: https://web.archive.org/web/20260217213838/https://extension.msstate.edu/sites/default/files/document/2025-12/P2905_web.pdf
 - id: tamu-swiss-chard
   title: Swiss chard (Commercial and specialty crop guides)
   publisher: Texas AgriLife Extension Service
@@ -630,34 +707,40 @@
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/sites/default/files/cool_season_vegetables_infosheet_mchenry_.pdf
+  archive: https://web.archive.org/web/20250810033458/https://extension.illinois.edu/sites/default/files/cool_season_vegetables_infosheet_mchenry_.pdf
 - id: cce-warren-fall-planting
   title: Fall planting for the vegetable garden
   publisher: Cornell Cooperative Extension of Warren County
   year: 2021
   kind: extension
   url: https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/fall-planting-for-the-vegetable-garden
+  archive: https://web.archive.org/web/20260712083226/https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/fall-planting-for-the-vegetable-garden
   note: Weeks before the first fall frost to sow or set out each crop.
 - id: osu-pnw548
   title: 'Growing your own: winter vegetable production for western Oregon and Washington (PNW 548)'
   publisher: Oregon State University Extension Service
   kind: extension
   url: https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW548.pdf
+  archive: https://web.archive.org/web/20260402185306/https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW548.pdf
 
 - id: umn-cucumbers
   title: Growing cucumbers in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-cucumbers
+  archive: https://web.archive.org/web/20260703131210/https://extension.umn.edu/vegetables/growing-cucumbers
 - id: umn-melons
   title: Growing melons in the home garden
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/fruit/growing-melons-home-garden
+  archive: https://web.archive.org/web/20260613190518/https://extension.umn.edu/fruit/growing-melons-home-garden
 - id: umn-summer-squash
   title: Growing summer squash and zucchini in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-summer-squash-and-zucchini
+  archive: https://web.archive.org/web/20260814150040/https://extension.umn.edu/vegetables/growing-summer-squash-and-zucchini
 - id: usu-cucumber
   title: How to grow cucumber in your garden
   publisher: Utah State University Extension
@@ -673,21 +756,25 @@
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/honeydew-and-other-melons-in-the-garden
+  archive: https://web.archive.org/web/20260716103030/https://extension.usu.edu/yardandgarden/research/honeydew-and-other-melons-in-the-garden
 - id: usu-watermelon
   title: How to grow watermelon in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden
+  archive: https://web.archive.org/web/20260515163236/https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden
 - id: umd-cucumbers
   title: Growing cucumbers in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/cucumbers
+  archive: https://web.archive.org/web/20220522205545/https://extension.umd.edu/resource/cucumbers
 - id: umd-melons
   title: Growing melons in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/melons
+  archive: https://web.archive.org/web/20210803072414/https://extension.umd.edu/resource/melons
 - id: umd-summer-squash
   title: Growing summer squash (zucchini) in a home garden
   publisher: University of Maryland Extension
@@ -698,57 +785,68 @@
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/gardening/summer-squash
+  archive: https://web.archive.org/web/20261129104028/https://extension.illinois.edu/gardening/summer-squash
 
 - id: umd-tomatoes
   title: Growing tomatoes in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/tomatoes
+  archive: https://web.archive.org/web/20220120041610/https://extension.umd.edu/resource/tomatoes
 - id: umd-peppers
   title: Growing peppers in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/peppers
+  archive: https://web.archive.org/web/20220701051012/https://extension.umd.edu/resource/peppers
 - id: umd-eggplant
   title: Growing eggplant in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/eggplant
+  archive: https://web.archive.org/web/20210804165639/https://extension.umd.edu/resource/eggplant
 - id: umn-tomatoes
   title: Growing tomatoes in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-tomatoes
+  archive: https://web.archive.org/web/20260521110202/https://extension.umn.edu/vegetables/growing-tomatoes
 - id: umn-peppers
   title: Growing peppers in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-peppers
+  archive: https://web.archive.org/web/20260606042619/https://extension.umn.edu/vegetables/growing-peppers
 - id: umn-eggplant
   title: Growing eggplant in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-eggplant
+  archive: https://web.archive.org/web/20260604120624/https://extension.umn.edu/vegetables/growing-eggplant
 - id: umn-tomatillos
   title: Growing tomatillos and ground cherries
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-tomatillos-and-ground-cherries
+  archive: https://web.archive.org/web/20260618070125/https://extension.umn.edu/vegetables/growing-tomatillos-and-ground-cherries
 - id: usu-tomatoes
   title: How to grow tomatoes in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden
+  archive: https://web.archive.org/web/20261117204607/https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden
 - id: usu-peppers
   title: How to grow peppers in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden
+  archive: https://web.archive.org/web/20261222070445/https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden
 - id: usu-eggplant
   title: How to grow eggplant in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden
+  archive: https://web.archive.org/web/20260515162613/https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden
 - id: usu-tomatillos
   title: How to grow tomatillos in your garden
   publisher: Utah State University Extension
@@ -760,134 +858,159 @@
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-broccoli-home-garden
+  archive: https://web.archive.org/web/20260807221300/https://extension.umd.edu/resource/growing-broccoli-home-garden
 - id: umd-cabbage
   title: Growing cabbage in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-cabbage-home-garden
+  archive: https://web.archive.org/web/20260818145528/https://extension.umd.edu/resource/growing-cabbage-home-garden
 - id: umd-cauliflower
   title: Growing cauliflower in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-cauliflower-home-garden
+  archive: https://web.archive.org/web/20260815162949/https://extension.umd.edu/resource/growing-cauliflower-home-garden
 - id: umd-brussels-sprouts
   title: Growing Brussels sprouts in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-brussels-sprouts-home-garden
+  archive: https://web.archive.org/web/20260904163823/https://extension.umd.edu/resource/growing-brussels-sprouts-home-garden
 - id: umd-leafy-greens
   title: Growing leafy greens in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-leafy-greens-home-garden
+  archive: https://web.archive.org/web/20260713030321/http://extension.umd.edu/resource/growing-leafy-greens-home-garden
   note: Collards, kale, mustard, turnips, and pac choi.
 - id: umn-broccoli
   title: Growing broccoli in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-broccoli
+  archive: https://web.archive.org/web/20260612175441/https://extension.umn.edu/vegetables/growing-broccoli
 - id: umn-cabbage
   title: Growing cabbage in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-cabbage
+  archive: https://web.archive.org/web/20251214020421/https://extension.umn.edu/vegetables/growing-cabbage
 - id: umn-cauliflower
   title: Growing cauliflower in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-cauliflower
+  archive: https://web.archive.org/web/20260814032220/https://extension.umn.edu/vegetables/growing-cauliflower
 - id: umn-brussels-sprouts
   title: Growing Brussels sprouts in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-brussels-sprouts
+  archive: https://web.archive.org/web/20251111053623/https://extension.umn.edu/vegetables/growing-brussels-sprouts
 - id: umn-collards-kale
   title: Growing collards and kale in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-collards-and-kale
+  archive: https://web.archive.org/web/20260124121726/https://extension.umn.edu/vegetables/growing-collards-and-kale
 - id: usu-broccoli
   title: How to grow broccoli in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden
+  archive: https://web.archive.org/web/20261104125108/https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden
 - id: usu-cabbage
   title: How to grow cabbage in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/cabbage-in-the-garden
+  archive: https://web.archive.org/web/20261104125108/https://extension.usu.edu/yardandgarden/research/cabbage-in-the-garden
 - id: usu-cauliflower
   title: How to grow cauliflower in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/cauliflower-in-the-garden
+  archive: https://web.archive.org/web/20261104125108/https://extension.usu.edu/yardandgarden/research/cauliflower-in-the-garden
 - id: usu-brussels-sprouts
   title: How to grow Brussels sprouts in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/brussel-sprouts-in-the-garden
+  archive: https://web.archive.org/web/20261027190427/https://extension.usu.edu/yardandgarden/research/brussel-sprouts-in-the-garden
 - id: usu-kale
   title: How to grow kale in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/kale-in-the-garden
+  archive: https://web.archive.org/web/20261111132706/https://extension.usu.edu/yardandgarden/research/kale-in-the-garden
 - id: umn-kohlrabi
   title: Growing kohlrabi in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-kohlrabi
+  archive: https://web.archive.org/web/20260611142013/https://extension.umn.edu/vegetables/growing-kohlrabi
 - id: umn-turnips-rutabagas
   title: Growing turnips and rutabagas in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-turnips-and-rutabagas
+  archive: https://web.archive.org/web/20251109213332/https://extension.umn.edu/vegetables/growing-turnips-and-rutabagas
 - id: umn-chinese-cabbage-bok-choy
   title: Growing Chinese cabbage and bok choy in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-chinese-cabbage-and-bok-choy
+  archive: https://web.archive.org/web/20260611164501/https://extension.umn.edu/vegetables/growing-chinese-cabbage-and-bok-choy
 - id: usu-kohlrabi
   title: How to grow kohlrabi in your garden
   publisher: Utah State University Extension
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/kohlrabi-in-the-garden
+  archive: https://web.archive.org/web/20261117204607/https://extension.usu.edu/yardandgarden/research/kohlrabi-in-the-garden
 - id: usu-mustard
   title: How to grow mustard in your garden
   publisher: Utah State University Extension
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden
+  archive: https://web.archive.org/web/20261117205003/https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden
 - id: usu-rutabagas-turnips
   title: How to grow rutabagas and turnips in your garden
   publisher: Utah State University Extension
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden
+  archive: https://web.archive.org/web/20261104125108/https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden
 - id: ncsu-kohlrabi
   title: Brassica oleracea (Kohlrabi Group) (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/brassica-oleracea-kohlrabi-group/
+  archive: https://web.archive.org/web/20260610040643/https://plants.ces.ncsu.edu/plants/brassica-oleracea-kohlrabi-group/
 - id: ncsu-mustard
   title: Brassica juncea (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/brassica-juncea/
+  archive: https://web.archive.org/web/20260707183534/https://plants.ces.ncsu.edu/plants/brassica-juncea/
 - id: ncsu-turnip
   title: Brassica rapa (Rapifera Group) (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/brassica-rapa-rapifera-group/
+  archive: https://web.archive.org/web/20260609185112/https://plants.ces.ncsu.edu/plants/brassica-rapa-rapifera-group/
 - id: ncsu-bok-choy
   title: Brassica rapa (Chinensis Group) (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/brassica-rapa-chinensis-group/
+  archive: https://web.archive.org/web/20260515010853/https://plants.ces.ncsu.edu/plants/brassica-rapa-chinensis-group/
 - id: tamu-kohlrabi
   title: Kohlrabi (vegetable crop guide)
   publisher: Texas AgriLife Extension Service
@@ -900,71 +1023,84 @@
   year: 2024
   kind: extension
   url: https://hgic.clemson.edu/factsheet/chinese-vegetables/
+  archive: https://web.archive.org/web/20260720163823/https://hgic.clemson.edu/factsheet/chinese-vegetables/
 - id: mu-chinese-cabbage
   title: Cool-loving Chinese cabbage grows well in Missouri autumns
   publisher: University of Missouri Extension
   authors: D. Trinklein
   kind: extension
   url: https://extension.missouri.edu/news/cool-loving-chinese-cabbage-grows-well-in-missouri-autumns
+  archive: https://web.archive.org/web/20250517165226/https://extension.missouri.edu/news/cool-loving-chinese-cabbage-grows-well-in-missouri-autumns
 - id: umd-beets
   title: Growing beets in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-beets-home-garden
+  archive: https://web.archive.org/web/20261104125109/https://extension.umd.edu/resource/growing-beets-home-garden
 - id: usu-beets
   title: How to grow beets in your garden
   publisher: Utah State University Extension
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/beets-in-the-garden
+  archive: https://web.archive.org/web/20261117204621/https://extension.usu.edu/yardandgarden/research/beets-in-the-garden
 - id: usu-parsnips
   title: How to grow parsnips in your garden
   publisher: Utah State University Extension
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden
+  archive: https://web.archive.org/web/20260615023310/https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden
 - id: isu-beets
   title: Growing beets in the home garden
   publisher: Iowa State University Extension and Outreach
   kind: extension
   url: https://yardandgarden.extension.iastate.edu/how-to/growing-beets-home-garden
+  archive: https://web.archive.org/web/20260613004013/https://yardandgarden.extension.iastate.edu/how-to/growing-beets-home-garden
 - id: sdsu-parsnips
   title: 'Parsnips: how to grow it'
   publisher: South Dakota State University Extension
   kind: extension
   url: https://extension.sdstate.edu/parsnips-how-grow-it
+  archive: https://web.archive.org/web/20260818121500/https://extension.sdstate.edu/parsnips-how-grow-it
 - id: ncsu-parsnip
   title: Pastinaca sativa (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/pastinaca-sativa/
+  archive: https://web.archive.org/web/20260923104538/https://plants.ces.ncsu.edu/plants/pastinaca-sativa/
 - id: ncsu-rutabaga
   title: Brassica napus (Napobrassica Group) (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/brassica-napus-napobrassica-group/
+  archive: https://web.archive.org/web/20261029090004/https://plants.ces.ncsu.edu/plants/brassica-napus-napobrassica-group/
 - id: illinois-turnip
   title: Turnip (Home vegetable gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/gardening/turnip
+  archive: https://web.archive.org/web/20260904142839/https://extension.illinois.edu/gardening/turnip
   note: Covers rutabagas too.
 - id: uaex-fsa6063
   title: 'Home gardening series: beets (FSA6063)'
   publisher: University of Arkansas Cooperative Extension Service
   kind: extension
   url: https://www.uaex.uada.edu/publications/pdf/FSA-6063.pdf
+  archive: https://web.archive.org/web/20260512190951/https://www.uaex.uada.edu/publications/PDF/FSA-6063.pdf
 - id: uaex-fsa6079
   title: 'Home gardening series: turnips-rutabagas (FSA6079)'
   publisher: University of Arkansas Cooperative Extension Service
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6079.pdf
+  archive: https://web.archive.org/web/20261117204547/https://www.uaex.uada.edu/publications/PDF/FSA-6079.pdf
 - id: uaex-fsa6092
   title: 'Home gardening series: parsnip (FSA6092)'
   publisher: University of Arkansas Cooperative Extension Service
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6092.pdf
+  archive: https://web.archive.org/web/20261104095423/https://www.uaex.uada.edu/publications/PDF/FSA-6092.pdf
 
 # Research
 - id: riesselman-2010
@@ -981,6 +1117,7 @@
   year: 2019
   kind: report
   url: https://projects.sare.org/project-reports/gs17-171/
+  archive: https://web.archive.org/web/20260519003607/https://projects.sare.org/project-reports/gs17-171/
 - id: doughty-2016
   title: 'Squash Bug (Hemiptera: Coreidae): Biology and Management in Cucurbitaceous Crops'
   publisher: Journal of Integrated Pest Management 7(1)
@@ -1024,6 +1161,7 @@
   year: 1998
   kind: report
   url: https://www.fao.org/4/x0490e/x0490e0b.htm
+  archive: https://web.archive.org/web/20261216153035/https://www.fao.org/4/x0490e/x0490e0b.htm
 
 - id: pereira-2021
   title: Standard single and basal crop coefficients for vegetable crops, an update of FAO56 crop water requirements approach
@@ -1048,18 +1186,21 @@
   publisher: Wikimedia Foundation
   kind: database
   url: https://www.wikidata.org/
+  archive: https://web.archive.org/web/20240916133105/https://www.wikidata.org/
   terms: CC0 1.0. The one source whose data we copy as is (scientific names and families); every other reference backs facts in our own words.
 - id: eppo-gd
   title: EPPO Global Database
   publisher: European and Mediterranean Plant Protection Organization (EPPO)
   kind: database
   url: https://gd.eppo.int/
+  archive: https://web.archive.org/web/20261215093202/https://gd.eppo.int/
   terms: Freely accessible; no licence published. Cited as EPPO (year) EPPO Global Database, with the date accessed. Facts only, in our own words.
 - id: ecfr-7-cfr-205
   title: 7 CFR Part 205, National Organic Program (205.206, 205.601, 205.602)
   publisher: U.S. Department of Agriculture, Electronic Code of Federal Regulations
   kind: regulation
   url: https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
+  archive: https://web.archive.org/web/20260906215859/https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
   terms: Public domain (U.S. government work).
 - id: usda-phzm
   title: 2023 USDA Plant Hardiness Zone Map
@@ -1067,6 +1208,7 @@
   year: 2023
   kind: database
   url: https://planthardiness.ars.usda.gov/
+  archive: https://web.archive.org/web/20261224053742/https://planthardiness.ars.usda.gov/
   terms: Public domain (U.S. government work).
 
 # Seed catalogs: variety facts only
@@ -1075,21 +1217,25 @@
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/carrot-merida
+  archive: https://web.archive.org/web/20260416141050/https://territorialseed.com/products/carrot-merida
 - id: territorial-radish-cherry-belle
   title: Cherry Belle radish
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/radish-cherry-belle
+  archive: https://web.archive.org/web/20260910172909/https://territorialseed.com/products/radish-cherry-belle
 - id: fedco-radish-cherry-belle
   title: Cherry Belle radish
   publisher: Fedco Seeds
   kind: catalog
   url: https://fedcoseeds.com/seeds/cherry-belle-radish-2214
+  archive: https://web.archive.org/web/20260720222015/https://fedcoseeds.com/seeds/cherry-belle-radish-2214
 - id: territorial-radish-french-breakfast
   title: French Breakfast radish
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/radish-french-breakfast
+  archive: https://web.archive.org/web/20260613154120/https://territorialseed.com/products/radish-french-breakfast
 - id: fedco-radish-misato-rose
   title: Misato Rose winter radish
   publisher: Fedco Seeds
@@ -1100,41 +1246,49 @@
   publisher: Renee's Garden
   kind: catalog
   url: https://reneesgarden.com/products/radish-organic-pink-beauty
+  archive: https://web.archive.org/web/20261011222714/https://www.reneesgarden.com/products/radish-organic-pink-beauty
 - id: territorial-radish-starburst
   title: Starburst radish
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/radish-starburst
+  archive: https://web.archive.org/web/20251006233208/https://territorialseed.com/products/radish-starburst
 - id: johnnys-pea-sugar-snap
   title: Sugar Snap pea
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/vegetables/peas/snap-peas/sugar-snap-pea-seed-558.html
+  archive: https://web.archive.org/web/20260721224146/https://www.johnnyseeds.com/vegetables/peas/snap-peas/sugar-snap-pea-seed-558.html
 - id: fedco-chard-bright-lights
   title: Bright Lights chard
   publisher: Fedco Seeds
   kind: catalog
   url: https://www.fedcoseeds.com/seeds?item=3036
+  archive: https://web.archive.org/web/20200919215554/https://www.fedcoseeds.com/seeds/?item=3036
 - id: territorial-bean-provider
   title: Provider bush bean
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/bean-provider
+  archive: https://web.archive.org/web/20260606074223/https://territorialseed.com/products/bean-provider
 - id: territorial-bean-kentucky-wonder
   title: Kentucky Wonder pole bean
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/bean-kentucky-wonder
+  archive: https://web.archive.org/web/20260520160245/https://territorialseed.com/products/bean-kentucky-wonder
 - id: territorial-corn-golden-bantam
   title: Golden Bantam sweet corn
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/corn-golden-bantam
+  archive: https://web.archive.org/web/20260517204419/https://territorialseed.com/products/corn-golden-bantam
 - id: johnnys-potato-yukon-gold
   title: Yukon Gold seed potatoes
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/vegetables/potatoes/yukon-gold-seed-potatoes-532.html
+  archive: https://web.archive.org/web/20260613095919/https://www.johnnyseeds.com/vegetables/potatoes/yukon-gold-seed-potatoes-532.html
 - id: baker-creek-celery-utah-tall
   title: Utah Tall celery
   publisher: Baker Creek Heirloom Seeds
@@ -1145,6 +1299,7 @@
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/herbs/dill/bouquet-dill-seed-920.html
+  archive: https://web.archive.org/web/20260612054113/https://www.johnnyseeds.com/herbs/dill/bouquet-dill-seed-920.html
 - id: baker-creek-pumpkin-connecticut-field
   title: Connecticut Field pumpkin
   publisher: Baker Creek Heirloom Seeds
@@ -1162,11 +1317,13 @@
   year: 2023
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/comfrey-in-the-garden
+  archive: https://web.archive.org/web/20261112080748/https://extension.usu.edu/yardandgarden/research/comfrey-in-the-garden
 - id: ncsu-comfrey
   title: Symphytum officinale (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/symphytum-officinale/
+  archive: https://web.archive.org/web/20260814205646/https://plants.ces.ncsu.edu/plants/symphytum-officinale/
 - id: umn-dividing-perennials
   title: How and when to divide perennials
   publisher: University of Minnesota Extension
@@ -1174,17 +1331,20 @@
   year: 2026
   kind: extension
   url: https://extension.umn.edu/planting-and-growing-guides/dividing-perennials
+  archive: https://web.archive.org/web/20260611155137/https://extension.umn.edu/planting-and-growing-guides/dividing-perennials
 - id: uw-nasturtium
   title: Nasturtium, Tropaeolum species (Yard & Garden)
   publisher: University of Wisconsin-Madison Extension
   year: 2026
   kind: extension
   url: https://hort.extension.wisc.edu/articles/nasturtium-tropaeolum-majus/
+  archive: https://web.archive.org/web/20261117204609/https://hort.extension.wisc.edu/articles/nasturtium-tropaeolum-majus/
 - id: ncsu-nasturtium
   title: Tropaeolum majus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/tropaeolum-majus/
+  archive: https://web.archive.org/web/20261126201704/https://plants.ces.ncsu.edu/plants/tropaeolum-majus/
 - id: isu-germination
   title: Germination requirements for annuals and vegetables
   publisher: Iowa State University Extension and Outreach
@@ -1192,6 +1352,7 @@
   year: 2023
   kind: extension
   url: https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables
+  archive: https://web.archive.org/web/20261117204640/https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables
 - id: uw-sweet-alyssum
   title: Sweet alyssum, Lobularia maritima (Yard & Garden)
   publisher: University of Wisconsin-Madison Extension
@@ -1199,6 +1360,7 @@
   year: 2026
   kind: extension
   url: https://hort.extension.wisc.edu/articles/sweet-alyssum-lobularia-maritima/
+  archive: https://web.archive.org/web/20261201061950/https://hort.extension.wisc.edu/articles/sweet-alyssum-lobularia-maritima/
 - id: clemson-sweet-alyssum
   title: Sweet alyssum
   publisher: Clemson Cooperative Extension, Home & Garden Information Center
@@ -1206,11 +1368,13 @@
   year: 2024
   kind: extension
   url: https://hgic.clemson.edu/sweet-alyssum/
+  archive: https://web.archive.org/web/20260811025932/https://hgic.clemson.edu/sweet-alyssum/
 - id: ncsu-sweet-alyssum
   title: Lobularia maritima (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/lobularia-maritima/
+  archive: https://web.archive.org/web/20260516171038/https://plants.ces.ncsu.edu/plants/lobularia-maritima/
 - id: tsu-beneficial-plants
   title: Plants that attract insect predators and parasitoids (ANR-E2-2020)
   publisher: Tennessee State University Cooperative Extension
@@ -1218,6 +1382,7 @@
   year: 2020
   kind: extension
   url: https://www.tnstate.edu/extension/documents/Plants%20that%20attract%20insect%20predators%20and%20parasitoids%20-Kaushalya%20Amarasekare.pdf
+  archive: https://web.archive.org/web/20251113051749/https://www.tnstate.edu/extension/documents/Plants%20that%20attract%20insect%20predators%20and%20parasitoids%20-Kaushalya%20Amarasekare.pdf
 - id: ucipm-bagrada-bug
   title: Bagrada bug (Pest Notes 74166)
   publisher: UC Statewide IPM Program
@@ -1225,6 +1390,7 @@
   year: 2014
   kind: extension
   url: https://ipm.ucanr.edu/PMG/PESTNOTES/pn74166.html
+  archive: https://web.archive.org/web/20250523011527/https://ipm.ucanr.edu/PMG/PESTNOTES/pn74166.html
 - id: umn-rhubarb
   title: Growing rhubarb in home gardens
   publisher: University of Minnesota Extension
@@ -1232,11 +1398,13 @@
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-rhubarb
+  archive: https://web.archive.org/web/20260613185138/https://extension.umn.edu/vegetables/growing-rhubarb
 - id: illinois-rhubarb
   title: Rhubarb
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/gardening/rhubarb
+  archive: https://web.archive.org/web/20260906093645/https://extension.illinois.edu/gardening/rhubarb
 - id: osu-rhubarb
   title: Grow your own rhubarb (EC 797)
   publisher: Oregon State University Extension Service
@@ -1244,6 +1412,7 @@
   year: 2021
   kind: extension
   url: https://extension.oregonstate.edu/catalog/pub/ec-797-grow-your-own-rhubarb
+  archive: https://web.archive.org/web/20250614051051/https://extension.oregonstate.edu/catalog/pub/ec-797-grow-your-own-rhubarb
 - id: usu-rhubarb
   title: How to grow rhubarb in your garden
   publisher: Utah State University Extension
@@ -1251,32 +1420,38 @@
   year: 2011
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/rhubarb-in-the-garden
+  archive: https://web.archive.org/web/20261117204607/https://extension.usu.edu/yardandgarden/research/rhubarb-in-the-garden
 - id: ncsu-rhubarb
   title: Rheum rhabarbarum (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/rheum-rhabarbarum/
+  archive: https://web.archive.org/web/20261019143551/https://plants.ces.ncsu.edu/plants/rheum-rhabarbarum/
 - id: ncsu-tansy
   title: Tanacetum vulgare (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/tanacetum-vulgare/
+  archive: https://web.archive.org/web/20260617005540/https://plants.ces.ncsu.edu/plants/tanacetum-vulgare/
 - id: wa-nwcb-tansy
   title: Common tansy (Tanacetum vulgare)
   publisher: Washington State Noxious Weed Control Board
   kind: extension
   url: https://www.nwcb.wa.gov/weeds/common-tansy
+  archive: https://web.archive.org/web/20260722132250/https://www.nwcb.wa.gov/weeds/common-tansy
 - id: mn-dnr-tansy
   title: Common tansy (Tanacetum vulgare)
   publisher: Minnesota Department of Natural Resources
   kind: extension
   url: https://www.dnr.state.mn.us/invasives/terrestrialplants/herbaceous/commontansy.html
+  archive: https://web.archive.org/web/20261001072137/https://www.dnr.state.mn.us/invasives/terrestrialplants/herbaceous/commontansy.html
 - id: cornell-fruit-guide
   title: Cornell guide to growing fruit at home
   publisher: Cornell Cooperative Extension
   year: 2003
   kind: extension
   url: https://ecommons.cornell.edu/server/api/core/bitstreams/7e177801-b193-4487-b604-a0b1b9f2e18a/content
+  archive: https://web.archive.org/web/20251206193940/https://ecommons.cornell.edu/server/api/core/bitstreams/7e177801-b193-4487-b604-a0b1b9f2e18a/content
 - id: lopez-urrea-2024
   title: Single and basal crop coefficients for temperate climate fruit trees, vines and shrubs with consideration of fraction of ground cover, height, and training system
   publisher: Irrigation Science 42:1099-1135
@@ -1290,6 +1465,7 @@
   publisher: University of New Hampshire Cooperative Extension
   kind: extension
   url: https://extension.unh.edu/resource/growing-fruits-growing-plums-cherries-and-apricots-nh-home-orchards-fact-sheet
+  archive: https://web.archive.org/web/20260819152335/https://extension.unh.edu/resource/growing-fruits-growing-plums-cherries-and-apricots-nh-home-orchards-fact-sheet
 - id: psu-stone-fruit
   title: Planting and growing stone fruit in home plantings
   publisher: Penn State Extension
@@ -1297,6 +1473,7 @@
   year: 2026
   kind: extension
   url: https://extension.psu.edu/planting-and-growing-stone-fruit-in-home-plantings
+  archive: https://web.archive.org/web/20260807120446/https://extension.psu.edu/planting-and-growing-stone-fruit-in-home-plantings
 - id: psu-cherries
   title: Cherries in the garden and the kitchen
   publisher: Penn State Extension
@@ -1304,6 +1481,7 @@
   year: 2024
   kind: extension
   url: https://extension.psu.edu/cherries-in-the-garden-and-the-kitchen
+  archive: https://web.archive.org/web/20260818085340/https://extension.psu.edu/cherries-in-the-garden-and-the-kitchen
 - id: illinois-cherries
   title: Cherries (Fruit trees for home gardens)
   publisher: University of Illinois Extension
@@ -1314,16 +1492,19 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/prunus-persica/
+  archive: https://web.archive.org/web/20261130103907/https://plants.ces.ncsu.edu/plants/prunus-persica/
 - id: ncsu-sweet-cherry
   title: Prunus avium (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/prunus-avium/
+  archive: https://web.archive.org/web/20260713150537/https://plants.ces.ncsu.edu/plants/prunus-avium/
 - id: ncsu-sour-cherry
   title: Prunus cerasus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/prunus-cerasus/
+  archive: https://web.archive.org/web/20260414161357/https://plants.ces.ncsu.edu/plants/prunus-cerasus/
 - id: umd-stone-fruit
   title: Growing stone fruits in a home garden - cherries, peaches, plums
   publisher: University of Maryland Extension
@@ -1331,6 +1512,7 @@
   year: 2024
   kind: extension
   url: https://extension.umd.edu/resource/growing-stone-fruits-home-garden/
+  archive: https://web.archive.org/web/20240521212156/https://extension.umd.edu/resource/growing-stone-fruits-home-garden
 - id: usu-peach
   title: How to grow peaches in your garden
   publisher: Utah State University Extension
@@ -1338,6 +1520,7 @@
   year: 2016
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/peaches-in-the-garden
+  archive: https://web.archive.org/web/20260713155047/https://extension.usu.edu/yardandgarden/research/peaches-in-the-garden
 - id: uky-ho82
   title: Rootstocks for Kentucky fruit trees (HO-82)
   publisher: University of Kentucky Cooperative Extension Service
@@ -1345,6 +1528,7 @@
   year: 2019
   kind: extension
   url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO82.pdf
+  archive: https://web.archive.org/web/20250313062100/https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO82.pdf
 - id: aces-anr-0053-g
   title: 'Fruit culture in Alabama: recommended rootstocks (ANR-0053-G)'
   publisher: Alabama Cooperative Extension System
@@ -1358,6 +1542,7 @@
   year: 2022
   kind: extension
   url: https://www.aces.edu/blog/topics/crop-production/assessment-of-disease-resistant-size-controlling-mp-29-rootstock-for-sustainable-peach-production-in-alabama/
+  archive: https://web.archive.org/web/20260317154501/https://www.aces.edu/blog/topics/crop-production/assessment-of-disease-resistant-size-controlling-mp-29-rootstock-for-sustainable-peach-production-in-alabama/
 - id: osu-pnw619
   title: Sweet cherry rootstocks for the Pacific Northwest (PNW 619)
   publisher: Oregon State University Extension Service
@@ -1365,6 +1550,7 @@
   year: 2021
   kind: extension
   url: https://extension.oregonstate.edu/catalog/pub/pnw-619-sweet-cherry-rootstocks-pacific-northwest
+  archive: https://web.archive.org/web/20250611065024/https://extension.oregonstate.edu/catalog/pub/pnw-619-sweet-cherry-rootstocks-pacific-northwest
 - id: usu-almond
   title: How to grow almonds in your garden
   publisher: Utah State University Extension
@@ -1372,16 +1558,19 @@
   year: 2017
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/almonds-in-the-home-garden
+  archive: https://web.archive.org/web/20261122230502/https://extension.usu.edu/yardandgarden/research/almonds-in-the-home-garden
 - id: usu-tree-browser-almond
   title: Almond (Tree Browser)
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/treebrowser/catalog/almond
+  archive: https://web.archive.org/web/20251105082914/https://extension.usu.edu/treebrowser/catalog/almond
 - id: ucipm-almond-site
   title: 'Almonds and walnuts: site selection (Home and Landscape)'
   publisher: UC Statewide IPM Program
   kind: extension
   url: https://ipm.ucanr.edu/PMG/GARDEN/FRUIT/CULTURAL/almondsite.html
+  archive: https://web.archive.org/web/20220915222813/http://ipm.ucanr.edu/PMG/GARDEN/FRUIT/CULTURAL/almondsite.html
 - id: abc-salinity-guide
   title: Salinity management guide for almond growers
   publisher: Almond Board of California and UC Agriculture and Natural Resources
@@ -1389,12 +1578,14 @@
   year: 2023
   kind: extension
   url: https://www.almonds.com/sites/default/files/2023-06/Salinity%20Management%20Guide%20for%20Almond%20Growers.pdf
+  archive: https://web.archive.org/web/20230925103812/https://www.almonds.com/sites/default/files/2023-06/Salinity%20Management%20Guide%20for%20Almond%20Growers.pdf
 - id: duncan-almond-spacing
   title: Choosing the correct tree spacing for your almond orchard
   publisher: University of California Cooperative Extension, Stanislaus County
   authors: R. Duncan
   kind: extension
   url: https://ucanr.edu/sites/CEStanislausCo/files/399027.pdf
+  archive: https://web.archive.org/web/20240807052107/https://ucanr.edu/sites/CEStanislausCo/files/399027.pdf
 - id: usu-apricot
   title: How to grow apricots in your home garden
   publisher: Utah State University Extension
@@ -1402,6 +1593,7 @@
   year: 2015
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/apricots-in-the-home-garden
+  archive: https://web.archive.org/web/20260710135839/https://extension.usu.edu/yardandgarden/research/apricots-in-the-home-garden
 - id: usu-plum
   title: How to grow plums in your home garden
   publisher: Utah State University Extension
@@ -1409,52 +1601,62 @@
   year: 2015
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/plums-in-the-home-garden
+  archive: https://web.archive.org/web/20260515164011/https://extension.usu.edu/yardandgarden/research/plums-in-the-home-garden
 - id: ncsu-apricot
   title: Prunus armeniaca (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/prunus-armeniaca/
+  archive: https://web.archive.org/web/20261215140324/https://plants.ces.ncsu.edu/plants/prunus-armeniaca/
 - id: ncsu-plum
   title: Prunus domestica (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/prunus-domestica/
+  archive: https://web.archive.org/web/20260713153550/https://plants.ces.ncsu.edu/plants/prunus-domestica/
 - id: ncsu-apple
   title: Malus domestica (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/malus-domestica/
+  archive: https://web.archive.org/web/20261206210950/https://plants.ces.ncsu.edu/plants/malus-domestica/
 - id: ncsu-black-raspberry
   title: Rubus occidentalis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/rubus-occidentalis/
+  archive: https://web.archive.org/web/20260929151017/https://plants.ces.ncsu.edu/plants/rubus-occidentalis/
 - id: osu-ec1303
   title: Growing blackberries in your home garden (EC 1303)
   publisher: Oregon State University Extension Service
   authors: B. Strik, E. Dixon, A. J. Detweiler, N. Sanchez
   kind: extension
   url: https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC1303.pdf
+  archive: https://web.archive.org/web/20230314101512/https://extension.oregonstate.edu/sites/default/files/catalog/auto/EC1303.pdf
 - id: ncsu-chinese-chestnut
   title: Castanea mollissima (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/castanea-mollissima/
+  archive: https://web.archive.org/web/20260731111926/https://plants.ces.ncsu.edu/plants/castanea-mollissima/
 - id: ncsu-english-walnut
   title: Juglans regia (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/juglans-regia/
+  archive: https://web.archive.org/web/20261104012742/https://plants.ces.ncsu.edu/plants/juglans-regia/
 - id: ncsu-black-walnut
   title: Juglans nigra (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/juglans-nigra/
+  archive: https://web.archive.org/web/20261129004701/https://plants.ces.ncsu.edu/plants/juglans-nigra/
 - id: ncsu-pecan
   title: Carya illinoinensis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/carya-illinoinensis/
+  archive: https://web.archive.org/web/20261221190651/https://plants.ces.ncsu.edu/plants/carya-illinoinensis/
 - id: mu-af1007
   title: Growing Chinese chestnuts in Missouri (AF1007)
   publisher: University of Missouri Center for Agroforestry
@@ -1462,11 +1664,13 @@
   year: 2022
   kind: extension
   url: https://extension.missouri.edu/publications/af1007
+  archive: https://web.archive.org/web/20260721230555/https://extension.missouri.edu/publications/af1007
 - id: usu-walnut
   title: Walnuts in the home orchard
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/walnuts-in-the-home-orchard
+  archive: https://web.archive.org/web/20261118094717/https://extension.usu.edu/yardandgarden/research/walnuts-in-the-home-orchard
 - id: aces-pecan
   title: Pecan management
   publisher: Alabama Cooperative Extension System
@@ -1474,22 +1678,26 @@
   year: 2024
   kind: extension
   url: https://www.aces.edu/blog/topics/crop-production/pecan-management/
+  archive: https://web.archive.org/web/20260410122652/https://www.aces.edu/blog/topics/crop-production/pecan-management/
 - id: nmsu-h659
   title: Pecan cultivars for New Mexico (Guide H-659)
   publisher: New Mexico State University Cooperative Extension Service
   authors: R. Heerema
   kind: extension
   url: https://pubs.nmsu.edu/_h/H659.pdf
+  archive: https://web.archive.org/web/20241003192046/https://pubs.nmsu.edu/_h/H659.pdf
 - id: ncsu-pear
   title: Pyrus communis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/pyrus-communis/
+  archive: https://web.archive.org/web/20260721103222/https://plants.ces.ncsu.edu/plants/pyrus-communis/
 - id: ncsu-asian-pear
   title: Pyrus pyrifolia (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/pyrus-pyrifolia/
+  archive: https://web.archive.org/web/20260819165404/https://plants.ces.ncsu.edu/plants/pyrus-pyrifolia/
 - id: usu-tree-browser-apple
   title: Apple (Tree Browser)
   publisher: Utah State University Extension
@@ -1507,12 +1715,14 @@
   year: 2012
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/apple-production-and-variety-recommendations-for-the-utah-home-garden
+  archive: https://web.archive.org/web/20261203082921/https://extension.usu.edu/yardandgarden/research/apple-production-and-variety-recommendations-for-the-utah-home-garden
 - id: umn-apple
   title: Growing apples in the home garden
   publisher: University of Minnesota Extension
   authors: M. Schuh, M. Wimmer, E. E. Hoover, E. S. Tepe, A. Klodd, D. Foulk
   kind: extension
   url: https://extension.umn.edu/fruit/growing-apples
+  archive: https://web.archive.org/web/20260211123628/https://extension.umn.edu/fruit/growing-apples
 - id: umn-pear
   title: Growing pears in the home garden
   publisher: University of Minnesota Extension
@@ -1525,6 +1735,7 @@
   authors: T. R. Roper
   kind: extension
   url: https://barron.extension.wisc.edu/files/2023/02/Rootstocks-fro-Fruit-Trees-in-Wisconsin.pdf
+  archive: https://web.archive.org/web/20260520160329/https://barron.extension.wisc.edu/files/2023/02/Rootstocks-fro-Fruit-Trees-in-Wisconsin.pdf
 - id: okstate-hla6257
   title: Growing and producing pears in Oklahoma (HLA-6257)
   publisher: Oklahoma Cooperative Extension Service
@@ -1538,52 +1749,62 @@
   year: 1989
   kind: extension
   url: https://ucanr.edu/program/uc-small-farms-network/asian-pears
+  archive: https://web.archive.org/web/20260607143604/https://ucanr.edu/program/uc-small-farms-network/asian-pears
 - id: rhs-quince
   title: How to grow quinces
   publisher: Royal Horticultural Society
   kind: extension
   url: https://www.rhs.org.uk/fruit/quince/grow-your-own
+  archive: https://web.archive.org/web/20261027021635/https://www.rhs.org.uk/fruit/quince/grow-your-own
 - id: ncsu-mulberry
   title: Morus alba (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/morus-alba/
+  archive: https://web.archive.org/web/20260713060054/https://plants.ces.ncsu.edu/plants/morus-alba/
 - id: usu-tree-browser-mulberry
   title: Mulberry, White (Tree Browser)
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/treebrowser/catalog/mulberry-white
+  archive: https://web.archive.org/web/20250820193614/https://extension.usu.edu/treebrowser/catalog/mulberry-white
 - id: wisc-uncommon-mulberry
   title: Mulberry (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/mulberry/
+  archive: https://web.archive.org/web/20261017214509/https://uncommonfruit.cias.wisc.edu/mulberry/
 - id: uog-mulberry
   title: Mulberry (draft)
   publisher: University of Guam Cooperative Extension & Outreach
   kind: extension
   url: https://projects.sare.org/wp-content/uploads/Mulberry-Publication.pdf
+  archive: https://web.archive.org/web/20240514080657/https://projects.sare.org/wp-content/uploads/Mulberry-Publication.pdf
 - id: rhs-mulberry
   title: How to grow mulberries
   publisher: Royal Horticultural Society
   kind: extension
   url: https://www.rhs.org.uk/fruit/mulberries/grow-your-own
+  archive: https://web.archive.org/web/20260726210218/https://www.rhs.org.uk/fruit/mulberries/grow-your-own
 - id: ncsu-pawpaw
   title: Asimina triloba (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/asimina-triloba/
+  archive: https://web.archive.org/web/20261119131341/https://plants.ces.ncsu.edu/plants/asimina-triloba/
 - id: aces-anr-3095
   title: Pawpaw production guide (ANR-3095)
   publisher: Alabama Cooperative Extension System
   kind: extension
   url: https://www.aces.edu/blog/topics/crop-production/pawpaw-production-guide/
+  archive: https://web.archive.org/web/20250822152651/https://www.aces.edu/blog/topics/crop-production/pawpaw-production-guide/
 - id: uga-pawpaw
   title: 'Did you know you can grow: Pawpaw'
   publisher: University of Georgia CAES Field Report
   authors: M. Reavis
   kind: extension
   url: https://fieldreport.caes.uga.edu/features/did-you-know-you-can-grow-pawpaw/
+  archive: https://web.archive.org/web/20260718023253/https://fieldreport.caes.uga.edu/features/did-you-know-you-can-grow-pawpaw/
 - id: purdue-ho220
   title: Growing pawpaws (HO-220)
   publisher: Purdue University Cooperative Extension Service
@@ -1596,6 +1817,7 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/diospyros-virginiana/
+  archive: https://web.archive.org/web/20261012154934/https://plants.ces.ncsu.edu/plants/diospyros-virginiana/
 - id: purdue-ho108
   title: Persimmons (HO-108)
   publisher: Purdue University Cooperative Extension Service
@@ -1606,6 +1828,7 @@
   publisher: University of Tennessee Extension
   kind: extension
   url: https://uthort.tennessee.edu/wp-content/uploads/sites/228/2025/03/D234D-Persimmon.pdf
+  archive: https://web.archive.org/web/20250325000614/https://uthort.tennessee.edu/wp-content/uploads/sites/228/2025/03/D234D-Persimmon.pdf
 - id: uga-c784
   title: Home garden persimmons (Circular 784)
   publisher: University of Georgia Cooperative Extension
@@ -1613,12 +1836,14 @@
   year: 2022
   kind: extension
   url: https://fieldreport.caes.uga.edu/publications/C784/home-garden-persimmons/
+  archive: https://web.archive.org/web/20261018174540/https://fieldreport.caes.uga.edu/publications/C784/home-garden-persimmons/
 - id: illinois-persimmon
   title: 'Diversify your orchard: grow persimmons for a holiday season harvest'
   publisher: University of Illinois Extension
   year: 2023
   kind: extension
   url: https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2023-12-15-diversify-your-orchard-grow-persimmons-holiday-season
+  archive: https://web.archive.org/web/20260807113711/https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2023-12-15-diversify-your-orchard-grow-persimmons-holiday-season
 - id: umhdi-choosing-plants
   title: 'Hazelnuts 101, fact sheet 1: choosing hazelnut plants'
   publisher: Upper Midwest Hazelnut Development Initiative (University of Wisconsin, University of Minnesota)
@@ -1626,11 +1851,13 @@
   year: 2020
   kind: extension
   url: https://cropsandsoils.extension.wisc.edu/files/2023/07/fact_sheet_series_1_choosing_plants_jan_2020.pdf
+  archive: https://web.archive.org/web/20240926022245/https://cropsandsoils.extension.wisc.edu/files/2023/07/fact_sheet_series_1_choosing_plants_jan_2020.pdf
 - id: umhdi-establishment
   title: 'Hazelnuts 101, fact sheet 2: establishing hazelnut plants'
   publisher: Upper Midwest Hazelnut Development Initiative (University of Wisconsin, University of Minnesota)
   kind: extension
   url: https://cropsandsoils.extension.wisc.edu/files/2023/07/fact_sheet_series_2_establishment_final_jan_22.pdf
+  archive: https://web.archive.org/web/20240926022253/https://cropsandsoils.extension.wisc.edu/files/2023/07/fact_sheet_series_2_establishment_final_jan_22.pdf
 - id: umhdi-selections
   title: Upper Midwest Hazelnut Development Initiative 1st generation selections
   publisher: Upper Midwest Hazelnut Development Initiative
@@ -1644,16 +1871,19 @@
   year: 2015
   kind: extension
   url: https://projects.sare.org/wp-content/uploads/996763hazel-production-guide-v-3-jan-2015-final.pdf
+  archive: https://web.archive.org/web/20240622065418/https://projects.sare.org/wp-content/uploads/996763hazel-production-guide-v-3-jan-2015-final.pdf
 - id: usfs-hybrid-hazelnuts
   title: 'Hybrid hazelnuts: an agroforestry opportunity'
   publisher: USDA National Agroforestry Center
   kind: extension
   url: https://www.fs.usda.gov/nac/assets/documents/morepublications/sfp4_HybridHazelnuts.pdf
+  archive: https://web.archive.org/web/20260521093109/https://www.fs.usda.gov/nac/assets/documents/morepublications/sfp4_HybridHazelnuts.pdf
 - id: ncsu-hazelnut
   title: Corylus americana (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/corylus-americana/
+  archive: https://web.archive.org/web/20261012100046/https://plants.ces.ncsu.edu/plants/corylus-americana/
 - id: pereira-2024
   title: Single and basal crop coefficients for estimation of water use of tree and vine woody crops with consideration of fraction of ground cover, height, and training system for Mediterranean and warm temperate fruit and leaf crops
   publisher: Irrigation Science 42:1019-1058
@@ -1675,37 +1905,44 @@
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/fruit/growing-blueberries-home-garden
+  archive: https://web.archive.org/web/20260626140740/https://extension.umn.edu/fruit/growing-blueberries-home-garden
 - id: umn-raspberry
   title: Growing raspberries in the home garden
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/fruit/growing-raspberries-home-garden
+  archive: https://web.archive.org/web/20260513160707/https://extension.umn.edu/fruit/growing-raspberries-home-garden
 - id: umn-strawberry
   title: Growing strawberries in the home garden
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/fruit/growing-strawberries-home-garden
+  archive: https://web.archive.org/web/20260513161332/https://extension.umn.edu/fruit/growing-strawberries-home-garden
 - id: ncsu-strawberry
   title: Fragaria × ananassa (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/
+  archive: https://web.archive.org/web/20260716141351/https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/
 - id: illinois-blackberry
   title: Growing blackberries (Small fruits for home gardens)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/small-fruits/growing-blackberries
+  archive: https://web.archive.org/web/20260817231438/https://extension.illinois.edu/small-fruits/growing-blackberries
 - id: umd-blackberry
   title: 'Start growing thornless blackberries: how to prepare and select cultivars for the Mid-Atlantic (FS-2023-0660)'
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/start-growing-thornless-blackberries-how-prepare-and-select-cultivars-mid-atlantic-fs-2023-0660
+  archive: https://web.archive.org/web/20260817044406/https://extension.umd.edu/resource/start-growing-thornless-blackberries-how-prepare-and-select-cultivars-mid-atlantic-fs-2023-0660
 - id: wisc-uncommon-blackberry
   title: Blackberry (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/blackberry/
+  archive: https://web.archive.org/web/20261019002233/https://uncommonfruit.cias.wisc.edu/blackberry/
 - id: usu-blackberry-cultivars
   title: Selecting blackberry cultivars for Utah
   publisher: Utah State University Extension
@@ -1716,6 +1953,7 @@
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/red-currants-in-the-garden
+  archive: https://web.archive.org/web/20260713153916/https://extension.usu.edu/yardandgarden/research/red-currants-in-the-garden
 - id: usu-gooseberry
   title: Gooseberries in the garden
   publisher: Utah State University Extension
@@ -1726,6 +1964,7 @@
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-currants-and-gooseberries-in-the-home-garden
+  archive: https://web.archive.org/web/20261017211249/https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-currants-and-gooseberries-in-the-home-garden
 - id: umn-edible-fruits-nuts
   title: Growing edible fruits and nuts
   publisher: University of Minnesota Extension
@@ -1733,27 +1972,32 @@
   year: 2021
   kind: extension
   url: https://extension.umn.edu/agriculture/farm-operations-and-systems/agroforestry/growing-edible-fruits-and-nuts
+  archive: https://web.archive.org/web/20260905085400/https://extension.umn.edu/agriculture/farm-operations-and-systems/agroforestry/growing-edible-fruits-and-nuts
 - id: savanna-black-currant
   title: Black currant grower's guide for the Midwestern US
   publisher: Savanna Institute, published by University of Wisconsin-Madison Division of Extension
   year: 2023
   kind: extension
   url: https://cropsandsoils.extension.wisc.edu/files/2023/07/2023-SI-BlackCurrant-GrowersGuide_ENGLISH_web.pdf
+  archive: https://web.archive.org/web/20250322091804/https://cropsandsoils.extension.wisc.edu/files/2023/07/2023-SI-BlackCurrant-GrowersGuide_ENGLISH_web.pdf
 - id: wisc-uncommon-black-currant
   title: European black currant (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/european-black-currant/
+  archive: https://web.archive.org/web/20260816034341/https://uncommonfruit.cias.wisc.edu/european-black-currant/
 - id: wisc-uncommon-jostaberry
   title: Jostaberry (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/jostaberry/
+  archive: https://web.archive.org/web/20260717135523/https://uncommonfruit.cias.wisc.edu/jostaberry/
 - id: csu-currants
   title: Currants, gooseberries, and jostaberries
   publisher: Colorado State University Extension
   kind: extension
   url: https://extension.colostate.edu/resource/currants-gooseberries-and-jostaberries/
+  archive: https://web.archive.org/web/20261102191428/https://extension.colostate.edu/resource/currants-gooseberries-and-jostaberries/
 - id: osu-pnw583
   title: Lingonberry production guide for the Pacific Northwest (PNW 583)
   publisher: Oregon State University Extension Service
@@ -1766,42 +2010,50 @@
   year: 2012
   kind: extension
   url: https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/lingonberry-attractive-landscape-plant-unique-small-fruit
+  archive: https://web.archive.org/web/20260113045846/https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/lingonberry-attractive-landscape-plant-unique-small-fruit
 - id: usu-goji
   title: Goji in the garden
   publisher: Utah State University Extension
   year: 2015
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/goji-in-the-garden
+  archive: https://web.archive.org/web/20260906054855/https://extension.usu.edu/yardandgarden/research/goji-in-the-garden
 - id: wisc-uncommon-red-currant
   title: The red currant group (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/the-red-currant-group/
+  archive: https://web.archive.org/web/20260816032926/https://uncommonfruit.cias.wisc.edu/the-red-currant-group/
 - id: wisc-uncommon-gooseberry
   title: Gooseberry (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/gooseberry/
+  archive: https://web.archive.org/web/20260610154346/https://uncommonfruit.cias.wisc.edu/gooseberry/
 - id: usu-elderberry
   title: Elderberry in the garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/elderberry-in-the-garden
+  archive: https://web.archive.org/web/20261103223617/https://extension.usu.edu/yardandgarden/research/elderberry-in-the-garden
 - id: wisc-uncommon-elderberry
   title: American elderberry (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/american-elderberry/
+  archive: https://web.archive.org/web/20260816045111/https://uncommonfruit.cias.wisc.edu/american-elderberry/
 - id: umn-black-chokeberry
   title: Black chokeberry
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/trees-and-shrubs/black-chokeberry
+  archive: https://web.archive.org/web/20260810014314/https://extension.umn.edu/trees-and-shrubs/black-chokeberry
 - id: osu-aronia
   title: Aronia berry production (ANR-0157)
   publisher: The Ohio State University Extension
   kind: extension
   url: https://ohioline.osu.edu/factsheet/anr-0157
+  archive: https://web.archive.org/web/20260815003822/https://ohioline.osu.edu/factsheet/anr-0157
 - id: umaine-aronia
   title: Culture of aronia for fruit production
   publisher: University of Maine Cooperative Extension
@@ -1812,32 +2064,38 @@
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/aronia-black-chokeberry/
+  archive: https://web.archive.org/web/20260717145952/https://uncommonfruit.cias.wisc.edu/aronia-black-chokeberry/
 - id: usu-serviceberry
   title: How to grow serviceberries in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/serviceberry-in-the-garden
+  archive: https://web.archive.org/web/20260307235729/https://extension.usu.edu/yardandgarden/research/serviceberry-in-the-garden
 - id: ncsu-amelanchier-alnifolia
   title: Amelanchier alnifolia (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/
+  archive: https://web.archive.org/web/20260717112919/https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/
 - id: wisc-uncommon-saskatoon
   title: Saskatoon (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/saskatoon/
+  archive: https://web.archive.org/web/20260610150907/https://uncommonfruit.cias.wisc.edu/saskatoon/
 - id: usask-saskatoon
   title: Saskatoon (Gardenline fruit pages)
   publisher: University of Saskatchewan, Gardening at USask
   kind: extension
   url: https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/fruit/saskatoon.php
+  archive: https://web.archive.org/web/20261102003315/https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/fruit/saskatoon.php
 - id: cornell-small-farms-juneberry
   title: "Juneberries: they go where blueberries can't"
   publisher: Cornell Small Farms Program
   year: 2011
   kind: extension
   url: https://smallfarms.cornell.edu/2011/10/juneberries-they-go-where-blueberries-cant/
+  archive: https://web.archive.org/web/20260503021759/https://smallfarms.cornell.edu/2011/10/juneberries-they-go-where-blueberries-cant/
 - id: usu-haskap
   title: Haskap in the garden
   publisher: Utah State University Extension
@@ -1845,67 +2103,80 @@
   year: 2015
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/haskap-in-the-garden.pdf
+  archive: https://web.archive.org/web/20260417145020/https://extension.usu.edu/yardandgarden/research/haskap-in-the-garden.pdf
 - id: usask-growing-haskap
   title: Growing haskap in Canada
   publisher: University of Saskatchewan, Department of Plant Sciences
   authors: B. Bors
   kind: extension
   url: https://cropsandsoils.extension.wisc.edu/files/2023/08/Growing-Haskap-in-Canada.pdf
+  archive: https://web.archive.org/web/20260905114853/https://cropsandsoils.extension.wisc.edu/files/2023/08/Growing-Haskap-in-Canada.pdf
 - id: wisc-uncommon-honeyberry
   title: Honeyberry (Uncommon Fruits)
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/honeyberry/
+  archive: https://web.archive.org/web/20250918052036/https://uncommonfruit.cias.wisc.edu/honeyberry/
 - id: umn-grapes
   title: Growing grapes in the home garden
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/fruit/growing-grapes-home-garden
+  archive: https://web.archive.org/web/20260623115453/https://extension.umn.edu/fruit/growing-grapes-home-garden
 - id: ncsu-vitis-vinifera
   title: Vitis vinifera (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/vitis-vinifera/
+  archive: https://web.archive.org/web/20261203225701/https://plants.ces.ncsu.edu/plants/vitis-vinifera/
 - id: psu-hardy-kiwi
   title: Hardy kiwi in the home fruit planting
   publisher: Penn State Extension
   kind: extension
   url: https://extension.psu.edu/hardy-kiwi-in-the-home-fruit-planting
+  archive: https://web.archive.org/web/20260713185733/https://extension.psu.edu/hardy-kiwi-in-the-home-fruit-planting
 - id: osu-em9322-kiwifruit
   title: Growing kiwifruit in your home garden (EM 9322)
   publisher: Oregon State University Extension Service
   kind: extension
   url: https://extension.oregonstate.edu/catalog/em-9322-growing-kiwifruit-your-home-garden
+  archive: https://web.archive.org/web/20260420133132/https://extension.oregonstate.edu/catalog/em-9322-growing-kiwifruit-your-home-garden
 - id: ncsu-actinidia-arguta
   title: Actinidia arguta (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/actinidia-arguta/
+  archive: https://web.archive.org/web/20261126025342/https://plants.ces.ncsu.edu/plants/actinidia-arguta/
 - id: ncsu-fig-culture
   title: Fig culture in North Carolina
   publisher: NC State Extension
   kind: extension
   url: https://content.ces.ncsu.edu/fig-culture-in-north-carolina
+  archive: https://web.archive.org/web/20260512031832/https://content.ces.ncsu.edu/fig-culture-in-north-carolina
 - id: uga-c945-figs
   title: Home garden figs (Circular 945)
   publisher: University of Georgia Cooperative Extension
   kind: extension
   url: https://extension.uga.edu/publications/detail.html?number=C945
+  archive: https://web.archive.org/web/20250327074703/https://extension.uga.edu/publications/detail.html?number=C945
 - id: ncsu-ficus-carica
   title: Ficus carica (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/ficus-carica/
+  archive: https://web.archive.org/web/20261206210948/https://plants.ces.ncsu.edu/plants/ficus-carica/
 - id: umd-figs
   title: Growing figs in Maryland
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/growing-figs-maryland
+  archive: https://web.archive.org/web/20261223094754/https://extension.umd.edu/resource/growing-figs-maryland
 - id: psu-figs
   title: Figs in the home garden
   publisher: Penn State Extension
   kind: extension
   url: https://extension.psu.edu/figs-in-the-home-garden
+  archive: https://web.archive.org/web/20260807112027/https://extension.psu.edu/figs-in-the-home-garden
 - id: baker-creek-watermelon-sugar-baby
   title: Sugar Baby watermelon
   publisher: Baker Creek Heirloom Seeds
@@ -1916,11 +2187,13 @@
   publisher: Baker Creek Heirloom Seeds
   kind: catalog
   url: https://www.rareseeds.com/products/squash-summer-zucchini-black-beauty
+  archive: https://web.archive.org/web/20261125215136/https://www.rareseeds.com/products/squash-summer-zucchini-black-beauty
 - id: botanical-interests-melon-hales-best-jumbo
   title: "Hale's Best Jumbo muskmelon"
   publisher: Botanical Interests
   kind: catalog
   url: https://www.botanicalinterests.com/product/Hale-s-Best-Jumbo-Muskmelon-Cantaloupe-Melon-Seeds
+  archive: https://web.archive.org/web/20230329002122/https://www.botanicalinterests.com/product/Hale-s-Best-Jumbo-Muskmelon-Cantaloupe-Melon-Seeds
 - id: baker-creek-pepper-california-wonder
   title: California Wonder sweet pepper
   publisher: Baker Creek Heirloom Seeds
@@ -1946,18 +2219,21 @@
   publisher: Fedco Seeds
   kind: catalog
   url: https://fedcoseeds.com/seeds/kale-and-collards
+  archive: https://web.archive.org/web/20251114135933/https://fedcoseeds.com/seeds/kale-and-collards
 - id: umd-onions
   title: Growing onions in a home garden
   publisher: University of Maryland Extension
   year: 2026
   kind: extension
   url: https://extension.umd.edu/resource/growing-onions-home-garden
+  archive: https://web.archive.org/web/20260519034109/http://extension.umd.edu/resource/growing-onions-home-garden
 - id: umd-garlic
   title: Growing garlic in a home garden
   publisher: University of Maryland Extension
   year: 2023
   kind: extension
   url: https://extension.umd.edu/resource/growing-garlic-home-garden
+  archive: https://web.archive.org/web/20261023000406/https://extension.umd.edu/resource/growing-garlic-home-garden
 - id: umn-onions
   title: Growing onions in home gardens
   publisher: University of Minnesota Extension
@@ -1965,6 +2241,7 @@
   year: 2024
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-onions
+  archive: https://web.archive.org/web/20260312085633/https://extension.umn.edu/vegetables/growing-onions
 - id: umn-garlic
   title: Growing garlic in home gardens
   publisher: University of Minnesota Extension
@@ -1972,6 +2249,7 @@
   year: 2023
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-garlic
+  archive: https://web.archive.org/web/20260513220910/https://extension.umn.edu/vegetables/growing-garlic
 - id: usu-onions
   title: How to grow onions in your garden
   publisher: Utah State University Extension
@@ -1979,22 +2257,26 @@
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/onions-in-the-garden
+  archive: https://web.archive.org/web/20260711175856/https://extension.usu.edu/yardandgarden/research/onions-in-the-garden
 - id: usu-garlic
   title: How to grow garlic in your garden
   publisher: Utah State University Extension
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/garlic-in-the-garden
+  archive: https://web.archive.org/web/20261020201931/https://extension.usu.edu/yardandgarden/research/garlic-in-the-garden
 - id: usu-shallots
   title: How to grow shallots in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/shallots-in-the-garden.pdf
+  archive: https://web.archive.org/web/20261117204607/https://extension.usu.edu/yardandgarden/research/shallots-in-the-garden.pdf
 - id: umass-alliums
   title: Onions and related crops, growing tips
   publisher: UMass Amherst Center for Agriculture, Food, and the Environment
   kind: extension
   url: https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/onions-related-crops-growing-tips
+  archive: https://web.archive.org/web/20260308133104/https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/onions-related-crops-growing-tips
 - id: vt-426-411
   title: Onions, garlic, and shallots (426-411)
   publisher: Virginia Cooperative Extension
@@ -2002,37 +2284,44 @@
   year: 2026
   kind: extension
   url: https://pubs.ext.vt.edu/426/426-411/426-411.html
+  archive: https://web.archive.org/web/20260517082724/https://www.pubs.ext.vt.edu/426/426-411/426-411.html
 - id: ncsu-garlic
   title: Allium sativum (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/allium-sativum/
+  archive: https://web.archive.org/web/20261027090911/https://plants.ces.ncsu.edu/plants/allium-sativum/
 - id: ncsu-garlic-chives
   title: Allium tuberosum (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/allium-tuberosum/
+  archive: https://web.archive.org/web/20261117204748/https://plants.ces.ncsu.edu/plants/allium-tuberosum/
 - id: wisc-garlic-chives
   title: Garlic chives, Allium tuberosum
   publisher: University of Wisconsin–Madison Division of Extension
   kind: extension
   url: https://hort.extension.wisc.edu/articles/garlic-chives-allium-tuberosum/
+  archive: https://web.archive.org/web/20261006165125/https://hort.extension.wisc.edu/articles/garlic-chives-allium-tuberosum/
 - id: unh-garlic-chives
   title: How to grow garlic chives (Allium tuberosum)
   publisher: University of New Hampshire Extension
   kind: extension
   url: https://extension.unh.edu/resource/how-grow-garlic-chives-allium-tuberosum
+  archive: https://web.archive.org/web/20261108030032/https://extension.unh.edu/resource/how-grow-garlic-chives-allium-tuberosum
 - id: uaex-fsa6082
   title: 'Home gardening series: chives (FSA6082)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6082.pdf
+  archive: https://web.archive.org/web/20261117204642/https://www.uaex.uada.edu/publications/PDF/FSA-6082.pdf
 - id: illinois-chives
   title: Chives (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/chives
+  archive: https://web.archive.org/web/20260721190308/https://extension.illinois.edu/herbs/chives
 - id: udel-chives
   title: Chives
   publisher: University of Delaware Cooperative Extension
@@ -2040,57 +2329,67 @@
   year: 2024
   kind: extension
   url: https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/chives/
+  archive: https://web.archive.org/web/20260207112649/https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/chives/
 - id: uaex-fsa6095
   title: 'Home gardening series: shallots (FSA6095)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6095.pdf
+  archive: https://web.archive.org/web/20261117204605/https://www.uaex.uada.edu/publications/PDF/FSA-6095.pdf
 - id: umd-lettuce
   title: Growing lettuce in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/growing-lettuce-home-garden
+  archive: https://web.archive.org/web/20260610065336/https://extension.umd.edu/resource/growing-lettuce-home-garden
 - id: umd-spinach
   title: Growing spinach in a home garden
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/growing-spinach-home-garden
+  archive: https://web.archive.org/web/20260810074249/https://extension.umd.edu/resource/growing-spinach-home-garden
 - id: usu-lettuce
   title: How to grow lettuce in your garden
   publisher: Utah State University Extension
   authors: D. Drost
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/lettuce-in-the-garden
+  archive: https://web.archive.org/web/20261111132706/https://extension.usu.edu/yardandgarden/research/lettuce-in-the-garden
 - id: usu-spinach
   title: How to grow spinach in your garden
   publisher: Utah State University Extension
   authors: D. Drost
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/spinach-in-the-garden
+  archive: https://web.archive.org/web/20261104125109/https://extension.usu.edu/yardandgarden/research/spinach-in-the-garden
 - id: usu-chicory
   title: How to grow chicory in your garden
   publisher: Utah State University Extension
   authors: R. Gibson, D. Drost
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/chicory-in-the-garden
+  archive: https://web.archive.org/web/20261111132049/https://extension.usu.edu/yardandgarden/research/chicory-in-the-garden
 - id: usu-planting-dates
   title: Suggested vegetable planting dates for Utah
   publisher: Utah State University Extension
   authors: S. Olsen
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/suggested-vegetable-planting-dates-for-utah
+  archive: https://web.archive.org/web/20261104125109/https://extension.usu.edu/yardandgarden/research/suggested-vegetable-planting-dates-for-utah
 - id: umn-lettuce-endive-radicchio
   title: Growing lettuce, endive and radicchio
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio
+  archive: https://web.archive.org/web/20260714072704/https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio
 - id: wisc-arugula
   title: Arugula, Eruca sativa
   publisher: University of Wisconsin–Madison Division of Extension
   authors: S. Mahr
   kind: extension
   url: https://hort.extension.wisc.edu/articles/arugula/
+  archive: https://web.archive.org/web/20260813211614/https://hort.extension.wisc.edu/articles/arugula/
 - id: udel-arugula
   title: 'Grow your own: arugula'
   publisher: University of Delaware Cooperative Extension
@@ -2104,44 +2403,52 @@
   year: 2021
   kind: extension
   url: https://www.udel.edu/content/dam/udelImages/canr/pdfs/extension/environmental-stewardship/lawn-and-garden/UDExtension_GrowYourOwn_Arugula_Updated2021.pdf
+  archive: https://web.archive.org/web/20240606080023/https://www.udel.edu/content/dam/udelImages/canr/pdfs/extension/environmental-stewardship/lawn-and-garden/UDExtension_GrowYourOwn_Arugula_Updated2021.pdf
 - id: uaex-fsa6077
   title: 'Home gardening series: spinach (FSA6077)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6077.pdf
+  archive: https://web.archive.org/web/20261117204606/https://www.uaex.uada.edu/publications/PDF/FSA-6077.pdf
 - id: uaex-fsa6068
   title: 'Home gardening series: endive-escarole (FSA6068)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf
+  archive: https://web.archive.org/web/20261117204603/https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf
 - id: ncsu-arugula
   title: Eruca vesicaria (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/eruca-vesicaria/
+  archive: https://web.archive.org/web/20261126060643/https://plants.ces.ncsu.edu/plants/eruca-vesicaria/
 - id: ncsu-endive
   title: Cichorium endivia (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/cichorium-endivia/
+  archive: https://web.archive.org/web/20261028012941/https://plants.ces.ncsu.edu/plants/cichorium-endivia/
 - id: ncsu-chicory
   title: Cichorium intybus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/cichorium-intybus/
+  archive: https://web.archive.org/web/20261117204753/https://plants.ces.ncsu.edu/plants/cichorium-intybus/
 - id: sare-arugula
   title: 'Arugula (Northeast crop production and harvest manual)'
   publisher: SARE
   kind: extension
   url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/arugula/
+  archive: https://web.archive.org/web/20260612150124/https://www.sare.org/publications/northeast-crop-production-harvest-manual/arugula/
 - id: ifas-leon-arugula
   title: 'Arugula: planting and care'
   publisher: UF/IFAS Extension Leon County
   year: 2023
   kind: extension
   url: https://blogs.ifas.ufl.edu/leonco/2023/11/09/arugula-planting-and-care/
+  archive: https://web.archive.org/web/20261010182302/https://blogs.ifas.ufl.edu/leonco/2023/11/09/arugula-planting-and-care/
 - id: tamu-chinese-cabbage
   title: Chinese cabbage (vegetable crop guide)
   publisher: Texas AgriLife Extension Service
@@ -2154,21 +2461,25 @@
   authors: D. Trinklein
   kind: extension
   url: https://extension.missouri.edu/news/time-to-head-out-and-sow-some-chinese-cabbage
+  archive: https://web.archive.org/web/20260511234231/https://extension.missouri.edu/news/time-to-head-out-and-sow-some-chinese-cabbage
 - id: msstate-chinese-cabbage
   title: Cabbage, Chinese (Vegetable gardens)
   publisher: Mississippi State University Extension
   kind: extension
   url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/cabbage-chinese
+  archive: https://web.archive.org/web/20260613033244/https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/cabbage-chinese
 - id: ncsu-napa
   title: Brassica rapa (Pekinensis Group) (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/brassica-rapa-pekinensis-group/
+  archive: https://web.archive.org/web/20260609185226/https://plants.ces.ncsu.edu/plants/brassica-rapa-pekinensis-group/
 - id: usu-watercress
   title: How to grow watercress in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/watercress-in-the-garden
+  archive: https://web.archive.org/web/20261117205005/https://extension.usu.edu/yardandgarden/research/watercress-in-the-garden
 - id: uf-hs684
   title: 'Watercress (HS684), archived copy'
   publisher: UF/IFAS Extension
@@ -2181,6 +2492,7 @@
   publisher: Kwantlen Polytechnic University, School of Horticulture
   kind: database
   url: https://plantdatabase.kpu.ca/PlantPrint/naof
+  archive: https://web.archive.org/web/20250903075801/https://plantdatabase.kpu.ca/PlantPrint/naof
 - id: ksu-mf2613
   title: 'Farming a few acres of herbs: dandelion (MF-2613), archived copy'
   publisher: K-State Research and Extension
@@ -2195,40 +2507,47 @@
   year: 2021
   kind: extension
   url: https://www.sare.org/publications/manage-weeds-on-your-farm/dandelion/
+  archive: https://web.archive.org/web/20260510060838/https://www.sare.org/publications/manage-weeds-on-your-farm/dandelion/
 - id: ncsu-dandelion
   title: Taraxacum officinale (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/taraxacum-officinale/
+  archive: https://web.archive.org/web/20261127083753/https://plants.ces.ncsu.edu/plants/taraxacum-officinale/
 - id: uaex-fsa6091
   title: 'Home gardening series: parsley (FSA6091)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6091.pdf
+  archive: https://web.archive.org/web/20261117204549/https://www.uaex.uada.edu/publications/PDF/FSA-6091.pdf
 - id: uaex-fsa6080
   title: 'Home gardening series: celeriac (FSA6080)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6080.pdf
+  archive: https://web.archive.org/web/20261117204602/https://www.uaex.uada.edu/publications/PDF/FSA-6080.pdf
 - id: uaex-fsa6083
   title: 'Home gardening series: fennel (FSA6083)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6083.pdf
+  archive: https://web.archive.org/web/20261117204603/https://www.uaex.uada.edu/publications/PDF/FSA-6083.pdf
 - id: uaex-fsa6094
   title: 'Home gardening series: salsify (FSA6094)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6094.pdf
+  archive: https://web.archive.org/web/20261017215302/https://www.uaex.uada.edu/publications/PDF/FSA-6094.pdf
 - id: umn-parsley
   title: Growing parsley in home gardens
   publisher: University of Minnesota Extension
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-parsley
+  archive: https://web.archive.org/web/20260207100331/https://extension.umn.edu/vegetables/growing-parsley
 - id: wisc-parsley
   title: Parsley, Petroselinum crispum
   publisher: University of Wisconsin–Madison Division of Extension
@@ -2240,142 +2559,169 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/petroselinum-crispum/
+  archive: https://web.archive.org/web/20261224031859/https://plants.ces.ncsu.edu/plants/petroselinum-crispum/
 - id: illinois-parsley
   title: Parsley (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/parsley
+  archive: https://web.archive.org/web/20260513010854/https://extension.illinois.edu/herbs/parsley
 - id: usu-cilantro
   title: Cilantro/coriander in the garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
+  archive: https://web.archive.org/web/20261223084335/https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
 - id: illinois-cilantro
   title: Cilantro (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/cilantro
+  archive: https://web.archive.org/web/20261025071413/https://extension.illinois.edu/herbs/cilantro
 - id: ncsu-cilantro
   title: Coriandrum sativum (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/coriandrum-sativum/
+  archive: https://web.archive.org/web/20261207194048/https://plants.ces.ncsu.edu/plants/coriandrum-sativum/
 - id: sare-cilantro
   title: 'Cilantro (Northeast crop production and harvest manual)'
   publisher: SARE
   kind: extension
   url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/cilantro/
+  archive: https://web.archive.org/web/20260807222447/https://www.sare.org/publications/northeast-crop-production-harvest-manual/cilantro/
 - id: usu-fennel
   title: How to grow fennel in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/fennel-in-the-garden
+  archive: https://web.archive.org/web/20261117205000/https://extension.usu.edu/yardandgarden/research/fennel-in-the-garden
 - id: illinois-fennel
   title: Fennel (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/fennel
+  archive: https://web.archive.org/web/20261018214111/https://extension.illinois.edu/herbs/fennel
 - id: sare-celeriac
   title: 'Celeriac (Northeast crop production and harvest manual)'
   publisher: SARE
   kind: extension
   url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/celeriac/
+  archive: https://web.archive.org/web/20260612145955/https://www.sare.org/publications/northeast-crop-production-harvest-manual/celeriac/
 - id: usu-black-salsify
   title: How to grow black salsify in your garden
   publisher: Utah State University Extension
   authors: J. M. H. Moser, D. Drost
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/black-salsify-in-the-garden
+  archive: https://web.archive.org/web/20261117205006/https://extension.usu.edu/yardandgarden/research/black-salsify-in-the-garden
 - id: ncsu-salsify
   title: Tragopogon porrifolius (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/tragopogon-porrifolius/
+  archive: https://web.archive.org/web/20260510145754/https://plants.ces.ncsu.edu/plants/tragopogon-porrifolius/
 - id: illinois-lovage
   title: Lovage (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/lovage
+  archive: https://web.archive.org/web/20260608051235/https://extension.illinois.edu/herbs/lovage
 - id: umd-lovage
   title: Lovage
   publisher: University of Maryland Extension
   kind: extension
   url: https://extension.umd.edu/resource/lovage
+  archive: https://web.archive.org/web/20260715011033/https://extension.umd.edu/resource/lovage
 - id: ncsu-lovage
   title: Levisticum officinale (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/levisticum-officinale/
+  archive: https://web.archive.org/web/20260617011301/https://plants.ces.ncsu.edu/plants/levisticum-officinale/
 - id: uaex-fsa6013
   title: 'Home gardening series: okra (FSA6013)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6013.pdf
+  archive: https://web.archive.org/web/20260918115115/https://www.uaex.uada.edu/publications/pdf/FSA-6013.pdf
 - id: uaex-fsa6018
   title: 'Home gardening series: sweet potatoes (FSA6018)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6018.pdf
+  archive: https://web.archive.org/web/20250526082632/https://uaex.uada.edu/publications/PDF/FSA-6018.pdf
 - id: uaex-fsa6093
   title: 'Home gardening series: peanuts (FSA6093)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6093.pdf
+  archive: https://web.archive.org/web/20250526110133/https://uaex.uada.edu/publications/PDF/FSA-6093.pdf
 - id: uaex-fsa6003
   title: 'Home gardening series: beans (FSA6003)'
   publisher: University of Arkansas Cooperative Extension Service
   authors: C. R. Andersen
   kind: extension
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6003.pdf
+  archive: https://web.archive.org/web/20260512192102/https://www.uaex.uada.edu/publications/PDF/FSA-6003.pdf
 - id: usu-okra
   title: Okra in the garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/okra-in-the-garden
+  archive: https://web.archive.org/web/20261025071413/https://extension.usu.edu/yardandgarden/research/okra-in-the-garden
 - id: usu-sweet-potatoes
   title: How to grow sweet potatoes in your garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/sweet-potatoes-in-the-garden
+  archive: https://web.archive.org/web/20261025071413/https://extension.usu.edu/yardandgarden/research/sweet-potatoes-in-the-garden
 - id: usu-peanuts
   title: Peanuts in the garden
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/peanuts-in-the-garden
+  archive: https://web.archive.org/web/20261223084335/https://extension.usu.edu/yardandgarden/research/peanuts-in-the-garden
 - id: ncsu-okra
   title: Abelmoschus esculentus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/abelmoschus-esculentus/
+  archive: https://web.archive.org/web/20260921031914/https://plants.ces.ncsu.edu/plants/abelmoschus-esculentus/
 - id: ncsu-sweetpotato
   title: Ipomoea batatas (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/ipomoea-batatas/
+  archive: https://web.archive.org/web/20261114094419/https://plants.ces.ncsu.edu/plants/ipomoea-batatas/
 - id: ncsu-peanut
   title: Arachis hypogaea (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/arachis-hypogaea/
+  archive: https://web.archive.org/web/20261126161858/https://plants.ces.ncsu.edu/plants/arachis-hypogaea/
 - id: ncsu-soybean
   title: Glycine max (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/glycine-max/
+  archive: https://web.archive.org/web/20260810103933/https://plants.ces.ncsu.edu/plants/glycine-max/
 - id: ncsu-lima-bean
   title: Phaseolus lunatus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/phaseolus-lunatus/
+  archive: https://web.archive.org/web/20260519094408/https://plants.ces.ncsu.edu/plants/phaseolus-lunatus/
 - id: vt-426-402
   title: Beans (426-402)
   publisher: Virginia Cooperative Extension
   authors: D. Relf, A. McDaniel, E. Olsen
   kind: extension
   url: https://pubs.ext.vt.edu/426/426-402/426-402.html
+  archive: https://web.archive.org/web/20261223084341/https://www.pubs.ext.vt.edu/426/426-402/426-402.html
 - id: purdue-ho-175
   title: Growing beans in the home vegetable garden (HO-175)
   publisher: Purdue University Extension
@@ -2386,24 +2732,28 @@
   publisher: Mississippi State University Extension
   kind: extension
   url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/beans
+  archive: https://web.archive.org/web/20260904235405/https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/beans
 - id: wsu-pnw525
   title: Edamame (PNW525)
   publisher: Washington State University Extension
   authors: C. A. Miles, J. O’Dea, C. H. Daniels
   kind: extension
   url: https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf
+  archive: https://web.archive.org/web/20261117204756/https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf
 - id: mu-edamame-soy
   title: The soy of gardening includes edamame
   publisher: University of Missouri Extension
   authors: T. Higgins
   kind: extension
   url: https://extension.missouri.edu/news/the-soy-of-gardening-includes-edamame
+  archive: https://web.archive.org/web/20261223133226/https://extension.missouri.edu/news/the-soy-of-gardening-includes-edamame
 - id: mu-edamame-easy
   title: Edamame, an easy crop to introduce to your vegetable garden
   publisher: University of Missouri Extension
   authors: C. Wohleber
   kind: extension
   url: https://extension.missouri.edu/news/edamame-an-easy-crop-to-introduce-to-your-vegetable-garden
+  archive: https://web.archive.org/web/20260711084711/https://extension.missouri.edu/news/edamame-an-easy-crop-to-introduce-to-your-vegetable-garden
 - id: sare-fava
   title: Vegetable fava bean growing guide for western United States
   publisher: Sustainable Agriculture Research and Education (SARE)
@@ -2415,12 +2765,14 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/vicia-faba/
+  archive: https://web.archive.org/web/20260717210928/https://plants.ces.ncsu.edu/plants/vicia-faba/
 - id: umn-sunflower
   title: Growing sunflowers
   publisher: University of Minnesota Extension
   authors: R. Trott
   kind: extension
   url: https://extension.umn.edu/flowers/sunflowers
+  archive: https://web.archive.org/web/20260604014950/https://extension.umn.edu/flowers/sunflowers
 - id: uga-c1121
   title: Growing sunflowers in the home garden (C1121)
   publisher: University of Georgia Cooperative Extension
@@ -2428,11 +2780,13 @@
   year: 2022
   kind: extension
   url: https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/
+  archive: https://web.archive.org/web/20260817162212/https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/
 - id: ncsu-sunflower
   title: Helianthus annuus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/helianthus-annuus/
+  archive: https://web.archive.org/web/20261122161259/https://plants.ces.ncsu.edu/plants/helianthus-annuus/
 - id: usu-artichoke
   title: Artichoke in the garden
   publisher: Utah State University Extension
@@ -2440,11 +2794,13 @@
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden
+  archive: https://web.archive.org/web/20261117204644/https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden
 - id: cornell-artichoke
   title: Globe artichokes growing guide
   publisher: Cornell Cooperative Extension
   kind: extension
   url: https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide
+  archive: https://web.archive.org/web/20261117204639/https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide/
 - id: az-artichoke
   title: 'Backyard gardener #143: growing artichokes'
   publisher: University of Arizona Cooperative Extension, Yavapai County
@@ -2457,11 +2813,13 @@
   authors: M. Hutton, P. Ginakes
   kind: extension
   url: https://extension.umaine.edu/publications/2075e/
+  archive: https://web.archive.org/web/20260814103614/https://extension.umaine.edu/publications/2075e/
 - id: ncsu-cynara
   title: Cynara cardunculus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/cynara-cardunculus/
+  archive: https://web.archive.org/web/20261117204756/https://plants.ces.ncsu.edu/plants/cynara-cardunculus/
 - id: ncsu-ginger
   title: Zingiber officinale (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
@@ -2473,6 +2831,7 @@
   authors: S. Mahr
   kind: extension
   url: https://hort.extension.wisc.edu/articles/ginger-zingiber-officinale/
+  archive: https://web.archive.org/web/20260721161202/https://hort.extension.wisc.edu/articles/ginger-zingiber-officinale/
 - id: illinois-ginger
   title: How to grow tropical ginger for at-home spice
   publisher: University of Illinois Extension
@@ -2486,6 +2845,7 @@
   authors: J. Masabni, S. King
   kind: extension
   url: https://agrilifeextension.tamu.edu/library/gardening/ginger/
+  archive: https://web.archive.org/web/20261115033901/https://agrilifeextension.tamu.edu/library/gardening/ginger/
 - id: ncsu-caldwell-ginger-turmeric
   title: 'Ginger and turmeric: tropical superfoods for the garden'
   publisher: NC State Extension, Caldwell County Center
@@ -2500,27 +2860,32 @@
   year: 2019
   kind: extension
   url: https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-138_ginger-and-turmeric_0.pdf
+  archive: https://web.archive.org/web/20260606165902/https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-138_ginger-and-turmeric_0.pdf
 - id: ncsu-turmeric
   title: Curcuma longa (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/curcuma-longa/
+  archive: https://web.archive.org/web/20261103072701/https://plants.ces.ncsu.edu/plants/curcuma-longa/
 - id: uf-turmeric
   title: Turmeric
   publisher: UF/IFAS Gardening Solutions
   kind: extension
   url: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/turmeric/
+  archive: https://web.archive.org/web/20260606201455/https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/turmeric/
 - id: okstate-hla6037
   title: Culinary herbs for Oklahoma (HLA-6037)
   publisher: Oklahoma Cooperative Extension Service
   authors: C. Hentges, B. Dunn, D. Hillock
   kind: extension
   url: https://pods.okstate.edu/fact-sheets/HLA-6037pod.pdf
+  archive: https://web.archive.org/web/20230526022313/https://pods.okstate.edu/fact-sheets/HLA-6037pod.pdf
 - id: mu-g6470
   title: Growing herbs at home (G6470)
   publisher: University of Missouri Extension
   kind: extension
   url: https://extension.missouri.edu/publications/g6470
+  archive: https://web.archive.org/web/20260906083357/https://extension.missouri.edu/publications/g6470
 - id: uwyo-b1144
   title: Growing herbs (B-1144R)
   publisher: University of Wyoming Extension
@@ -2528,6 +2893,7 @@
   year: 2020
   kind: extension
   url: https://wyoextension.org/publications/html/B1144R
+  archive: https://web.archive.org/web/20231130044232/https://wyoextension.org/publications/html/B1144R/
 - id: usu-basil
   title: How to grow basil in your garden
   publisher: Utah State University Extension
@@ -2535,138 +2901,165 @@
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/basil-in-the-garden
+  archive: https://web.archive.org/web/20261223084334/https://extension.usu.edu/yardandgarden/research/basil-in-the-garden
 - id: clemson-hgic-1327
   title: Basil (HGIC 1327)
   publisher: Clemson Cooperative Extension Home & Garden Information Center
   year: 2019
   kind: extension
   url: https://hgic.clemson.edu/factsheet/basil/
+  archive: https://web.archive.org/web/20261205105440/https://hgic.clemson.edu/factsheet/basil/
 - id: umass-basil
   title: Basil (vegetable fact sheet)
   publisher: UMass Extension Vegetable Program
   kind: extension
   url: https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil
+  archive: https://web.archive.org/web/20260422151036/https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil
 - id: illinois-basil
   title: Basil (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/basil
+  archive: https://web.archive.org/web/20261205105440/https://extension.illinois.edu/herbs/basil
 - id: illinois-oregano
   title: Oregano (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/oregano
+  archive: https://web.archive.org/web/20260615175229/https://extension.illinois.edu/herbs/oregano
 - id: illinois-thyme
   title: Thyme (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/thyme
+  archive: https://web.archive.org/web/20260722011807/https://extension.illinois.edu/herbs/thyme
 - id: illinois-sage
   title: Sage (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/sage
+  archive: https://web.archive.org/web/20260615212638/https://extension.illinois.edu/herbs/sage
 - id: illinois-rosemary
   title: Rosemary (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/rosemary
+  archive: https://web.archive.org/web/20261114094419/https://extension.illinois.edu/herbs/rosemary
 - id: illinois-mint
   title: Mint (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/mint
+  archive: https://web.archive.org/web/20260520044018/https://extension.illinois.edu/herbs/mint
 - id: wisc-sage
   title: Sage, Salvia officinalis
   publisher: University of Wisconsin–Madison Division of Extension
   authors: S. Mahr
   kind: extension
   url: https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/
+  archive: https://web.archive.org/web/20261218054243/https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/
 - id: ncsu-basil
   title: Ocimum basilicum (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/ocimum-basilicum/
+  archive: https://web.archive.org/web/20261106121026/https://plants.ces.ncsu.edu/plants/ocimum-basilicum/
 - id: ncsu-oregano
   title: Origanum vulgare (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/origanum-vulgare/
+  archive: https://web.archive.org/web/20261110192427/https://plants.ces.ncsu.edu/plants/origanum-vulgare/
 - id: ncsu-thyme
   title: Thymus vulgaris (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/thymus-vulgaris/
+  archive: https://web.archive.org/web/20261117204857/https://plants.ces.ncsu.edu/plants/thymus-vulgaris/
 - id: ncsu-sage
   title: Salvia officinalis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/salvia-officinalis/
+  archive: https://web.archive.org/web/20261111083956/https://plants.ces.ncsu.edu/plants/salvia-officinalis/
 - id: ncsu-rosemary
   title: Salvia rosmarinus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/
+  archive: https://web.archive.org/web/20261002220152/https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/
 - id: ncsu-mint
   title: Mentha spicata (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/mentha-spicata/
+  archive: https://web.archive.org/web/20261209015525/https://plants.ces.ncsu.edu/plants/mentha-spicata/
 - id: illinois-lavender
   title: Lavender (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/lavender
+  archive: https://web.archive.org/web/20260930025243/https://extension.illinois.edu/herbs/lavender
 - id: illinois-lemon-balm
   title: Lemon balm (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/lemon-balm
+  archive: https://web.archive.org/web/20260812081811/https://extension.illinois.edu/herbs/lemon-balm
 - id: illinois-lemongrass
   title: Lemon grass (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/lemon-grass
+  archive: https://web.archive.org/web/20260819025732/https://extension.illinois.edu/herbs/lemon-grass
 - id: illinois-lemon-verbena
   title: Lemon verbena (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/lemon-verbena
+  archive: https://web.archive.org/web/20260906174637/https://extension.illinois.edu/herbs/lemon-verbena
 - id: illinois-marjoram
   title: Marjoram, sweet (Herb gardening)
   publisher: University of Illinois Extension
   kind: extension
   url: https://extension.illinois.edu/herbs/marjoram-sweet
+  archive: https://web.archive.org/web/20260615203403/https://extension.illinois.edu/herbs/marjoram-sweet
 - id: ncsu-lavender
   title: Lavandula angustifolia (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/
+  archive: https://web.archive.org/web/20261122161258/https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/
 - id: ncsu-lemon-balm
   title: Melissa officinalis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/melissa-officinalis/
+  archive: https://web.archive.org/web/20260521114028/https://plants.ces.ncsu.edu/plants/melissa-officinalis/
 - id: ncsu-lemongrass
   title: Cymbopogon citratus (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/cymbopogon-citratus/
+  archive: https://web.archive.org/web/20261011135706/https://plants.ces.ncsu.edu/plants/cymbopogon-citratus/
 - id: ncsu-lemon-verbena
   title: Aloysia citriodora (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/aloysia-citriodora/
+  archive: https://web.archive.org/web/20260516104124/https://plants.ces.ncsu.edu/plants/aloysia-citriodora/
 - id: ncsu-marjoram
   title: Origanum majorana (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/origanum-majorana/
+  archive: https://web.archive.org/web/20261027082006/https://plants.ces.ncsu.edu/plants/origanum-majorana/
 - id: ncsu-stevia
   title: Stevia rebaudiana (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/stevia-rebaudiana/
+  archive: https://web.archive.org/web/20260616095317/https://plants.ces.ncsu.edu/plants/stevia-rebaudiana/
 - id: usu-lavender
   title: How to grow English lavender in your garden
   publisher: Utah State University Extension
@@ -2674,6 +3067,7 @@
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/english-lavender-in-the-garden
+  archive: https://web.archive.org/web/20261223213817/https://extension.usu.edu/yardandgarden/research/english-lavender-in-the-garden
 - id: usu-lemongrass
   title: How to grow lemongrass in your garden
   publisher: Utah State University Extension
@@ -2681,17 +3075,20 @@
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden
+  archive: https://web.archive.org/web/20261117205014/https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden
 - id: uky-ccd-cp-55
   title: Stevia (CCD-CP-55)
   publisher: University of Kentucky Center for Crop Diversification
   authors: C. Kaiser, M. Ernst
   kind: extension
   url: https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-055_stevia.pdf
+  archive: https://web.archive.org/web/20260606170431/https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-055_stevia.pdf
 - id: johnnys-stevia
   title: Stevia key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/herbs/stevia/stevia-key-growing-information.html
+  archive: https://web.archive.org/web/20260720063309/https://www.johnnyseeds.com/growers-library/herbs/stevia/stevia-key-growing-information.html
 - id: psu-lemon-herbs
   title: Lemon-scented herbs in the garden and the kitchen
   publisher: Penn State Extension
@@ -2699,6 +3096,7 @@
   year: 2025
   kind: extension
   url: https://extension.psu.edu/lemon-scented-herbs-in-the-garden-and-the-kitchen
+  archive: https://web.archive.org/web/20260711204555/https://extension.psu.edu/lemon-scented-herbs-in-the-garden-and-the-kitchen
 - id: wisc-chamomile
   title: Chamomile, Matricaria chamomilla
   publisher: University of Wisconsin–Madison Extension
@@ -2706,6 +3104,7 @@
   year: 2026
   kind: extension
   url: https://hort.extension.wisc.edu/articles/chamomile-matricaria-chamomilla/
+  archive: https://web.archive.org/web/20260514100439/https://hort.extension.wisc.edu/articles/chamomile-matricaria-chamomilla/
 - id: wisc-calendula
   title: Calendula, Calendula officinalis
   publisher: University of Wisconsin–Madison Extension
@@ -2713,23 +3112,27 @@
   year: 2025
   kind: extension
   url: https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/
+  archive: https://web.archive.org/web/20261014111358/https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/
 - id: wisc-marigolds
   title: Marigolds
   publisher: University of Wisconsin–Madison Extension
   authors: L. Mortensen
   kind: extension
   url: https://hort.extension.wisc.edu/articles/marigolds/
+  archive: https://web.archive.org/web/20260913225752/https://hort.extension.wisc.edu/articles/marigolds/
 - id: umn-marigolds
   title: Growing marigolds
   publisher: University of Minnesota Extension
   authors: N. Dalman
   kind: extension
   url: https://extension.umn.edu/flowers/marigolds
+  archive: https://web.archive.org/web/20260606115409/https://extension.umn.edu/flowers/marigolds
 - id: unh-calendula
   title: How to grow calendula (Calendula officinalis)
   publisher: UNH Extension
   kind: extension
   url: https://extension.unh.edu/resource/how-grow-calendula-calendula-officinalis
+  archive: https://web.archive.org/web/20261218163202/https://extension.unh.edu/resource/how-grow-calendula-calendula-officinalis
 - id: usu-calendula
   title: How to grow calendula in your garden
   publisher: Utah State University Extension
@@ -2737,6 +3140,7 @@
   year: 2020
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/calendula-in-the-garden
+  archive: https://web.archive.org/web/20261117204959/https://extension.usu.edu/yardandgarden/research/calendula-in-the-garden
 - id: omafra-borage
   title: Borage (Specialty Cropportunities), archived copy
   publisher: Ontario Ministry of Agriculture, Food and Rural Affairs
@@ -2752,31 +3156,37 @@
   publisher: USDA NRCS
   kind: report
   url: https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_ecpu.pdf
+  archive: https://web.archive.org/web/20241216082956/https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_ecpu.pdf
 - id: ncsu-chamomile
   title: Matricaria chamomilla (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/matricaria-chamomilla/
+  archive: https://web.archive.org/web/20260711111136/https://plants.ces.ncsu.edu/plants/matricaria-chamomilla/
 - id: ncsu-borage
   title: Borago officinalis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/borago-officinalis/
+  archive: https://web.archive.org/web/20261205111024/https://plants.ces.ncsu.edu/plants/borago-officinalis/
 - id: ncsu-calendula
   title: Calendula officinalis (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/calendula-officinalis/
+  archive: https://web.archive.org/web/20260617004930/https://plants.ces.ncsu.edu/plants/calendula-officinalis/
 - id: ncsu-french-marigold
   title: Tagetes patula (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/tagetes-patula/
+  archive: https://web.archive.org/web/20260822210240/https://plants.ces.ncsu.edu/plants/tagetes-patula/
 - id: ncsu-echinacea
   title: Echinacea purpurea (Extension Gardener Plant Toolbox)
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/echinacea-purpurea/
+  archive: https://web.archive.org/web/20261102093405/https://plants.ces.ncsu.edu/plants/echinacea-purpurea/
 - id: boueri-2005
   title: Medidas da evapotranspiração (ETc) e coeficiente de cultura (Kc) do cravo-de-defunto dentro e fora de ambiente protegido
   publisher: Irriga 10(2):155-165
@@ -2789,71 +3199,85 @@
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/herbs/chamomile/chamomile-key-growing-information.html
+  archive: https://web.archive.org/web/20260808070353/https://www.johnnyseeds.com/growers-library/herbs/chamomile/chamomile-key-growing-information.html
 - id: johnnys-borage
   title: Borage seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/herbs/borage/borage-borage-seed-912.html
+  archive: https://web.archive.org/web/20260808224723/https://www.johnnyseeds.com/herbs/borage/borage-borage-seed-912.html
 - id: johnnys-borage-growing
   title: Borage key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/herbs/borage/borage-key-growing-information.html
+  archive: https://web.archive.org/web/20260606135329/https://www.johnnyseeds.com/growers-library/herbs/borage/borage-key-growing-information.html
 - id: johnnys-marigold-growing
   title: Marigold key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/flowers/marigold/marigold-key-growing-information.html
+  archive: https://web.archive.org/web/20260809192320/https://www.johnnyseeds.com/growers-library/flowers/marigold/marigold-key-growing-information.html
 - id: johnnys-echinacea-growing
   title: Echinacea key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/flowers/echinacea/echinacea-key-growing-information.html
+  archive: https://web.archive.org/web/20260808230010/https://www.johnnyseeds.com/growers-library/flowers/echinacea/echinacea-key-growing-information.html
 - id: johnnys-calendula-alpha
   title: Alpha organic calendula seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/herbs/calendula/alpha-organic-calendula-seed-2935.html
+  archive: https://web.archive.org/web/20260808005032/https://www.johnnyseeds.com/herbs/calendula/alpha-organic-calendula-seed-2935.html
 - id: johnnys-calendula-flashback-mix
   title: Flashback Mix organic calendula seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/herbs/calendula/flashback-mix-organic-calendula-seed-1496.html
+  archive: https://web.archive.org/web/20260509200515/https://www.johnnyseeds.com/herbs/calendula/flashback-mix-organic-calendula-seed-1496.html
 - id: johnnys-calendula-ivory-princess
   title: Ivory Princess calendula seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/calendula/ivory-princess-calendula-seed-4244.html
+  archive: https://web.archive.org/web/20260611011520/https://www.johnnyseeds.com/flowers/calendula/ivory-princess-calendula-seed-4244.html
 - id: johnnys-calendula-orange-button
   title: Orange Button calendula seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/calendula/orange-button-calendula-seed-3547.html
+  archive: https://web.archive.org/web/20260815103759/https://www.johnnyseeds.com/flowers/calendula/orange-button-calendula-seed-3547.html
 - id: johnnys-calendula-orange-flash
   title: Orange Flash calendula seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/calendula/orange-flash-calendula-seed-4252.html
+  archive: https://web.archive.org/web/20260808010641/https://www.johnnyseeds.com/flowers/calendula/orange-flash-calendula-seed-4252.html
 - id: johnnys-calendula-pacific-apricot-beauty
   title: Pacific Apricot Beauty calendula seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/calendula/pacific-apricot-beauty-calendula-seed-4648.html
+  archive: https://web.archive.org/web/20260716140322/https://www.johnnyseeds.com/flowers/calendula/pacific-apricot-beauty-calendula-seed-4648.html
 - id: johnnys-marigold-bonanza-harmony
   title: Bonanza Harmony marigold seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/marigold/french-marigolds/bonanza-harmony-marigold-seed-5209.html
+  archive: https://web.archive.org/web/20260606131055/https://www.johnnyseeds.com/flowers/marigold/french-marigolds/bonanza-harmony-marigold-seed-5209.html
 - id: johnnys-marigold-durango-red
   title: Durango Red marigold seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/marigold/french-marigolds/durango-red-marigold-seed-5204.html
+  archive: https://web.archive.org/web/20260713185705/https://www.johnnyseeds.com/flowers/marigold/french-marigolds/durango-red-marigold-seed-5204.html
 - id: johnnys-marigold-durango-outback-mix
   title: Durango Outback Mix marigold seed
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/marigold/durango-outback-mix-marigold-seed-1821.html
+  archive: https://web.archive.org/web/20261130011330/https://www.johnnyseeds.com/flowers/marigold/durango-outback-mix-marigold-seed-1821.html
 - id: uw-claytonia
   title: Plant propagation protocol for Claytonia perfoliata (ESRM 412, native plant production)
   publisher: University of Washington School of Environmental and Forest Sciences
@@ -2870,11 +3294,13 @@
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.html
+  archive: https://web.archive.org/web/20260810023331/https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.html
 - id: johnnys-claytonia-growing
   title: Claytonia key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/vegetables/greens/claytonia-key-growing-information.html
+  archive: https://web.archive.org/web/20260609000828/https://www.johnnyseeds.com/growers-library/vegetables/greens/claytonia-key-growing-information.html
 - id: baker-creek-miners-lettuce
   title: Miner's lettuce seeds
   publisher: Baker Creek Heirloom Seeds
@@ -2886,6 +3312,7 @@
   year: 2023
   kind: extension
   url: https://wilkes.ces.ncsu.edu/news/growing-tomatillos-in-the-home-garden/
+  archive: https://web.archive.org/web/20261117205009/https://wilkes.ces.ncsu.edu/news/growing-tomatillos-in-the-home-garden/
 - id: uconn-plant-ph
   title: Plant pH preferences, archived copy
   publisher: UConn Soil Nutrient Analysis Laboratory
@@ -2897,43 +3324,51 @@
   publisher: Virginia Cooperative Extension
   kind: extension
   url: https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/426/426-420/426-420.pdf
+  archive: https://web.archive.org/web/20261017212157/https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/426/426-420/426-420.pdf
 - id: uog-lemongrass
   title: Lemongrass (CEO-08-2020-2)
   publisher: University of Guam Cooperative Extension & Outreach
   year: 2020
   kind: extension
   url: https://www.uog.edu/_resources/files/extension/2025-uog-extension-fact-sheet-lemongrass-2020-2.pdf
+  archive: https://web.archive.org/web/20261117204608/https://www.uog.edu/_resources/files/extension/2025-uog-extension-fact-sheet-lemongrass-2020-2.pdf
 - id: unh-herb-garden
   title: 'Master Gardener manual, chapter 16: the herb garden'
   publisher: UNH Cooperative Extension
   kind: extension
   url: https://extension.unh.edu/sites/default/files/migrated_unmanaged_files/Resource003548_Rep5083.pdf
+  archive: https://web.archive.org/web/20260819022739/https://extension.unh.edu/sites/default/files/migrated_unmanaged_files/Resource003548_Rep5083.pdf
 - id: nrcs-fava
   title: Fava bean, Vicia faba (plant guide)
   publisher: USDA NRCS
   kind: report
   url: https://projects.sare.org/media/pdf/N/R/C/NRCSs-Fava-Plant-Guide.pdf
+  archive: https://web.archive.org/web/20260807120051/https://projects.sare.org/media/pdf/N/R/C/NRCSs-Fava-Plant-Guide.pdf
 - id: usu-root-crops-planting
   title: 'Root crops: planting, spacing and thinning'
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/vegetableguide/root-crops/planting-spacing
+  archive: https://web.archive.org/web/20260906050737/https://extension.usu.edu/vegetableguide/root-crops/planting-spacing
 - id: alberta-soil-temperature
   title: Soil temperature and field vegetable germination (FAQ)
   publisher: Alberta Agriculture and Forestry
   kind: extension
   url: https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/faq8347
+  archive: https://web.archive.org/web/20261117204544/https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/faq8347
 - id: unl-g2090
   title: Vegetable garden seed storage and germination requirements (G2090)
   publisher: University of Nebraska–Lincoln Extension
   year: 2011
   kind: extension
   url: https://extensionpubs.unl.edu/publication/g2090/pdf/view/g2090-2011.pdf
+  archive: https://web.archive.org/web/20240617125420/https://extensionpubs.unl.edu/publication/g2090/pdf/view/g2090-2011.pdf
 - id: fedco-trees-bud-9
   title: Budagovsky 9 apple rootstock
   publisher: Fedco Trees
   kind: catalog
   url: https://fedcoseeds.com/trees/budagovsky-9-apple-7333
+  archive: https://web.archive.org/web/20260906152901/https://fedcoseeds.com/trees/budagovsky-9-apple-7333
 - id: fedco-trees-bud-118
   title: Budagovsky 118 apple rootstock
   publisher: Fedco Trees
@@ -2974,32 +3409,38 @@
   publisher: UC Davis Foundation Plant Services
   kind: database
   url: https://fps.ucdavis.edu/treedetails.cfm?v=4809
+  archive: https://web.archive.org/web/20260520195011/https://fps.ucdavis.edu/treedetails.cfm?v=4809
 - id: fps-krymsk-5
   title: Krymsk 5 cherry rootstock
   publisher: UC Davis Foundation Plant Services
   kind: database
   url: https://fps.ucdavis.edu/treedetails.cfm?v=3300
+  archive: https://web.archive.org/web/20260818201654/https://fps.ucdavis.edu/treedetails.cfm?v=3300
 - id: fps-krymsk-6
   title: Krymsk 6 cherry rootstock
   publisher: UC Davis Foundation Plant Services
   kind: database
   url: https://fps.ucdavis.edu/treedetails.cfm?v=3299
+  archive: https://web.archive.org/web/20260818203650/https://fps.ucdavis.edu/treedetails.cfm?v=3299
 - id: fps-krymsk-86
   title: Krymsk 86 rootstock
   publisher: UC Davis Foundation Plant Services
   kind: database
   url: https://fps.ucdavis.edu/treedetails.cfm?v=3301
+  archive: https://web.archive.org/web/20260520185508/https://fps.ucdavis.edu/treedetails.cfm?v=3301
 - id: ksu-l731
   title: Planting black walnut in Kansas (L731)
   publisher: Kansas State University Research and Extension
   year: 2025
   kind: extension
   url: https://bookstore.ksre.ksu.edu/download/planting-black-walnut-in-kansas_L731
+  archive: https://web.archive.org/web/20260518063510/https://bookstore.ksre.ksu.edu/download/planting-black-walnut-in-kansas_L731
 - id: psu-walnut
   title: Walnut (PlantVillage)
   publisher: Penn State University, PlantVillage
   kind: extension
   url: https://plantvillage.psu.edu/topics/walnut/infos
+  archive: https://web.archive.org/web/20250916010915/https://plantvillage.psu.edu/topics/walnut/infos
 - id: okstate-hla6247
   title: Establishing a pecan orchard (HLA-6247)
   publisher: Oklahoma Cooperative Extension Service
@@ -3017,6 +3458,7 @@
   year: 2015
   kind: extension
   url: https://ucanr.edu/sites/default/files/2015-08/219478.pdf
+  archive: https://web.archive.org/web/20260812151739/https://ucanr.edu/sites/default/files/2015-08/219478.pdf
 - id: johnnys-radicchio
   title: Radicchio key growing information
   publisher: Johnny's Selected Seeds
@@ -3028,44 +3470,52 @@
   authors: M. H. M. L. Andrade, R. Z. Mwatuwa, C. T. Christensen, P. Solano, L. Zotarelli
   kind: extension
   url: https://edis.ifas.ufl.edu/publication/HS1296/pdf
+  archive: https://web.archive.org/web/20251119173259/https://edis.ifas.ufl.edu/publication/HS1296/pdf
 - id: johnnys-chives-growing
   title: Chives key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/herbs/chives/chives-key-growing-information.html
+  archive: https://web.archive.org/web/20260710142925/https://www.johnnyseeds.com/growers-library/herbs/chives/chives-key-growing-information.html
 - id: johnnys-alyssum-growing
   title: Alyssum key growing information
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/growers-library/flowers/alyssum/alyssum-key-growing-information.html
+  archive: https://web.archive.org/web/20260819062423/https://www.johnnyseeds.com/growers-library/flowers/alyssum/alyssum-key-growing-information.html
 - id: kgs-salsify
   title: Salsify sowing instructions
   publisher: Kitchen Garden Seeds
   year: 2020
   kind: catalog
   url: https://www.kitchengardenseeds.com/blog/post/salsify
+  archive: https://web.archive.org/web/20250320140621/https://www.kitchengardenseeds.com/blog/post/salsify
 - id: fontana-scorzonera
   title: Everything you need to know about scorzonera (black salsify) seeds
   publisher: Fontana Seeds
   kind: catalog
   url: https://www.fontanaseeds.com/pages/everything-you-need-to-know-about-schorzonera-black-salsify-seeds
+  archive: https://web.archive.org/web/20260212035150/https://www.fontanaseeds.com/pages/everything-you-need-to-know-about-schorzonera-black-salsify-seeds
 - id: territorial-celery-celeriac
   title: Celery and celeriac growing guide
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/pages/growing-guide/celery-celeriac
+  archive: https://web.archive.org/web/20251229182717/https://territorialseed.com/pages/growing-guide/celery-celeriac
 - id: ephytia-dill
   title: 'Tropileg: dill'
   publisher: INRAE Ephytia
   year: 2022
   kind: database
   url: https://ephytia.inrae.fr/en/C/23973/Tropileg-Dill
+  archive: https://web.archive.org/web/20260906152948/https://ephytia.inrae.fr/en/C/23973/Tropileg-Dill
   terms: All rights reserved. Facts only, in our own words.
 - id: bonnie-stevia
   title: Growing stevia
   publisher: Bonnie Plants
   kind: catalog
   url: https://bonnieplants.com/how-to-grow/growing-stevia/
+  archive: https://web.archive.org/web/20211010104147/https://bonnieplants.com/how-to-grow/growing-stevia/
 - id: hortiedu-nasturtium
   title: Nasturtium
   publisher: Slovak University of Agriculture in Nitra, Faculty of Horticulture and Landscape Engineering (HortiEdu)
@@ -3077,11 +3527,13 @@
   publisher: Botanical Interests
   kind: catalog
   url: https://botanicalinterests.com/products/Jewel-Blend-Nasturtium-Seeds
+  archive: https://web.archive.org/web/20261022212331/https://www.botanicalinterests.com/products/jewel-blend-nasturtium-seeds
 - id: botanical-interests-alyssum
   title: Allure Pastel Blend sweet alyssum seeds
   publisher: Botanical Interests
   kind: catalog
   url: https://botanicalinterests.com/products/allure-pastel-blend-sweet-alyssum-seeds
+  archive: https://web.archive.org/web/20260312023241/https://www.botanicalinterests.com/products/allure-pastel-blend-sweet-alyssum-seeds
 - id: true-leaf-tansy
   title: Tansy flower seeds
   publisher: True Leaf Market
@@ -3092,3 +3544,4 @@
   publisher: Peaceful Valley Farm & Garden Supply (Grow Organic)
   kind: catalog
   url: https://www.groworganic.com/products/out-spc-rpk-pv-org-lettuce-miner-s-1oz
+  archive: https://web.archive.org/web/20241011063055/https://www.groworganic.com/products/out-spc-rpk-pv-org-lettuce-miner-s-1oz
