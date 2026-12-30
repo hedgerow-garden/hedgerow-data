@@ -13,14 +13,24 @@ import { parse } from 'yaml';
 
 const FILE = new URL('../references.yaml', import.meta.url);
 
+const SNAPSHOT = /^https:\/\/web\.archive\.org\/web\/\d{14}\/(https?:\/\/[^\s/]+\/?\S*)$/;
+const site = (address) => new URL(address).hostname.replace(/^www\./, '');
+
 /**
- * The https address of the snapshot in a Wayback availability answer, or null
- * when it has none that loaded (status 200).
+ * The https address of the snapshot of `url` in a Wayback availability
+ * answer, or null when it has none that loaded (status 200). The answer comes
+ * from the network and is written into references.yaml, so anything but a
+ * snapshot address of the same site, with no whitespace, is refused. The
+ * Wayback Machine may give the page with or without `www.`, in other letter
+ * case, or with a trailing slash; that is the same page.
  */
-export function snapshotFrom(answer) {
+export function snapshotFrom(answer, url) {
   const closest = answer?.archived_snapshots?.closest;
-  if (!closest?.available || closest.status !== '200') return null;
-  return closest.url.replace(/^http:/, 'https:');
+  if (!closest?.available || closest.status !== '200' || typeof closest.url !== 'string')
+    return null;
+  const address = closest.url.replace(/^http:/, 'https:');
+  const archived = SNAPSHOT.exec(address)?.[1];
+  return archived && site(archived) === site(url) ? address : null;
 }
 
 /**
@@ -49,7 +59,7 @@ async function lookUp(url) {
   if (res.status === 429)
     throw new Error('The Wayback Machine asked us to slow down (429); run again later');
   if (!res.ok) throw new Error(`Wayback availability answered ${res.status} for ${url}`);
-  return snapshotFrom(await res.json());
+  return snapshotFrom(await res.json(), url);
 }
 
 async function main() {
