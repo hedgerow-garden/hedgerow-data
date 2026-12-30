@@ -49,8 +49,8 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; Doughty et al. (2016), Journal of Integrated Pest Management 7(1); UMN
-  references: [riesselman-2006, doughty-2016, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; Doughty et al. (2016), Journal of Integrated Pest Management 7(1); UMN
+  references: [riesselman-2010, doughty-2016, umn-companion-planting]
   pests: [squash-bug, cucumber-beetles]
 - crops: [marigold, summer-squash]
   kind: helps
@@ -62,8 +62,8 @@
       zones: { min: 5, max: 5 }
     - where: Florida, USA
       zones: { min: 9, max: 9 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; Lopez & Liburd (2019), SARE report GS17-171; UMN
-  references: [riesselman-2006, lopez-liburd-2019, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; Lopez & Liburd (2019), SARE report GS17-171; UMN
+  references: [riesselman-2010, lopez-liburd-2019, umn-companion-planting]
   pests: [squash-bug, cucumber-beetles, aphids]
 - crops: [sweet-alyssum, summer-squash]
   kind: helps
@@ -86,8 +86,8 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
-  references: [riesselman-2006, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; UMN
+  references: [riesselman-2010, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
 - crops: [nasturtium, broccoli]
   kind: helps
@@ -97,8 +97,8 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
-  references: [riesselman-2006, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; UMN
+  references: [riesselman-2010, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
 - crops: [onion, broccoli]
   kind: helps
@@ -108,8 +108,8 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
-  references: [riesselman-2006, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; UMN
+  references: [riesselman-2010, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
 - crops: [marigold, cabbage]
   kind: helps
@@ -119,8 +119,8 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
-  references: [riesselman-2006, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; UMN
+  references: [riesselman-2010, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
 - crops: [nasturtium, cabbage]
   kind: helps
@@ -130,8 +130,8 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
-  references: [riesselman-2006, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; UMN
+  references: [riesselman-2010, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
 - crops: [onion, cabbage]
   kind: helps
@@ -141,8 +141,30 @@
   shownIn:
     - where: Iowa, USA
       zones: { min: 5, max: 5 }
-  reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
-  references: [riesselman-2006, umn-companion-planting]
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12; UMN
+  references: [riesselman-2010, umn-companion-planting]
+  pests: [imported-cabbageworm, cabbage-looper]
+- crops: [thyme, cabbage]
+  kind: helps
+  benefits: [deters-pests]
+  evidence: research
+  reason: In a one-season Iowa trial, cabbage grown with thyme had less imported cabbageworm and cabbage looper damage than cabbage grown alone.
+  shownIn:
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12
+  references: [riesselman-2010]
+  pests: [imported-cabbageworm, cabbage-looper]
+- crops: [basil, cabbage]
+  kind: helps
+  benefits: [deters-pests]
+  evidence: research
+  reason: In a one-season Iowa trial, cabbage grown with basil had less imported cabbageworm and cabbage looper damage than cabbage grown alone. The same trial found basil did not protect broccoli.
+  shownIn:
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12
+  references: [riesselman-2010]
   pests: [imported-cabbageworm, cabbage-looper]
 - crops: [dill, cabbage]
   kind: helps
@@ -234,21 +256,34 @@
   kind: helps
   benefits: [deters-pests]
   evidence: research
-  reason: Basil interplanted with tomatoes reduced thrips and, under net covers, whiteflies, and may help tomato growth.
+  reason: Basil interplanted with tomatoes reduced thrips and, under net covers, whiteflies, and may help tomato growth. In an Iowa trial, tomatoes grown with basil had the least yellowstriped armyworm damage to the fruit.
   shownIn:
     - where: Kenya (open field)
     - where: Greenhouse, Japan
     - where: South Carolina, USA
       zones: { min: 7, max: 9 }
-  reference: Mutisya et al. (2016), Agronomy 6(3) 42; Ahmad et al. (2020), American Journal of Plant Sciences 11; UMN; Clemson
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Mutisya et al. (2016), Agronomy 6(3) 42; Ahmad et al. (2020), American Journal of Plant Sciences 11; Riesselman (2010), Iowa State farm report ISRF09-12; UMN; Clemson
   references:
     [
       mutisya-2016,
       ahmad-2020,
+      riesselman-2010,
       umn-companion-planting,
       clemson-plant-partners,
       clemson-repel-insects,
     ]
+- crops: [thyme, tomato]
+  kind: helps
+  benefits: [deters-pests]
+  evidence: research
+  reason: In a one-season Iowa trial, tomatoes grown with thyme had the least yellowstriped armyworm damage to the fruit, alongside those grown with basil.
+  shownIn:
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12
+  references: [riesselman-2010]
 
 # Lettuce
 - crops: [cilantro, lettuce]
@@ -273,6 +308,39 @@
   reference: UC IPM
   references: [ucipm-lettuce-aphid]
   pests: [aphids]
+- crops: [onion, lettuce]
+  kind: helps
+  benefits: [deters-pests]
+  evidence: research
+  reason: In a one-season Iowa trial, lettuce grown with onion held off cabbage looper well, while lettuce grown alone was eaten past selling.
+  shownIn:
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12
+  references: [riesselman-2010]
+  pests: [cabbage-looper]
+- crops: [nasturtium, lettuce]
+  kind: helps
+  benefits: [deters-pests]
+  evidence: research
+  reason: In a one-season Iowa trial, lettuce grown with nasturtium held off cabbage looper well, while lettuce grown alone was eaten past selling.
+  shownIn:
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12
+  references: [riesselman-2010]
+  pests: [cabbage-looper]
+- crops: [thyme, lettuce]
+  kind: helps
+  benefits: [deters-pests]
+  evidence: research
+  reason: In a one-season Iowa trial, lettuce grown with thyme held off cabbage looper well, while lettuce grown alone was eaten past selling.
+  shownIn:
+    - where: Iowa, USA
+      zones: { min: 5, max: 5 }
+  reference: Riesselman (2010), Iowa State farm report ISRF09-12
+  references: [riesselman-2010]
+  pests: [cabbage-looper]
 
 # Three sisters and space sharing
 - crops: [sweet-corn, pole-bean]

@@ -967,13 +967,13 @@
   url: https://www.uaex.uada.edu/publications/PDF/FSA-6092.pdf
 
 # Research
-- id: riesselman-2006
-  title: Companion planting trials (Iowa State Research Farm Progress Reports 295)
+- id: riesselman-2010
+  title: 'Companion planting: a method for sustainable pest control (Armstrong and Neely-Kinyon Research and Demonstration Farms report ISRF09-12, RFR-A9099)'
   publisher: Iowa State University
-  authors: Riesselman
-  year: 2006
+  authors: L. Riesselman
+  year: 2010
   kind: report
-  note: No address could be checked in Iowa State's digital repository when this was recorded.
+  url: https://dr.lib.iastate.edu/farms_reports/295/
 - id: lopez-liburd-2019
   title: Development of an integrated pest and disease management program utilizing companion plants and inundative biological control for organic squash production (SARE graduate student project GS17-171, final report)
   publisher: Sustainable Agriculture Research and Education (SARE)
