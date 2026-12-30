@@ -21,6 +21,26 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+### Improvements
+
+### Bug fixes
+
+### Documentation
+
+### Security
+
+### Known issues
+
+### Deprecated features
+
+## v0.8.0 (2026-12-30)
+
+### Summary
+
+Two pests of almond and stone fruit, and six companion pairs from an Iowa State trial. The squash pairs now say only what their trials showed, and most references keep an archived copy of their page.
+
+### New features
+
 - Two pests of almond and stone fruit: peach twig borer (almond, peach, nectarine, apricot, plum) and navel orangeworm (almond, fig, English walnut), with signs, organic-first controls, and California timing from UC IPM (#93).
 - Six companion pairs from a 2009 Iowa State farm trial: thyme and basil with cabbage, onion, nasturtium, and thyme with lettuce against cabbage looper, and thyme with tomato against yellowstriped armyworm; basil with tomato adds the same trial (#77).
 
@@ -32,7 +52,6 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ### Bug fixes
 
 - The Iowa State companion planting trial behind eight pairs is cited as what it is, a 2010 farm report by L. Riesselman, with a link, in place of a 2006 entry with no link (#77).
-
 - Marigold and sweet alyssum with summer squash no longer say they were tested together or raised yield: the Florida trial grew each on its own, drawing more natural enemies but no more squash (#77).
 
 ### Documentation
