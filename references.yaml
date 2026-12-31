@@ -1202,6 +1202,22 @@
   url: https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
   archive: https://web.archive.org/web/20260906215859/https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
   terms: Public domain (U.S. government work).
+- id: ecfr-7-cfr-201-31
+  title: 7 CFR 201.31, Minimum germination standards for vegetable seeds in interstate commerce
+  publisher: U.S. Department of Agriculture, Electronic Code of Federal Regulations
+  year: 2020
+  kind: regulation
+  url: https://www.ecfr.gov/current/title-7/section-201.31
+  terms: Public domain (U.S. government work).
+- id: mid-atlantic-seed-sizes
+  title: Vegetable seed sizes (Mid-Atlantic Commercial Vegetable Production Recommendations, Table R-1)
+  publisher: Rutgers Cooperative Extension
+  authors: B. Wasielewski
+  year: 2015
+  kind: extension
+  url: https://nj-vegetable-crops-online-resources.rutgers.edu/2015/04/vegetable-seed-sizes/
+  archive: https://web.archive.org/web/20260809141120/https://nj-vegetable-crops-online-resources.rutgers.edu/2015/04/vegetable-seed-sizes/
+  terms: Copyright, no reuse terms stated. Facts only (seed counts, converted to seeds per gram).
 - id: usda-phzm
   title: 2023 USDA Plant Hardiness Zone Map
   publisher: U.S. Department of Agriculture, Agricultural Research Service, and Oregon State University
@@ -2825,6 +2841,7 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/zingiber-officinale/
+  archive: https://web.archive.org/web/20261116030825/https://plants.ces.ncsu.edu/plants/zingiber-officinale/
 - id: wisc-ginger
   title: Ginger, Zingiber officinale
   publisher: University of Wisconsin–Madison Division of Extension
@@ -2839,6 +2856,7 @@
   year: 2023
   kind: extension
   url: https://extension.illinois.edu/news-releases/how-grow-tropical-ginger-home-spice
+  archive: https://web.archive.org/web/20260812081332/https://extension.illinois.edu/news-releases/how-grow-tropical-ginger-home-spice
 - id: tamu-ginger
   title: Ginger
   publisher: Texas A&M AgriLife Extension
@@ -3359,6 +3377,7 @@
 - id: unl-g2090
   title: Vegetable garden seed storage and germination requirements (G2090)
   publisher: University of Nebraska–Lincoln Extension
+  authors: D. T. Lindgren, S. J. Browning
   year: 2011
   kind: extension
   url: https://extensionpubs.unl.edu/publication/g2090/pdf/view/g2090-2011.pdf

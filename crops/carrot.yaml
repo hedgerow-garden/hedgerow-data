@@ -16,6 +16,9 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 10, max: 21 }
+seedsPerGram: { min: 660, max: 880 }
+minGerminationPercent: 55
+seedViabilityYears: 3
 temperatureC: { min: 7, optimal: 18, max: 24 }
 minSoilTemperatureC: 7
 soilPh: { min: 6.0, max: 7.0 }
@@ -86,3 +89,9 @@ references:
     fields: [varieties]
   - id: cce-warren-fall-planting
     fields: [windows]
+  - id: mid-atlantic-seed-sizes
+    fields: [seedsPerGram]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]
+  - id: unl-g2090
+    fields: [seedViabilityYears]

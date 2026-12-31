@@ -15,6 +15,9 @@ spacingCm:
   inRow: 45
   betweenRows: 60
 sowingDepthCm: 1
+seedsPerGram: { min: 650, max: 650 }
+minGerminationPercent: 75
+seedViabilityYears: 3
 temperatureC: { min: 7, optimal: 18, max: 24 }
 minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.5 }
@@ -72,3 +75,7 @@ references:
     fields: [temperatureC]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: unl-g2090
+    fields: [seedsPerGram, seedViabilityYears]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

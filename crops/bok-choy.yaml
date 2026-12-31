@@ -14,6 +14,7 @@ feeding: moderate
 spacingCm:
   inRow: 30
 sowingDepthCm: 1
+minGerminationPercent: 75
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.5 }
@@ -58,3 +59,5 @@ references:
     fields: [varieties]
   - id: ucce-nevada-cool-season
     fields: [minSoilTemperatureC]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

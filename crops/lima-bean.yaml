@@ -15,6 +15,9 @@ spacingCm:
   inRow: 10
   betweenRows: 60
 sowingDepthCm: 2.5
+seedsPerGram: { min: 0.97, max: 3.2 }
+minGerminationPercent: 70
+seedViabilityYears: 3
 temperatureC: { min: 10, optimal: 21, max: 27 }
 minSoilTemperatureC: 18
 soilPh: { min: 5.8, max: 7.0 }
@@ -88,3 +91,9 @@ references:
     fields: [temperatureC]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: mid-atlantic-seed-sizes
+    fields: [seedsPerGram]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]
+  - id: unl-g2090
+    fields: [seedViabilityYears]

@@ -16,6 +16,9 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 1
 germinationDays: { min: 3, max: 10 }
+seedsPerGram: { min: 320, max: 320 }
+minGerminationPercent: 75
+seedViabilityYears: 3
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.5 }
@@ -81,3 +84,7 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [varieties]
+  - id: unl-g2090
+    fields: [seedsPerGram, seedViabilityYears]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

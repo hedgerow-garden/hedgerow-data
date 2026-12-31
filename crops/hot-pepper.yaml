@@ -16,6 +16,9 @@ spacingCm:
   betweenRows: 60
 sowingDepthCm: 0.6
 germinationDays: { min: 10, max: 20 }
+seedsPerGram: { min: 140, max: 170 }
+minGerminationPercent: 55
+seedViabilityYears: 2
 temperatureC: { min: 18, optimal: 29, max: 35 }
 minSoilTemperatureC: 18
 soilPh: { min: 6.5, max: 7.0 }
@@ -74,3 +77,9 @@ references:
     fields: [cropCoefficients]
   - id: baker-creek-pepper-cayenne
     fields: [varieties]
+  - id: mid-atlantic-seed-sizes
+    fields: [seedsPerGram]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]
+  - id: unl-g2090
+    fields: [seedViabilityYears]

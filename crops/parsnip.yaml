@@ -16,6 +16,9 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 1.3
 germinationDays: { min: 15, max: 25 }
+seedsPerGram: { min: 260, max: 420 }
+minGerminationPercent: 60
+seedViabilityYears: 1
 minSoilTemperatureC: 2
 soilPh: { min: 5.8, max: 7.5 }
 cropCoefficients:
@@ -66,3 +69,9 @@ references:
     fields: [cropCoefficients]
   - id: osu-pnw548
     fields: [varieties]
+  - id: mid-atlantic-seed-sizes
+    fields: [seedsPerGram]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]
+  - id: unl-g2090
+    fields: [seedViabilityYears]

@@ -15,6 +15,7 @@ feeding: heavy
 spacingCm:
   inRow: 60
   betweenRows: 80
+minGerminationPercent: 60
 soilPh: { min: 6.5, max: 8.0 }
 cropCoefficients:
   initial: 0.5
@@ -83,3 +84,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: pereira-2021
     fields: [cropCoefficients, notes]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

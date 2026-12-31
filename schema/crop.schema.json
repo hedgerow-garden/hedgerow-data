@@ -123,6 +123,28 @@
     "germinationDays": {
       "$ref": "#/$defs/dayRange"
     },
+    "seedsPerGram": {
+      "type": "object",
+      "description": "Seeds in a gram. Varieties and seed lots differ, so it is a range; a seeds-needed estimate uses min.",
+      "additionalProperties": false,
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "number", "exclusiveMinimum": 0, "maximum": 10000 },
+        "max": { "type": "number", "exclusiveMinimum": 0, "maximum": 10000 }
+      }
+    },
+    "minGerminationPercent": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "The US Federal Seed Act minimum germination standard for the crop (7 CFR 201.31). Seed sold in the US germinates at least this well; packets usually test higher."
+    },
+    "seedViabilityYears": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "description": "Years seed stays viable when stored cool and dry."
+    },
     "temperatureC": {
       "type": "object",
       "description": "Air temperatures for growth.",
@@ -305,6 +327,9 @@
                 "rootstocks",
                 "sowingDepthCm",
                 "germinationDays",
+                "seedsPerGram",
+                "minGerminationPercent",
+                "seedViabilityYears",
                 "temperatureC",
                 "hardinessZones",
                 "minSoilTemperatureC",

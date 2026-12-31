@@ -458,6 +458,13 @@ test('a fall sowing counts from the first frost, and soil pH runs low to high', 
   assert.match(errors, /soilPh.min is above max/);
 });
 
+test('seeds per gram runs low to high', () => {
+  const data = clone(load());
+  const lettuce = data.crops.find((c) => c.crop.id === 'lettuce').crop;
+  lettuce.seedsPerGram = { min: 900, max: 700 };
+  assert.match(validate(data).join('\n'), /seedsPerGram.min is above max/);
+});
+
 test('a crop coefficient peaks mid-season', () => {
   const data = clone(load());
   const tomato = data.crops.find((c) => c.crop.id === 'tomato').crop;

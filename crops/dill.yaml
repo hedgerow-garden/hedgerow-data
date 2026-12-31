@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 21 }
+minGerminationPercent: 60
 temperatureC: { min: 10, max: 25 }
 minSoilTemperatureC: 10
 soilPh: { min: 5.5, max: 6.5 }
@@ -48,3 +49,5 @@ references:
     fields: [varieties]
   - id: ephytia-dill
     fields: [temperatureC]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

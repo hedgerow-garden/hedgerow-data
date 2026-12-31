@@ -16,6 +16,9 @@ spacingCm:
   betweenRows: 60
 sowingDepthCm: 0.6
 germinationDays: { min: 21, max: 21 }
+seedsPerGram: { min: 2500, max: 2500 }
+minGerminationPercent: 55
+seedViabilityYears: 3
 minSoilTemperatureC: 13
 soilPh: { min: 5.8, max: 6.5 }
 cropCoefficients:
@@ -85,3 +88,7 @@ references:
     fields: [varieties]
   - id: territorial-celery-celeriac
     fields: [minSoilTemperatureC]
+  - id: unl-g2090
+    fields: [seedsPerGram, seedViabilityYears]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

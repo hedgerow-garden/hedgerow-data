@@ -16,6 +16,7 @@ spacingCm:
   inRow: 30
   betweenRows: 45
 sowingDepthCm: 0
+minGerminationPercent: 60
 minSoilTemperatureC: 5
 soilPh: { min: 5.2, max: 8.0 }
 cropCoefficients:
@@ -52,3 +53,5 @@ references:
     fields: [sowingDepthCm, minSoilTemperatureC, soilPh, notes]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]
