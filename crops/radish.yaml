@@ -16,6 +16,9 @@ spacingCm:
   betweenRows: 25
 sowingDepthCm: 1
 germinationDays: { min: 3, max: 10 }
+seedsPerGram: { min: 88, max: 110 }
+minGerminationPercent: 75
+seedViabilityYears: 5
 temperatureC: { min: 4, optimal: 16, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.0 }
@@ -98,3 +101,9 @@ references:
     fields: [varieties]
   - id: territorial-radish-starburst
     fields: [varieties]
+  - id: mid-atlantic-seed-sizes
+    fields: [seedsPerGram]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]
+  - id: unl-g2090
+    fields: [seedViabilityYears]

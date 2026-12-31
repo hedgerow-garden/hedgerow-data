@@ -24,6 +24,11 @@ origin/main` does the same locally); the weekly run checks them all.
 - **Names are checked against Wikidata.** `npm run verify:wikidata` (and CI on
   every crop change) confirms each scientific name exists there and has the
   family we list.
+- **Seed counts are seeds per gram.** Convert a count per pound (453.6 g)
+  or per ounce (28.35 g) and round to two significant figures. Where a
+  source splits a crop into types (head and leaf lettuce, for example), the
+  range spans all of them. `minGerminationPercent` is the US legal minimum
+  for seed sold (7 CFR 201.31), not what a packet tests at.
 - **Say where advice applies.** Windows assume a temperate climate with frost.
   Put regional caveats in `notes`.
 

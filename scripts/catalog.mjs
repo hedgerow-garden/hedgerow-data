@@ -148,6 +148,7 @@ export function validate(data, schema = readSchema()) {
     }
     for (const [field, range] of [
       ['germinationDays', crop.germinationDays],
+      ['seedsPerGram', crop.seedsPerGram],
       ['daysToMaturity', crop.daysToMaturity],
     ]) {
       if (range && range.min > range.max) errors.push(`${at}: ${field}.min is above max`);

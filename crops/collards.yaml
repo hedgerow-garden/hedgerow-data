@@ -15,6 +15,8 @@ spacingCm:
   inRow: 30
   betweenRows: 90
 sowingDepthCm: 1
+seedsPerGram: { min: 260, max: 300 }
+minGerminationPercent: 80
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.5 }
@@ -74,3 +76,7 @@ references:
     fields: [varieties]
   - id: alberta-soil-temperature
     fields: [minSoilTemperatureC]
+  - id: mid-atlantic-seed-sizes
+    fields: [seedsPerGram]
+  - id: ecfr-7-cfr-201-31
+    fields: [minGerminationPercent]

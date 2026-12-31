@@ -21,11 +21,19 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- Three new seed fields for working out how much seed to buy: `seedsPerGram`
+  (a range, for 44 crops), `minGerminationPercent` (the US Federal Seed Act
+  minimum, for 54 crops), and `seedViabilityYears` (how long stored seed
+  keeps, for 41 crops). (#53, #98)
+
 ### Improvements
 
 ### Bug fixes
 
 ### Documentation
+
+- CONTRIBUTING says how seed counts are converted and rounded, and what the
+  germination minimum means.
 
 ### Security
 
