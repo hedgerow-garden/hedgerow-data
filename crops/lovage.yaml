@@ -15,6 +15,8 @@ feeding: moderate
 spacingCm:
   inRow: 75
   betweenRows: 75
+seedsPerGram: { min: 360, max: 360 }
+seedViabilityYears: 1
 soilPh: { min: 6.5, max: 6.5 }
 cropCoefficients:
   initial: 0.7
@@ -36,3 +38,7 @@ references:
     fields: [cropCoefficients, notes]
   - id: unh-herb-garden
     fields: [soilPh]
+  - id: johnnys-lovage
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

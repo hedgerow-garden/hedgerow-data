@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 5, max: 14 }
+seedsPerGram: { min: 560, max: 900 }
+seedViabilityYears: 3
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
@@ -138,3 +140,15 @@ references:
     fields: [water, spacingCm, windows]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: johnnys-cinnamon-basil
+    fields: [seedsPerGram]
+  - id: johnnys-sweet-thai-basil
+    fields: [seedsPerGram]
+  - id: johnnys-mrs-burns-lemon-basil
+    fields: [seedsPerGram]
+  - id: johnnys-genovese-basil
+    fields: [seedsPerGram]
+  - id: trueleaf-seed-counts
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

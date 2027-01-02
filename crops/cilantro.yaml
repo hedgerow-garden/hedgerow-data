@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 38
 sowingDepthCm: 1.3
 germinationDays: { min: 21, max: 21 }
+seedsPerGram: { min: 67, max: 140 }
+seedViabilityYears: 1
 temperatureC: { min: 7, optimal: 18, max: 24 }
 minSoilTemperatureC: 13
 soilPh: { min: 6.0, max: 6.4 }
@@ -84,3 +86,15 @@ references:
     fields: [temperatureC]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: johnnys-bolero-cilantro
+    fields: [seedsPerGram]
+  - id: johnnys-calypso-cilantro
+    fields: [seedsPerGram]
+  - id: johnnys-cruiser-cilantro
+    fields: [seedsPerGram]
+  - id: johnnys-moroccan-cilantro
+    fields: [seedsPerGram]
+  - id: johnnys-santo-cilantro
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

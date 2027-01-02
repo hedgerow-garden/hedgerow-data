@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 60
 sowingDepthCm: 2.5
 germinationDays: { min: 10, max: 21 }
+seedsPerGram: { min: 0.6, max: 0.6 }
 minGerminationPercent: 75
 minSoilTemperatureC: 6
 soilPh: { min: 5.8, max: 7.0 }
@@ -70,3 +71,5 @@ references:
     fields: [minSoilTemperatureC]
   - id: ecfr-7-cfr-201-31
     fields: [minGerminationPercent]
+  - id: johnnys-vroma-fava-bean
+    fields: [seedsPerGram]

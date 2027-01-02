@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 14, max: 28 }
+seedsPerGram: { min: 1700, max: 1700 }
 soilPh: { min: 6.5, max: 7.0 }
 cropCoefficients:
   initial: 0.7
@@ -51,7 +52,7 @@ references:
   - id: johnnys-claytonia-growing
     fields: [spacingCm, windows, notes]
   - id: johnnys-claytonia
-    fields: [daysToMaturity]
+    fields: [daysToMaturity, seedsPerGram]
   - id: baker-creek-miners-lettuce
     fields: [feeding, daysToMaturity, windows, notes]
   - id: fao-56

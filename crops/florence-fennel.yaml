@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 10 }
+seedsPerGram: { min: 230, max: 230 }
+seedViabilityYears: 1
 minSoilTemperatureC: 10
 soilPh: { min: 6.5, max: 8.0 }
 cropCoefficients:
@@ -84,3 +86,7 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [varieties]
+  - id: johnnys-dragon-fennel
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

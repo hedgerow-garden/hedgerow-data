@@ -22,9 +22,10 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ### New features
 
 - Three new seed fields for working out how much seed to buy: `seedsPerGram`
-  (a range, for 44 crops), `minGerminationPercent` (the US Federal Seed Act
+  (a range, for 68 crops), `minGerminationPercent` (the US Federal Seed Act
   minimum, for 54 crops), and `seedViabilityYears` (how long stored seed
-  keeps, for 41 crops). (#53, #98)
+  keeps, for 62 crops). Herbs, flowers and salad greens sown from seed have
+  them too, basil, cilantro, thyme and arugula among them. (#53, #98, #193)
 
 ### Improvements
 

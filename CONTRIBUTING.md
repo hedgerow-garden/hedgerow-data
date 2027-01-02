@@ -28,7 +28,10 @@ origin/main` does the same locally); the weekly run checks them all.
   or per ounce (28.35 g) and round to two significant figures. Where a
   source splits a crop into types (head and leaf lettuce, for example), the
   range spans all of them. `minGerminationPercent` is the US legal minimum
-  for seed sold (7 CFR 201.31), not what a packet tests at.
+  for seed sold (7 CFR 201.31), not what a packet tests at. For
+  `seedViabilityYears`, take the low end of a range, and the lower figure
+  where two sources differ, so a packet is never called good when a source
+  says it may have failed.
 - **Say where advice applies.** Windows assume a temperate climate with frost.
   Put regional caveats in `notes`.
 
