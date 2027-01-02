@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 5, max: 8 }
+seedsPerGram: { min: 300, max: 340 }
+seedViabilityYears: 2
 minSoilTemperatureC: 18
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -87,10 +89,18 @@ references:
   - id: johnnys-marigold-growing
     fields: [spacingCm]
   - id: johnnys-marigold-bonanza-harmony
-    fields: [varieties]
+    fields: [varieties, seedsPerGram]
   - id: johnnys-marigold-durango-red
     fields: [varieties]
   - id: johnnys-marigold-durango-outback-mix
-    fields: [varieties]
+    fields: [varieties, seedsPerGram]
   - id: boueri-2005
     fields: [cropCoefficients, notes]
+  - id: johnnys-bonanza-bee-french-marigold
+    fields: [seedsPerGram]
+  - id: johnnys-bonanza-deep-orange-french-marigold
+    fields: [seedsPerGram]
+  - id: johnnys-durango-flame-french-marigold
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

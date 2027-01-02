@@ -17,7 +17,9 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 14 }
+seedsPerGram: { min: 600, max: 780 }
 minGerminationPercent: 50
+seedViabilityYears: 1
 temperatureC: { min: 7, optimal: 18, max: 29 }
 minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.0 }
@@ -55,3 +57,13 @@ references:
     fields: [germinationDays]
   - id: ecfr-7-cfr-201-31
     fields: [minGerminationPercent]
+  - id: johnnys-polyvert-chives
+    fields: [seedsPerGram]
+  - id: johnnys-dolores-chives
+    fields: [seedsPerGram]
+  - id: johnnys-jordy-chives
+    fields: [seedsPerGram]
+  - id: johnnys-nelly-chives
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

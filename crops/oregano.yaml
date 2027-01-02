@@ -16,6 +16,8 @@ spacingCm:
   inRow: 20
   betweenRows: 20
 sowingDepthCm: 0
+seedsPerGram: { min: 9500, max: 9900 }
+seedViabilityYears: 4
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
@@ -45,3 +47,9 @@ references:
     fields: [notes]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: johnnys-greek-oregano
+    fields: [seedsPerGram]
+  - id: trueleaf-seed-counts
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

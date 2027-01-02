@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 0
 germinationDays: { min: 7, max: 14 }
+seedsPerGram: { min: 11000, max: 11000 }
+seedViabilityYears: 4
 soilPh: { min: 7.0, max: 7.5 }
 cropCoefficients:
   initial: 0.35
@@ -53,3 +55,7 @@ references:
     fields: [cropCoefficients, notes]
   - id: vt-426-420
     fields: [soilPh]
+  - id: johnnys-common-chamomile
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

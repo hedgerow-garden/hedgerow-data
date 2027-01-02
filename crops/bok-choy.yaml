@@ -14,7 +14,9 @@ feeding: moderate
 spacingCm:
   inRow: 30
 sowingDepthCm: 1
+seedsPerGram: { min: 635, max: 635 }
 minGerminationPercent: 75
+seedViabilityYears: 3
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.5 }
@@ -61,3 +63,7 @@ references:
     fields: [minSoilTemperatureC]
   - id: ecfr-7-cfr-201-31
     fields: [minGerminationPercent]
+  - id: ecfr-7-cfr-201-46
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

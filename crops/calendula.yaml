@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 5, max: 15 }
+seedsPerGram: { min: 73, max: 200 }
+seedViabilityYears: 4
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -138,18 +140,20 @@ references:
   - id: ncsu-calendula
     fields: [lifeCycle, sun, windows]
   - id: johnnys-calendula-alpha
-    fields: [daysToMaturity, varieties]
+    fields: [daysToMaturity, varieties, seedsPerGram]
   - id: johnnys-calendula-flashback-mix
     fields: [varieties]
   - id: johnnys-calendula-ivory-princess
-    fields: [varieties]
+    fields: [varieties, seedsPerGram]
   - id: johnnys-calendula-orange-button
-    fields: [varieties]
+    fields: [varieties, seedsPerGram]
   - id: johnnys-calendula-orange-flash
-    fields: [varieties]
+    fields: [varieties, seedsPerGram]
   - id: johnnys-calendula-pacific-apricot-beauty
-    fields: [varieties]
+    fields: [varieties, seedsPerGram]
   - id: fao-56
     fields: [cropCoefficients, notes]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

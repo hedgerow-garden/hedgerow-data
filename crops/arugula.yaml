@@ -16,6 +16,8 @@ spacingCm:
   betweenRows: 15
 sowingDepthCm: 0.6
 germinationDays: { min: 2, max: 5 }
+seedsPerGram: { min: 440, max: 640 }
+seedViabilityYears: 2
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.0 }
@@ -87,3 +89,13 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [varieties]
+  - id: johnnys-arugula-salad-arugula
+    fields: [seedsPerGram]
+  - id: johnnys-astro-salad-arugula
+    fields: [seedsPerGram]
+  - id: johnnys-uber-salad-arugula
+    fields: [seedsPerGram]
+  - id: johnnys-runaway-salad-arugula
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

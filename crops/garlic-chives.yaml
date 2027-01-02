@@ -17,6 +17,7 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 14 }
+seedsPerGram: { min: 220, max: 220 }
 minSoilTemperatureC: 10
 soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
@@ -54,3 +55,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: fao-56
     fields: [cropCoefficients, notes]
+  - id: johnnys-chinese-leeks-garlic-chives
+    fields: [seedsPerGram]

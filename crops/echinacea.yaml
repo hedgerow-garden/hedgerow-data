@@ -17,6 +17,8 @@ spacingCm:
   betweenRows: 90
 sowingDepthCm: 0.3
 germinationDays: { min: 10, max: 15 }
+seedsPerGram: { min: 250, max: 270 }
+seedViabilityYears: 4
 minSoilTemperatureC: 10
 soilPh: { min: 6.5, max: 7.2 }
 cropCoefficients:
@@ -69,3 +71,9 @@ references:
     fields: [germinationDays, windows, notes]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: johnnys-echinacea-purpurea
+    fields: [seedsPerGram]
+  - id: johnnys-organic-echinacea-purpurea
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]

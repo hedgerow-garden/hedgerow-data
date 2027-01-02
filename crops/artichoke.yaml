@@ -15,7 +15,9 @@ feeding: heavy
 spacingCm:
   inRow: 60
   betweenRows: 80
+seedsPerGram: { min: 24, max: 24 }
 minGerminationPercent: 60
+seedViabilityYears: 1
 soilPh: { min: 6.5, max: 8.0 }
 cropCoefficients:
   initial: 0.5
@@ -86,3 +88,7 @@ references:
     fields: [cropCoefficients, notes]
   - id: ecfr-7-cfr-201-31
     fields: [minGerminationPercent]
+  - id: ecfr-7-cfr-201-46
+    fields: [seedsPerGram]
+  - id: ucce-nevada-seed-viability
+    fields: [seedViabilityYears]
